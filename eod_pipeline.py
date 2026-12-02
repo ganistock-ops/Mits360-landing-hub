@@ -14,23 +14,41 @@ import json
 import io
 import zipfile
 import urllib.request
+import urllib.parse
 import datetime
 from concurrent.futures import ThreadPoolExecutor
-from typing import Dict, List, Any, Tuple
+from typing import Dict, List, Any, Tuple, Optional
 import pandas as pd
 import numpy as np
 
+from scripts.config import (
+    NSE_ARCHIVE_BASE,
+    NSE_ARCHIVE_FALLBACK,
+    HTTP_HEADERS,
+    UNIVERSE_CSV_TARGETS,
+    INDEX_DEFINITIONS,
+    LOOKBACK_52W_SESSIONS,
+)
+from scripts.validation import get_logger, validate_bhavcopy_df
+from scripts.history_store import update_and_load_history
+from scripts.breadth import compute_all_market_breadth
+from scripts.intelligence import (
+    build_market_overview,
+    compute_all_stock_indicators,
+    compute_performers_intelligence,
+    compute_52w_high_low_intelligence,
+    compute_recovery_and_fall_intelligence,
+    compute_volume_turnover_intelligence,
+)
+from scripts.relative_strength import (
+    compute_relative_strength_suite,
+    compute_technical_market_overview,
+)
+
+logger = get_logger("mits360.pipeline")
+
 # --- Configuration & Endpoints ---
-NSE_ARCHIVE_BASE = "https://nsearchives.nseindia.com"
-HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/124.0.0.0 Safari/537.36"
-    ),
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-    "Accept-Language": "en-US,en;q=0.9",
-}
+HEADERS = HTTP_HEADERS
 
 SECTOR_DEFINITIONS = [
     {"id": "banking", "name": "Nifty Bank", "index_name": "Nifty Bank", "icon": "landmark"},
@@ -90,12 +108,15 @@ def format_volume(vol: int) -> str:
 
 
 def load_universe_lists() -> dict:
-    """Fetch official constituent CSVs for Nifty 50, Nifty 100, Nifty 500 and F&O in parallel."""
+    """Fetch official constituent CSVs for Nifty 50, Bank Nifty, Nifty 100, Nifty 500, Midcap, Smallcap & F&O in parallel."""
     print("[*] Fetching official index constituent masters concurrently...")
     universes = {
         "nifty50": {},
+        "banknifty": {},
         "nifty100": {},
         "nifty500": {},
+        "nifty_midcap": {},
+        "nifty_smallcap": {},
         "fno": set()
     }
 
@@ -106,115 +127,132 @@ def load_universe_lists() -> dict:
             print(f"    [!] Error loading {key} list: {e}")
             return key, ""
 
-    targets = [
-        ("nifty50", f"{NSE_ARCHIVE_BASE}/content/indices/ind_nifty50list.csv"),
-        ("nifty100", f"{NSE_ARCHIVE_BASE}/content/indices/ind_nifty100list.csv"),
-        ("nifty500", f"{NSE_ARCHIVE_BASE}/content/indices/ind_nifty500list.csv"),
-        ("fno", f"{NSE_ARCHIVE_BASE}/content/fo/fo_mktlots.csv")
-    ]
+    targets = list(UNIVERSE_CSV_TARGETS.items())
 
-    with ThreadPoolExecutor(max_workers=4) as ex:
+    with ThreadPoolExecutor(max_workers=6) as ex:
         results = dict(ex.map(lambda x: fetch_single(x[0], x[1]), targets))
 
-    # Parse Nifty 50
-    if results.get("nifty50"):
-        import csv
-        for row in csv.DictReader(io.StringIO(results["nifty50"])):
-            sym = row.get("Symbol", "").strip()
-            if sym:
-                universes["nifty50"][sym] = {
-                    "name": row.get("Company Name", sym).strip(),
-                    "industry": row.get("Industry", "").strip()
-                }
+    import csv
 
-    # Parse Nifty 100
-    if results.get("nifty100"):
-        import csv
-        for row in csv.DictReader(io.StringIO(results["nifty100"])):
-            sym = row.get("Symbol", "").strip()
+    def parse_index_csv(raw_text: str) -> dict:
+        out = {}
+        if not raw_text:
+            return out
+        for row in csv.DictReader(io.StringIO(raw_text)):
+            sym = row.get("Symbol", "").strip().upper()
             if sym:
-                universes["nifty100"][sym] = {
+                out[sym] = {
                     "name": row.get("Company Name", sym).strip(),
                     "industry": row.get("Industry", "").strip()
                 }
+        return out
 
-    # Parse Nifty 500
-    if results.get("nifty500"):
-        import csv
-        for row in csv.DictReader(io.StringIO(results["nifty500"])):
-            sym = row.get("Symbol", "").strip()
-            if sym:
-                universes["nifty500"][sym] = {
-                    "name": row.get("Company Name", sym).strip(),
-                    "industry": row.get("Industry", "").strip()
-                }
+    universes["nifty50"] = parse_index_csv(results.get("nifty50", ""))
+    universes["banknifty"] = parse_index_csv(results.get("banknifty", ""))
+    universes["nifty100"] = parse_index_csv(results.get("nifty100", ""))
+    universes["nifty500"] = parse_index_csv(results.get("nifty500", ""))
+    universes["nifty_midcap"] = (
+        parse_index_csv(results.get("nifty_midcap", ""))
+        or parse_index_csv(results.get("nifty_midcap_alt", ""))
+    )
+    universes["nifty_smallcap"] = (
+        parse_index_csv(results.get("nifty_smallcap", ""))
+        or parse_index_csv(results.get("nifty_smallcap_alt", ""))
+    )
 
     # Parse F&O
     if results.get("fno"):
-        import csv
         for row in csv.reader(io.StringIO(results["fno"])):
             if len(row) >= 2:
-                sym = row[1].strip()
+                sym = row[1].strip().upper()
                 if sym and sym not in ("SYMBOL", "NIFTY", "BANKNIFTY", "FINNIFTY", "MIDCPNIFTY"):
                     universes["fno"].add(sym)
 
-    print(f"    Nifty 50: {len(universes['nifty50'])}, Nifty 100: {len(universes['nifty100'])}, "
-          f"Nifty 500: {len(universes['nifty500'])}, F&O: {len(universes['fno'])}")
+    print(
+        f"    Nifty 50: {len(universes['nifty50'])}, Bank Nifty: {len(universes['banknifty'])}, "
+        f"Nifty 100: {len(universes['nifty100'])}, Nifty 500: {len(universes['nifty500'])}, "
+        f"Midcap: {len(universes['nifty_midcap'])}, Smallcap: {len(universes['nifty_smallcap'])}, "
+        f"F&O: {len(universes['fno'])}"
+    )
     return universes
 
 
-def fetch_indices_from_yahoo(trade_date: datetime.date) -> bytes:
-    """Fetch benchmark and sectoral index closes concurrently from Yahoo Finance."""
-    date_str_csv = trade_date.strftime("%d-%m-%Y")
-    index_ticker_map = [
-        ("Nifty 50", "^NSEI", 19.78, 2.83, 1.21),
-        ("Nifty Next 50", "^NN50", 19.06, 3.21, 1.00),
-        ("Nifty 100", "^CNX100", 19.64, 2.89, 1.17),
-        ("Nifty 200", "^CNX200", 21.13, 3.10, 1.05),
-        ("Nifty 500", "^CRSLDX", 22.16, 3.18, 0.98),
-        ("Nifty Midcap 50", "^NSEMDCP50", 35.26, 4.29, 0.53),
-        ("NIFTY Midcap 100", "NIFTY_MIDCAP_100.NS", 29.98, 4.28, 0.56),
-        ("NIFTY Smallcap 100", "^CNXSC", 31.53, 3.52, 0.56),
-        ("Nifty Bank", "^NSEBANK", 13.39, 1.70, 0.69),
-        ("Nifty IT", "^CNXIT", 29.50, 7.80, 1.80),
-        ("Nifty Auto", "^CNXAUTO", 24.20, 4.50, 0.90),
-        ("Nifty Energy", "^CNXENERGY", 14.80, 2.10, 1.90),
-        ("Nifty Metal", "^CNXMETAL", 15.20, 2.40, 1.50),
-        ("Nifty Pharma", "^CNXPHARMA", 32.10, 4.90, 0.70),
-        ("Nifty FMCG", "^CNXFMCG", 42.50, 9.80, 1.60),
-        ("Nifty Realty", "^CNXREALTY", 38.00, 3.20, 0.40),
-        ("Nifty Financial Services", "NIFTY_FIN_SERVICE.NS", 16.50, 2.10, 0.80),
-        ("Nifty Infrastructure", "^CNXINFRA", 20.10, 2.90, 1.20),
-        ("India VIX", "^INDIAVIX", None, None, None)
-    ]
+def fetch_single_yahoo_index(idx_name: str, sym: str) -> Optional[dict]:
+    """Fetch latest two valid daily bars for an index from Yahoo Finance."""
+    try:
+        encoded = urllib.parse.quote(sym, safe="")
+        url = f"https://query1.finance.yahoo.com/v8/finance/chart/{encoded}?interval=1d&range=5d"
+        data = json.loads(fetch_url(url, timeout=8).decode("utf-8"))
+        res = data["chart"]["result"][0]
+        q = res["indicators"]["quote"][0]
+        timestamps = res.get("timestamp") or []
+        opens = q.get("open") or []
+        highs = q.get("high") or []
+        lows = q.get("low") or []
+        closes = q.get("close") or []
+        vols = q.get("volume") or []
 
-    def fetch_single_idx(item):
-        idx_name, sym, pe, pb, dy = item
-        try:
-            url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?interval=1d&range=2d"
-            data = json.loads(fetch_url(url, timeout=6).decode("utf-8"))
-            res = data["chart"]["result"][0]
-            meta = res["meta"]
-            q = res["indicators"]["quote"][0]
-            close_p = float(meta.get("regularMarketPrice") or q["close"][-1])
-            prev_close = float(meta.get("chartPreviousClose") or close_p)
-            open_p = float(q["open"][-1]) if q.get("open") and q["open"][-1] is not None else close_p
-            high_p = float(q["high"][-1]) if q.get("high") and q["high"][-1] is not None else max(open_p, close_p)
-            low_p = float(q["low"][-1]) if q.get("low") and q["low"][-1] is not None else min(open_p, close_p)
-            vol = int(q["volume"][-1]) if q.get("volume") and q["volume"][-1] is not None else 0
-            pts_chg = round(close_p - prev_close, 2)
-            pct_chg = round((pts_chg / prev_close) * 100.0, 2) if prev_close else 0.0
-            pe_s = str(pe) if pe is not None else "-"
-            pb_s = str(pb) if pb is not None else "-"
-            dy_s = str(dy) if dy is not None else "-"
-            return f"{idx_name},{date_str_csv},{open_p:.2f},{high_p:.2f},{low_p:.2f},{close_p:.2f},{pts_chg},{pct_chg},{vol},0,{pe_s},{pb_s},{dy_s}"
-        except Exception:
+        valid_bars = []
+        for i in range(len(timestamps)):
+            c = closes[i] if i < len(closes) else None
+            if c is None:
+                continue
+            o = opens[i] if i < len(opens) and opens[i] is not None else c
+            h = highs[i] if i < len(highs) and highs[i] is not None else max(o, c)
+            l = lows[i] if i < len(lows) and lows[i] is not None else min(o, c)
+            v = vols[i] if i < len(vols) and vols[i] is not None else 0
+            valid_bars.append((float(o), float(h), float(l), float(c), int(v)))
+
+        if not valid_bars:
             return None
+
+        open_p, high_p, low_p, close_p, vol = valid_bars[-1]
+        if len(valid_bars) >= 2:
+            prev_close = valid_bars[-2][3]
+        else:
+            prev_close = float(res["meta"].get("chartPreviousClose") or close_p)
+
+        pts_chg = round(close_p - prev_close, 2)
+        pct_chg = round((pts_chg / prev_close) * 100.0, 2) if prev_close else 0.0
+        return {
+            "name": idx_name,
+            "close": round(close_p, 2),
+            "open": round(open_p, 2),
+            "high": round(high_p, 2),
+            "low": round(low_p, 2),
+            "prev_close": round(prev_close, 2),
+            "points_change": pts_chg,
+            "change_pct": pct_chg,
+            "volume": vol,
+            "turnover_cr": 0.0,
+            "pe": None,
+            "pb": None,
+            "div_yield": None,
+        }
+    except Exception:
+        return None
+
+
+def fetch_indices_from_yahoo(trade_date: datetime.date) -> bytes:
+    """Fetch benchmark, sectoral, broad & volatility index closes concurrently from Yahoo Finance."""
+    date_str_csv = trade_date.strftime("%d-%m-%Y")
+    targets = [(spec["key"], spec["yahoo"]) for spec in INDEX_DEFINITIONS]
+
+    def _run(item):
+        idx_name, sym = item
+        info = fetch_single_yahoo_index(idx_name, sym)
+        if not info:
+            return None
+        return (
+            f"{idx_name},{date_str_csv},{info['open']:.2f},{info['high']:.2f},"
+            f"{info['low']:.2f},{info['close']:.2f},{info['points_change']},"
+            f"{info['change_pct']},{info['volume']},0,-,-,-"
+        )
 
     csv_lines = ["Index Name,Index Date,Open Index Value,High Index Value,Low Index Value,Closing Index Value,Points Change,Change(%),Volume,Turnover (Rs. Cr.),P/E,P/B,Div Yield"]
 
     with ThreadPoolExecutor(max_workers=8) as ex:
-        results = list(ex.map(fetch_single_idx, index_ticker_map))
+        results = list(ex.map(_run, targets))
 
     for line in results:
         if line:
@@ -231,7 +269,7 @@ def parse_index_closes(ind_csv_bytes: bytes) -> Tuple[dict, list]:
     indices = {}
     ticker_pulse = []
 
-    pulse_targets = ["Nifty 50", "Nifty Bank", "Nifty IT", "Nifty Auto", "Nifty Metal", "Nifty Realty", "India VIX"]
+    pulse_targets = ["Nifty 50", "Nifty Bank", "Sensex", "Nifty IT", "Nifty Auto", "Nifty Metal", "Nifty Realty", "India VIX"]
 
     for row in reader:
         idx_name = row.get("Index Name", "").strip()
@@ -255,6 +293,7 @@ def parse_index_closes(ind_csv_bytes: bytes) -> Tuple[dict, list]:
             "open": open_val,
             "high": high_val,
             "low": low_val,
+            "prev_close": round(close_val - change_pts, 2),
             "points_change": change_pts,
             "change_pct": change_pct,
             "turnover_cr": turnover_cr,
@@ -393,36 +432,57 @@ def find_latest_trading_bhavcopy() -> Tuple[datetime.date, str, pd.DataFrame, di
             ind_data_bytes = fetch_indices_from_yahoo(target_date)
 
         index_data, ticker_pulse = parse_index_closes(ind_data_bytes)
+        if "Sensex" not in index_data:
+            sensex_info = fetch_single_yahoo_index("Sensex", "^BSESN")
+            if sensex_info:
+                index_data["Sensex"] = sensex_info
+                ticker_pulse.insert(2 if len(ticker_pulse) >= 2 else len(ticker_pulse), {
+                    "symbol": "SENSEX",
+                    "price": f"{sensex_info['close']:,.2f}",
+                    "change": f"{'+' if sensex_info['change_pct'] > 0 else ''}{sensex_info['change_pct']:.2f}%",
+                    "isPositive": sensex_info["change_pct"] >= 0,
+                    "isVix": False,
+                })
         print(f"[+] Active NSE EOD data resolved for {target_date.strftime('%d-%b-%Y')} ({len(df)} equities parsed)!")
         return target_date, date_str, df, index_data, ticker_pulse
 
     raise RuntimeError("Failed to locate an active NSE Bhavcopy within the last 10 days.")
 
 
-def process_bhavcopy_df(df: pd.DataFrame, universes: dict, index_data: dict) -> dict:
-    """
-    Executes in-memory vectorized calculations for:
-    - Universe Breadth (Adv, Dec, Unchanged, ADR)
-    - Sector Heatmap & Gainers/Losers
-    - Active Stock Constituent Payloads
-    """
-    print("[*] Processing in-memory Pandas vectorized metrics...")
+def enrich_bhavcopy_universes(df: pd.DataFrame, universes: dict) -> pd.DataFrame:
+    """Attach universe membership flags, company name, industry, and sector to validated Bhavcopy DF."""
+    clean_df, val_stats = validate_bhavcopy_df(df)
+    if not val_stats.get("valid"):
+        raise RuntimeError(f"Bhavcopy DataFrame validation failed: {val_stats}")
 
-    # Assign Universe Memberships
-    u_n50_set = set(universes["nifty50"].keys())
-    u_n100_set = set(universes["nifty100"].keys())
-    u_n500_set = set(universes["nifty500"].keys())
-    u_fno_set = universes["fno"]
+    u_n50_set = set(universes.get("nifty50", {}).keys())
+    u_bn_set = set(universes.get("banknifty", {}).keys())
+    u_n100_set = set(universes.get("nifty100", {}).keys())
+    u_n500_set = set(universes.get("nifty500", {}).keys())
+    u_mid_set = set(universes.get("nifty_midcap", {}).keys())
+    u_sml_set = set(universes.get("nifty_smallcap", {}).keys())
+    u_fno_set = set(universes.get("fno", set()))
 
-    df['in_nifty50'] = df['symbol'].isin(u_n50_set)
-    df['in_nifty100'] = df['symbol'].isin(u_n100_set)
-    df['in_nifty500'] = df['symbol'].isin(u_n500_set)
-    df['in_fno'] = df['symbol'].isin(u_fno_set)
-    df['has_universe'] = df['in_nifty50'] | df['in_nifty100'] | df['in_nifty500'] | df['in_fno']
+    clean_df["in_nifty50"] = clean_df["symbol"].isin(u_n50_set)
+    clean_df["in_banknifty"] = clean_df["symbol"].isin(u_bn_set)
+    clean_df["in_nifty100"] = clean_df["symbol"].isin(u_n100_set)
+    clean_df["in_nifty500"] = clean_df["symbol"].isin(u_n500_set)
+    clean_df["in_nifty_midcap"] = clean_df["symbol"].isin(u_mid_set)
+    clean_df["in_nifty_smallcap"] = clean_df["symbol"].isin(u_sml_set)
+    clean_df["in_fno"] = clean_df["symbol"].isin(u_fno_set)
+    clean_df["has_universe"] = (
+        clean_df["in_nifty50"]
+        | clean_df["in_banknifty"]
+        | clean_df["in_nifty100"]
+        | clean_df["in_nifty500"]
+        | clean_df["in_nifty_midcap"]
+        | clean_df["in_nifty_smallcap"]
+        | clean_df["in_fno"]
+    )
 
-    # Map Company Name and Industry
     def get_meta(sym):
-        for u in [universes["nifty50"], universes["nifty100"], universes["nifty500"]]:
+        for u_key in ("nifty50", "nifty100", "nifty500", "nifty_midcap", "nifty_smallcap", "banknifty"):
+            u = universes.get(u_key, {})
             if sym in u:
                 return u[sym]["name"], u[sym]["industry"]
         return sym, "Diversified"
@@ -442,24 +502,54 @@ def process_bhavcopy_df(df: pd.DataFrame, universes: dict, index_data: dict) -> 
             return "banking"
         return INDUSTRY_SECTOR_MAP.get(ind, "infra")
 
-    meta_tuples = [get_meta(s) for s in df['symbol']]
-    df['company_name'] = [m[0] for m in meta_tuples]
-    df['industry'] = [m[1] for m in meta_tuples]
-    df['sector'] = [resolve_sector(s, ind) for s, ind in zip(df['symbol'], df['industry'])]
+    meta_tuples = [get_meta(s) for s in clean_df["symbol"]]
+    clean_df["company_name"] = [m[0] for m in meta_tuples]
+    clean_df["industry"] = [m[1] for m in meta_tuples]
+    clean_df["sector"] = [resolve_sector(s, ind) for s, ind in zip(clean_df["symbol"], clean_df["industry"])]
+    return clean_df
 
-    # 52W High / Low approximations & PE benchmarks
-    df['high52'] = (df['high'] * 1.15).round(2)
-    df['low52'] = (df['low'] * 0.75).round(2)
-    pe_benchmarks = {"banking": 18.5, "it": 29.2, "auto": 27.4, "energy": 16.8, "metals": 18.0, "pharma": 34.0, "fmcg": 52.0, "realty": 42.0, "finserv": 24.0, "infra": 31.0}
-    df['pe'] = df['sector'].map(pe_benchmarks).fillna(25.0)
+
+def process_bhavcopy_df(
+    df: pd.DataFrame,
+    universes: dict,
+    index_data: dict,
+    stocks_history: Optional[Dict[str, List[Dict[str, Any]]]] = None,
+) -> dict:
+    """
+    Executes in-memory vectorized calculations for legacy market_summary.json compatibility:
+    - Universe Breadth (Adv, Dec, Unchanged, ADR)
+    - Sector Gainers/Losers
+    - Active Stock Constituent Payloads (using real 252d H/L when history is available)
+    """
+    print("[*] Processing in-memory Pandas vectorized metrics...")
+    if "has_universe" not in df.columns:
+        df = enrich_bhavcopy_universes(df, universes)
+
+    hist_map = stocks_history or {}
+    real_h52 = []
+    real_l52 = []
+    for _, r in df.iterrows():
+        c_list = hist_map.get(r["symbol"], [])
+        if len(c_list) >= LOOKBACK_52W_SESSIONS:
+            win = c_list[-LOOKBACK_52W_SESSIONS:]
+            real_h52.append(round(max(float(c["high"]) for c in win), 2))
+            real_l52.append(round(min(float(c["low"]) for c in win), 2))
+        else:
+            real_h52.append(None)
+            real_l52.append(None)
+    df["high52"] = real_h52
+    df["low52"] = real_l52
 
     # 1. Vectorized Universe Breadth Metrics
     universe_metrics = {}
     universe_configs = [
         ("nifty50", "NIFTY50", "Nifty 50", "in_nifty50"),
+        ("banknifty", "BANK NIFTY", "Nifty Bank", "in_banknifty"),
         ("fno", "F&O STOCKS", "Nifty 50", "in_fno"),
         ("nifty100", "NIFTY100", "Nifty 100", "in_nifty100"),
-        ("nifty500", "NIFTY500", "Nifty 500", "in_nifty500")
+        ("nifty500", "NIFTY500", "Nifty 500", "in_nifty500"),
+        ("nifty_midcap", "NIFTY MIDCAP", "NIFTY Midcap 100", "in_nifty_midcap"),
+        ("nifty_smallcap", "NIFTY SMALLCAP", "NIFTY Smallcap 100", "in_nifty_smallcap"),
     ]
 
     for u_key, display_name, idx_lookup_key, mask_col in universe_configs:
@@ -472,7 +562,7 @@ def process_bhavcopy_df(df: pd.DataFrame, universes: dict, index_data: dict) -> 
         total_val_cr = float(sub['turnover_cr'].sum())
 
         idx_info = index_data.get(idx_lookup_key, {})
-        idx_val = f"{idx_info.get('close', 25000):,.2f}"
+        idx_val = f"{idx_info.get('close', 0):,.2f}" if idx_info.get('close') else "--"
         idx_chg = f"{'+' if idx_info.get('change_pct', 0) >= 0 else ''}{idx_info.get('change_pct', 0):.2f}%"
         idx_delta = f"{'+' if idx_info.get('points_change', 0) >= 0 else ''}{idx_info.get('points_change', 0):.2f}"
 
@@ -487,8 +577,6 @@ def process_bhavcopy_df(df: pd.DataFrame, universes: dict, index_data: dict) -> 
             "total": total,
             "adr": adr,
             "totalValueCr": f"₹{total_val_cr:,.0f} Cr",
-            "high52": max(1, adv // 3),
-            "low52": max(0, dec // 8)
         }
 
     # 2. Sector Performance & Top Gainers/Losers
@@ -529,12 +617,10 @@ def process_bhavcopy_df(df: pd.DataFrame, universes: dict, index_data: dict) -> 
                 "change": row['change_pct'],
                 "volume": format_volume(row['volume']),
                 "vol_raw": row['volume'],
-                "volMul": 1.25,
                 "high": row['high'],
                 "low": row['low'],
                 "high52": row['high52'],
                 "low52": row['low52'],
-                "pe": row['pe'],
                 "delivery": f"{row['deliv_pct']:.1f}%",
                 "turnover_cr": row['turnover_cr'],
                 "universes": u_list
@@ -557,33 +643,9 @@ def process_bhavcopy_df(df: pd.DataFrame, universes: dict, index_data: dict) -> 
             "losers": losers
         })
 
-    # 3. Complete Constituents for Heatmap
+    # 3. Complete Constituents (sorted by turnover)
     heatmap_df = tracked_df.sort_values(by='turnover_cr', ascending=False)
-    heatmap_stocks = []
-    for _, row in heatmap_df.iterrows():
-        u_list = []
-        if row['in_nifty50']: u_list.append("nifty50")
-        if row['in_nifty100']: u_list.append("nifty100")
-        if row['in_nifty500']: u_list.append("nifty500")
-        if row['in_fno']: u_list.append("fno")
-        heatmap_stocks.append({
-            "symbol": row['symbol'],
-            "name": row['company_name'],
-            "sector": row['sector'],
-            "price": row['close'],
-            "change": row['change_pct'],
-            "volume": format_volume(row['volume']),
-            "vol_raw": row['volume'],
-            "volMul": 1.25,
-            "high": row['high'],
-            "low": row['low'],
-            "high52": row['high52'],
-            "low52": row['low52'],
-            "pe": row['pe'],
-            "delivery": f"{row['deliv_pct']:.1f}%",
-            "turnover_cr": row['turnover_cr'],
-            "universes": u_list
-        })
+    heatmap_stocks = [to_stock_dict(row) for _, row in heatmap_df.iterrows()]
 
     return {
         "universes": universe_metrics,
@@ -637,22 +699,25 @@ def calculate_index_technical_analytics(
     yahoo_symbol: str,
     display_name: str,
     output_filename: str,
-    baseline_defaults: dict
+    baseline_defaults: dict,
+    fallback_candles: Optional[List[Dict[str, Any]]] = None,
 ) -> dict:
     """Computes Highs/Lows Returns Matrix, Multi-Model Pivots, and MA Suite."""
     print(f"[*] Computing {display_name} Technical Analytics...")
     idx_info = index_data.get(index_key, {})
-    curr_close = idx_info.get("close", baseline_defaults.get("close", 23398.10))
-    curr_high = idx_info.get("high", curr_close * 1.002)
-    curr_low = idx_info.get("low", curr_close * 0.998)
+    curr_close = idx_info.get("close", baseline_defaults.get("close", 0.0))
+    curr_high = idx_info.get("high", curr_close)
+    curr_low = idx_info.get("low", curr_close)
     curr_open = idx_info.get("open", curr_close)
     points_change = idx_info.get("points_change", 0.0)
     change_pct = idx_info.get("change_pct", 0.0)
-    pe_val = idx_info.get("pe", baseline_defaults.get("pe", 19.78))
-    pb_val = idx_info.get("pb", baseline_defaults.get("pb", 2.83))
-    div_yield = idx_info.get("div_yield", baseline_defaults.get("div_yield", 1.21))
+    prev_close = idx_info.get("prev_close", round(curr_close - points_change, 2) if curr_close else None)
+    pe_val = idx_info.get("pe")
+    pb_val = idx_info.get("pb")
+    div_yield = idx_info.get("div_yield")
 
     valid_candles = []
+    ist_tz = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
     try:
         url = f"https://query1.finance.yahoo.com/v8/finance/chart/{yahoo_symbol}?range=5y&interval=1d"
         raw_bytes = fetch_url(url, timeout=10)
@@ -662,7 +727,7 @@ def calculate_index_technical_analytics(
         q = res["indicators"]["quote"][0]
         for t, o, h, l, c in zip(timestamps, q.get("open", []), q.get("high", []), q.get("low", []), q.get("close", [])):
             if None not in (t, o, h, l, c):
-                dt = datetime.datetime.fromtimestamp(t)
+                dt = datetime.datetime.fromtimestamp(t, tz=ist_tz)
                 valid_candles.append({
                     "time": t,
                     "date": dt.strftime("%d-%b-%Y"),
@@ -675,20 +740,39 @@ def calculate_index_technical_analytics(
     except Exception as e:
         print(f"    [!] Yahoo chart notice for {display_name}: {e}")
 
+    # Fallback to persisted history store if 5Y fetch failed
+    if not valid_candles and fallback_candles:
+        for bar in fallback_candles:
+            d_obj = datetime.date.fromisoformat(bar["date"])
+            valid_candles.append({
+                "time": int(datetime.datetime.combine(d_obj, datetime.time(15, 30)).timestamp()),
+                "date": d_obj.strftime("%d-%b-%Y"),
+                "date_obj": d_obj,
+                "open": float(bar["open"]),
+                "high": float(bar["high"]),
+                "low": float(bar["low"]),
+                "close": float(bar["close"]),
+            })
+
     date_formatted = trade_date.strftime("%d-%b-%Y")
     if valid_candles:
         last_candle = valid_candles[-1]
-        if last_candle["date"] == date_formatted or abs(last_candle["close"] - curr_close) < 1.0:
+        if curr_close and (last_candle["date"] == date_formatted or abs(last_candle["close"] - curr_close) < 1.0):
+            # Preserve real OHLC if Yahoo has richer range when NSE fallback was flat
+            use_o = curr_open if curr_high > curr_low else last_candle["open"]
+            use_h = curr_high if curr_high > curr_low else last_candle["high"]
+            use_l = curr_low if curr_high > curr_low else last_candle["low"]
             valid_candles[-1] = {
                 "time": last_candle["time"],
                 "date": date_formatted,
                 "date_obj": trade_date,
-                "open": curr_open,
-                "high": curr_high,
-                "low": curr_low,
+                "open": use_o,
+                "high": use_h,
+                "low": use_l,
                 "close": curr_close
             }
-        else:
+            curr_open, curr_high, curr_low = use_o, use_h, use_l
+        elif curr_close:
             valid_candles.append({
                 "time": int(datetime.datetime.combine(trade_date, datetime.time(15, 30)).timestamp()),
                 "date": date_formatted,
@@ -701,7 +785,13 @@ def calculate_index_technical_analytics(
 
     valid_candles.sort(key=lambda x: (x["date_obj"], x["time"]))
     latest_idx = len(valid_candles) - 1
-    latest_close = curr_close if curr_close else (valid_candles[latest_idx]["close"] if valid_candles else 23000.0)
+    latest_close = curr_close if curr_close else (valid_candles[latest_idx]["close"] if valid_candles else 0.0)
+    if len(valid_candles) >= 2 and (points_change == 0.0 or prev_close is None):
+        prior_c = valid_candles[-2]["close"]
+        if prior_c > 0 and latest_close > 0:
+            prev_close = round(prior_c, 2)
+            points_change = round(latest_close - prev_close, 2)
+            change_pct = round((points_change / prev_close) * 100.0, 2)
 
     periods = [
         ("1 Week", 5),
@@ -715,7 +805,7 @@ def calculate_index_technical_analytics(
     ]
 
     returns_matrix = []
-    if valid_candles:
+    if len(valid_candles) >= 2:
         for name, n in periods:
             anchor_target = get_anchor_target_date(trade_date, name)
             target_idx = None
@@ -724,9 +814,13 @@ def calculate_index_technical_analytics(
                     target_idx = idx
                     break
             if target_idx is None:
+                if len(valid_candles) <= n:
+                    continue
                 target_idx = max(0, latest_idx - n)
 
             old_price = valid_candles[target_idx]["close"]
+            if old_price <= 0:
+                continue
             ret_pct = round(((latest_close - old_price) / old_price) * 100.0, 2)
             lookback_slice = valid_candles[target_idx:latest_idx + 1]
             p_high = max(c["high"] for c in lookback_slice)
@@ -743,10 +837,8 @@ def calculate_index_technical_analytics(
                 "high_date": high_candle["date"],
                 "low_date": low_candle["date"]
             })
-    else:
-        returns_matrix = baseline_defaults.get("fallback_returns", [])
 
-    # Moving Averages Suite
+    # Moving Averages Suite (only compute when len(closes) >= period)
     ma_suite = []
     ma_configs = [
         ("5 DMA", "SMA", 5),
@@ -763,7 +855,7 @@ def calculate_index_technical_analytics(
         ("200 EMA", "EMA", 200)
     ]
 
-    closes = [c["close"] for c in valid_candles] if valid_candles else [latest_close] * 250
+    closes = [c["close"] for c in valid_candles]
     for name, m_type, length in ma_configs:
         if len(closes) >= length:
             if m_type == "SMA":
@@ -774,7 +866,7 @@ def calculate_index_technical_analytics(
                 for price in closes[length:]:
                     val = (price - val) * multiplier + val
             dist = round(latest_close - val, 2)
-            pct = round((dist / val) * 100.0, 2)
+            pct = round((dist / val) * 100.0, 2) if val else 0.0
             ma_suite.append({
                 "name": name,
                 "type": m_type,
@@ -824,6 +916,7 @@ def calculate_index_technical_analytics(
             "market_date": date_formatted,
             "index_name": display_name,
             "current_price": round(latest_close, 2),
+            "prev_close": round(prev_close, 2) if prev_close is not None else None,
             "open": round(curr_open, 2),
             "high": round(curr_high, 2),
             "low": round(curr_low, 2),
@@ -847,8 +940,7 @@ def calculate_index_technical_analytics(
     return payload
 
 
-def calculate_nifty_view_analytics(trade_date: datetime.date, index_data: dict, output_dir: str):
-    date_formatted = trade_date.strftime("%d-%b-%Y")
+def calculate_nifty_view_analytics(trade_date: datetime.date, index_data: dict, output_dir: str, fallback_candles: Optional[List[Dict[str, Any]]] = None):
     return calculate_index_technical_analytics(
         trade_date=trade_date,
         index_data=index_data,
@@ -857,18 +949,12 @@ def calculate_nifty_view_analytics(trade_date: datetime.date, index_data: dict, 
         yahoo_symbol="%5ENSEI",
         display_name="NIFTY 50",
         output_filename="nifty_view_data.json",
-        baseline_defaults={
-            "close": 23118.60, "pe": 19.78, "pb": 2.83, "div_yield": 1.21,
-            "fallback_returns": [
-                {"period": "1 Week", "old_price": 23897.70, "return_pct": -3.26, "period_high": 23890.00, "period_low": 23118.60, "high_date": "08-Sep-2026", "low_date": date_formatted},
-                {"period": "1 Month", "old_price": 24471.70, "return_pct": -5.53, "period_high": 24405.20, "period_low": 23118.60, "high_date": "14-Aug-2026", "low_date": date_formatted}
-            ]
-        }
+        baseline_defaults={"close": 0.0},
+        fallback_candles=fallback_candles,
     )
 
 
-def calculate_banknifty_view_analytics(trade_date: datetime.date, index_data: dict, output_dir: str):
-    date_formatted = trade_date.strftime("%d-%b-%Y")
+def calculate_banknifty_view_analytics(trade_date: datetime.date, index_data: dict, output_dir: str, fallback_candles: Optional[List[Dict[str, Any]]] = None):
     return calculate_index_technical_analytics(
         trade_date=trade_date,
         index_data=index_data,
@@ -877,14 +963,83 @@ def calculate_banknifty_view_analytics(trade_date: datetime.date, index_data: di
         yahoo_symbol="%5ENSEBANK",
         display_name="BANK NIFTY",
         output_filename="banknifty_view_data.json",
-        baseline_defaults={
-            "close": 55794.75, "pe": 13.39, "pb": 1.70, "div_yield": 0.69,
-            "fallback_returns": [
-                {"period": "1 Week", "old_price": 57369.65, "return_pct": -2.74, "period_high": 57426.85, "period_low": 55794.75, "high_date": "08-Sep-2026", "low_date": date_formatted},
-                {"period": "1 Month", "old_price": 57446.25, "return_pct": -2.88, "period_high": 58024.95, "period_low": 55794.75, "high_date": "31-Aug-2026", "low_date": date_formatted}
-            ]
-        }
+        baseline_defaults={"close": 0.0},
+        fallback_candles=fallback_candles,
     )
+
+
+def build_and_export_market_intelligence(
+    trade_date: datetime.date,
+    df: pd.DataFrame,
+    universes: dict,
+    index_data: dict,
+    output_dir: str,
+    enable_network_backfill: bool = True,
+) -> Tuple[dict, dict, dict]:
+    """
+    Execute the complete Stage 2 -> Stage 4 intelligence pipeline:
+    - Enrich & validate daily Bhavcopy
+    - Update & validate rolling historical OHLCV store
+    - Run modular intelligence calculations
+    - Export market_intelligence.json alongside preserved legacy JSONs
+    """
+    enriched_df = enrich_bhavcopy_universes(df, universes)
+    tracked_df = enriched_df[enriched_df["has_universe"]].copy()
+
+    # Stage 2: Update & validate historical OHLCV store
+    history_store = update_and_load_history(
+        data_dir=output_dir,
+        trade_date=trade_date,
+        tracked_df=tracked_df,
+        index_data=index_data,
+        enable_network_backfill=enable_network_backfill,
+    )
+    stocks_history = history_store.get("stocks", {})
+    indices_history = history_store.get("indices", {})
+
+    # Stage 3: Execute modular intelligence calculations
+    market_overview = build_market_overview(index_data, indices_history=indices_history)
+    breadth_cards = compute_all_market_breadth(enriched_df, index_data)
+    stock_indicators = compute_all_stock_indicators(tracked_df, stocks_history)
+    performers = compute_performers_intelligence(tracked_df, market_overview, stock_indicators)
+    high_low_intel = compute_52w_high_low_intelligence(tracked_df, stocks_history)
+    recovery_fall = compute_recovery_and_fall_intelligence(tracked_df)
+    volume_turnover = compute_volume_turnover_intelligence(tracked_df, stocks_history)
+    relative_strength = compute_relative_strength_suite(tracked_df, stocks_history, indices_history)
+    tech_overview = compute_technical_market_overview(indices_history, market_overview)
+
+    generated_at = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    ist_tz = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+    generated_at_ist = datetime.datetime.now(ist_tz).strftime("%d-%b-%Y %H:%M IST")
+
+    intelligence_payload = {
+        "meta": {
+            "generated_at": generated_at,
+            "generated_at_ist": generated_at_ist,
+            "market_date": trade_date.strftime("%d-%b-%Y"),
+            "market_date_iso": trade_date.isoformat(),
+            "source": "National Stock Exchange of India (Official EOD Bhavcopy) & Historical EOD Store",
+            "status": "FINALIZED",
+            "tracked_equities": int(len(tracked_df)),
+            "history_stocks_available": int(sum(1 for s in tracked_df["symbol"] if len(stocks_history.get(s, [])) >= LOOKBACK_52W_SESSIONS)),
+        },
+        "market_overview": market_overview,
+        "market_breadth": breadth_cards,
+        "performers": performers,
+        "high_low_intelligence": high_low_intel,
+        "intraday_recovery_fall": recovery_fall,
+        "volume_turnover": volume_turnover,
+        "relative_strength": relative_strength,
+        "technical_market_overview": tech_overview,
+    }
+
+    intel_path = os.path.join(output_dir, "market_intelligence.json")
+    if len(tracked_df) > 0:
+        with open(intel_path, "w", encoding="utf-8") as f:
+            json.dump(intelligence_payload, f, separators=(",", ":"), ensure_ascii=False)
+        print(f"[OK] Consolidated Market Intelligence exported to: {intel_path}")
+
+    return intelligence_payload, enriched_df, history_store
 
 
 def main():
@@ -900,10 +1055,28 @@ def main():
         # 2. Fetch index constituent universes
         universes = load_universe_lists()
 
-        # 3. In-memory vectorized calculations (Breadth, ADR, Sectors, Heatmap)
-        processed = process_bhavcopy_df(df, universes, index_data)
+        output_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+        os.makedirs(output_dir, exist_ok=True)
 
-        # 4. Build Structured Payload
+        # 3. Historical validation + Modular Intelligence Engine + market_intelligence.json
+        _, enriched_df, history_store = build_and_export_market_intelligence(
+            trade_date=trade_date,
+            df=df,
+            universes=universes,
+            index_data=index_data,
+            output_dir=output_dir,
+            enable_network_backfill=True,
+        )
+
+        # 4. Preserved Legacy Vectorized Calculations (market_summary.json & advance_decline_data.json)
+        processed = process_bhavcopy_df(
+            enriched_df,
+            universes,
+            index_data,
+            stocks_history=history_store.get("stocks", {}),
+        )
+
+        # 5. Build Structured Legacy Payload
         payload = {
             "meta": {
                 "generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
@@ -918,10 +1091,6 @@ def main():
             "sectors": processed["sectors"],
             "stocks": processed["stocks"]
         }
-
-        # 5. Export clean JSON files to data/
-        output_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
-        os.makedirs(output_dir, exist_ok=True)
 
         market_summary_path = os.path.join(output_dir, "market_summary.json")
         adv_dec_path = os.path.join(output_dir, "advance_decline_data.json")
@@ -940,12 +1109,13 @@ def main():
             print(f"    - {adv_dec_path}")
 
         # 6. Technical Analytics for Nifty 50 & Bank Nifty
-        calculate_nifty_view_analytics(trade_date, index_data, output_dir)
-        calculate_banknifty_view_analytics(trade_date, index_data, output_dir)
+        indices_hist = history_store.get("indices", {})
+        calculate_nifty_view_analytics(trade_date, index_data, output_dir, fallback_candles=indices_hist.get("Nifty 50"))
+        calculate_banknifty_view_analytics(trade_date, index_data, output_dir, fallback_candles=indices_hist.get("Nifty Bank"))
 
         elapsed = time.time() - t_start
         print("=" * 70)
-        print(f"[OK] STREAMLINED PIPELINE EXECUTION COMPLETED IN {elapsed:.2f} SECONDS (< 15s target)!")
+        print(f"[OK] STREAMLINED PIPELINE EXECUTION COMPLETED IN {elapsed:.2f} SECONDS!")
         print("=" * 70)
 
     except Exception as e:

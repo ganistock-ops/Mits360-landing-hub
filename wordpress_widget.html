@@ -1,77 +1,71 @@
 <!-- ==========================================================================
-     MITS 360 Market Intelligence - Standalone WordPress / Elementor Widget
-     Alpha Terminal Dark Theme (Self-Contained HTML + Scoped CSS + ES6 JS)
+     MITS 360° Market Intelligence - Institutional EOD Terminal Widget
+     Theme: Institutional Obsidian & Quantitative Telemetry
+     Usage: Embed directly into WordPress Elementor HTML Widget (Full Width)
      ========================================================================== -->
 
-<!-- Google Fonts Preconnect & Loading -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-/* ==========================================================================
-   SCOPED ALPHA TERMINAL DARK STYLING
-   All styles strictly scoped to #mits360-terminal-root to prevent any
-   conflicts with WordPress themes, Elementor, Divi, or Gutenberg styles.
-   ========================================================================== */
+/* Host page overflow safeguard for WordPress / Elementor */
+html, body {
+  overflow-x: hidden;
+}
 
 #mits360-terminal-root {
-  /* Color Tokens */
-  --m360-bg-core: #06090e;
-  --m360-bg-surface: #0a0f18;
-  --m360-bg-surface-elevated: #111827;
-  --m360-bg-card: rgba(16, 24, 39, 0.85);
-  --m360-bg-card-hover: rgba(26, 38, 62, 0.9);
-  
-  --m360-border-subtle: rgba(255, 255, 255, 0.08);
-  --m360-border-medium: rgba(56, 189, 248, 0.2);
-  --m360-border-focus: #00f0ff;
-  
-  --m360-bull-bright: #00e676;
-  --m360-bull-dark: rgba(0, 230, 118, 0.14);
-  --m360-bull-text: #69f0ae;
+  --m-bg-void: #05080f;
+  --m-bg-surface: #0b111e;
+  --m-bg-card: #0f172a;
+  --m-bg-card-alt: rgba(15, 23, 42, 0.85);
+  --m-bg-elevated: #162238;
 
-  --m360-bear-bright: #ff3366;
-  --m360-bear-dark: rgba(255, 51, 102, 0.14);
-  --m360-bear-text: #ff80ab;
+  --m-border: rgba(148, 163, 184, 0.14);
+  --m-border-strong: rgba(56, 189, 248, 0.28);
 
-  --m360-neutral-blue: #00f0ff;
-  --m360-accent-gold: #f59e0b;
-  --m360-unchanged: #94a3b8;
-  
-  --m360-text-primary: #f8fafc;
-  --m360-text-secondary: #94a3b8;
-  --m360-text-muted: #64748b;
-  
-  --m360-font-display: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --m360-font-mono: 'JetBrains Mono', 'Space Mono', monospace;
-  --m360-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --m-green: #00e676;
+  --m-green-soft: rgba(0, 230, 118, 0.12);
+  --m-green-border: rgba(0, 230, 118, 0.32);
 
-  /* Reset host container */
+  --m-red: #ff4d6d;
+  --m-red-soft: rgba(255, 77, 109, 0.12);
+  --m-red-border: rgba(255, 77, 109, 0.32);
+
+  --m-cyan: #00d4ff;
+  --m-cyan-soft: rgba(0, 212, 255, 0.12);
+  --m-cyan-border: rgba(0, 212, 255, 0.32);
+
+  --m-amber: #f59e0b;
+  --m-amber-soft: rgba(245, 158, 11, 0.12);
+
+  --m-text-1: #f8fafc;
+  --m-text-2: #94a3b8;
+  --m-text-3: #64748b;
+
+  --m-font-display: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --m-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --m-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
   all: initial;
   display: block;
   width: 100%;
-  max-width: 1560px;
-  margin: 0 auto;
-  padding: 10px 16px 40px 16px;
-  background-color: var(--m360-bg-core);
-  color: var(--m360-text-primary);
-  font-family: var(--m360-font-body);
+  max-width: 100%;
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at 12% 4%, rgba(0, 212, 255, 0.08) 0%, transparent 38%),
+    radial-gradient(circle at 88% 12%, rgba(0, 230, 118, 0.05) 0%, transparent 40%),
+    linear-gradient(180deg, #05080f 0%, #070b14 100%);
+  color: var(--m-text-1);
+  font-family: var(--m-font-body);
   font-size: 14px;
   line-height: 1.5;
-  box-sizing: border-box;
-  background-image: 
-    radial-gradient(circle at 15% 10%, rgba(0, 240, 255, 0.05) 0%, transparent 40%),
-    radial-gradient(circle at 85% 80%, rgba(0, 230, 118, 0.04) 0%, transparent 50%),
-    linear-gradient(to bottom, rgba(6, 9, 14, 0.95), rgba(6, 9, 14, 0.98));
-  border-radius: 16px;
-  border: 1px solid var(--m360-border-subtle);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
-  position: relative;
-  overflow: hidden;
+  padding: 20px 16px 48px 16px;
+  overflow-x: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--m-border);
 }
 
-/* Scoped universal box-sizing */
 #mits360-terminal-root *,
 #mits360-terminal-root *::before,
 #mits360-terminal-root *::after {
@@ -80,1716 +74,1580 @@
   padding: 0;
 }
 
-/* Clean reset for common WordPress style bleeds */
-#mits360-terminal-root p,
 #mits360-terminal-root h1,
 #mits360-terminal-root h2,
 #mits360-terminal-root h3,
-#mits360-terminal-root ul,
-#mits360-terminal-root li,
+#mits360-terminal-root h4,
+#mits360-terminal-root p,
 #mits360-terminal-root button,
-#mits360-terminal-root input {
+#mits360-terminal-root a,
+#mits360-terminal-root table {
   font-family: inherit;
   color: inherit;
-  border: none;
+}
+
+#mits360-terminal-root button {
   background: none;
-  list-style: none;
-  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+#mits360-terminal-root .m-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
 }
 
 #mits360-terminal-root .font-mono {
-  font-family: var(--m360-font-mono) !important;
+  font-family: var(--m-font-mono) !important;
+  font-variant-numeric: tabular-nums;
 }
 
-/* Header & Hero Branding */
-#mits360-terminal-root .terminal-header {
+/* --- Top Header & Telemetry Strip --- */
+#mits360-terminal-root .m-header {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  padding: 16px 0;
-  border-bottom: 1px solid var(--m360-border-subtle);
-  margin-bottom: 18px;
-  flex-wrap: wrap;
   gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--m-border);
 }
 
-#mits360-terminal-root .brand-section {
+#mits360-terminal-root .m-brand-wrap {
   display: flex;
   align-items: center;
   gap: 14px;
 }
 
-#mits360-terminal-root .brand-radar {
+#mits360-terminal-root .m-brand-mark {
   width: 44px;
   height: 44px;
-  border-radius: 10px;
-  background: linear-gradient(135deg, rgba(0, 240, 255, 0.2), rgba(0, 230, 118, 0.1));
-  border: 1px solid rgba(0, 240, 255, 0.4);
+  border-radius: 11px;
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.18), rgba(0, 230, 118, 0.12));
+  border: 1px solid var(--m-cyan-border);
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 0 15px rgba(0, 240, 255, 0.2);
+  flex-shrink: 0;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.14);
 }
 
-#mits360-terminal-root .brand-radar-inner {
-  width: 14px;
-  height: 14px;
-  background: var(--m360-neutral-blue);
-  border-radius: 50%;
-  box-shadow: 0 0 10px var(--m360-neutral-blue);
-  animation: m360-pulse 2s infinite ease-in-out;
-}
-
-@keyframes m360-pulse {
-  0%, 100% { transform: scale(0.85); opacity: 0.8; }
-  50% { transform: scale(1.15); opacity: 1; filter: drop-shadow(0 0 6px var(--m360-neutral-blue)); }
-}
-
-#mits360-terminal-root .brand-text h1 {
-  font-family: var(--m360-font-display);
+#mits360-terminal-root .m-brand-title {
+  font-family: var(--m-font-display);
   font-size: 22px;
   font-weight: 800;
-  letter-spacing: -0.5px;
+  letter-spacing: -0.4px;
+  color: #ffffff;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  color: #ffffff;
 }
 
-#mits360-terminal-root .alpha-badge {
+#mits360-terminal-root .m-badge-eod {
+  font-family: var(--m-font-mono);
   font-size: 10px;
   font-weight: 700;
+  letter-spacing: 1px;
   text-transform: uppercase;
-  letter-spacing: 1.2px;
-  color: var(--m360-neutral-blue);
-  background: rgba(0, 240, 255, 0.1);
-  border: 1px solid rgba(0, 240, 255, 0.3);
   padding: 3px 8px;
-  border-radius: 4px;
-  font-family: var(--m360-font-mono);
+  border-radius: 5px;
+  background: var(--m-cyan-soft);
+  color: var(--m-cyan);
+  border: 1px solid var(--m-cyan-border);
 }
 
-#mits360-terminal-root .alpha-badge.live {
-  color: var(--m360-bull-bright);
-  background: var(--m360-bull-dark);
-  border-color: rgba(0, 230, 118, 0.4);
-  box-shadow: 0 0 10px rgba(0, 230, 118, 0.2);
-}
-
-#mits360-terminal-root .brand-subtitle {
-  font-size: 13px;
-  color: var(--m360-text-secondary);
-  letter-spacing: 0.2px;
+#mits360-terminal-root .m-brand-sub {
+  font-size: 12.5px;
+  color: var(--m-text-2);
   margin-top: 2px;
 }
 
-#mits360-terminal-root .market-status-pill {
+#mits360-terminal-root .m-telemetry-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+#mits360-terminal-root .m-meta-pill {
+  font-family: var(--m-font-mono);
+  font-size: 11.5px;
+  color: var(--m-text-2);
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid var(--m-border);
+  padding: 6px 12px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#mits360-terminal-root .m-meta-pill strong {
+  color: var(--m-text-1);
+  font-weight: 700;
+}
+
+#mits360-terminal-root .m-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--m-cyan);
+  box-shadow: 0 0 8px var(--m-cyan);
+}
+
+/* --- Section Quick Nav --- */
+#mits360-terminal-root .m-nav-strip {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 4px 0;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+#mits360-terminal-root .m-nav-strip::-webkit-scrollbar {
+  display: none;
+}
+
+#mits360-terminal-root .m-nav-pill {
+  white-space: nowrap;
+  font-family: var(--m-font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--m-text-2);
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid var(--m-border);
+  padding: 7px 13px;
+  border-radius: 8px;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+#mits360-terminal-root .m-nav-pill:hover,
+#mits360-terminal-root .m-nav-pill.active {
+  color: #ffffff;
+  background: rgba(0, 212, 255, 0.12);
+  border-color: var(--m-cyan-border);
+}
+
+/* --- Section Headings --- */
+#mits360-terminal-root .m-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  scroll-margin-top: 20px;
+}
+
+#mits360-terminal-root .m-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+#mits360-terminal-root .m-section-title {
+  font-family: var(--m-font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.2px;
   display: flex;
   align-items: center;
   gap: 8px;
-  background: rgba(17, 24, 39, 0.8);
-  border: 1px solid var(--m360-border-subtle);
-  padding: 8px 16px;
-  border-radius: 20px;
-  font-family: var(--m360-font-mono);
-  font-size: 12px;
-  color: var(--m360-text-secondary);
 }
 
-#mits360-terminal-root .status-indicator {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--m360-bull-bright);
-  box-shadow: 0 0 8px var(--m360-bull-bright);
+#mits360-terminal-root .m-section-sub {
+  font-size: 12.5px;
+  color: var(--m-text-2);
 }
 
-/* Marquee / Index Pulse Strip */
-#mits360-terminal-root .index-pulse-strip {
-  background: rgba(10, 15, 24, 0.8);
-  border: 1px solid var(--m360-border-subtle);
-  border-radius: 12px;
-  padding: 10px 18px;
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  overflow-x: auto;
-  margin-bottom: 22px;
-  scrollbar-width: none;
+/* --- Toggle Buttons --- */
+#mits360-terminal-root .m-toggle-group {
+  display: inline-flex;
+  background: rgba(11, 17, 30, 0.9);
+  border: 1px solid var(--m-border);
+  border-radius: 8px;
+  padding: 3px;
+  gap: 3px;
 }
-#mits360-terminal-root .index-pulse-strip::-webkit-scrollbar { display: none; }
 
-#mits360-terminal-root .pulse-item {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  white-space: nowrap;
-  font-family: var(--m360-font-mono);
-  font-size: 13px;
-  padding-right: 16px;
-  border-right: 1px solid var(--m360-border-subtle);
+#mits360-terminal-root .m-toggle-btn {
+  font-family: var(--m-font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--m-text-2);
+  padding: 5px 11px;
+  border-radius: 6px;
 }
-#mits360-terminal-root .pulse-item:last-child { border-right: none; }
 
-#mits360-terminal-root .pulse-name { color: var(--m360-text-secondary); font-weight: 600; font-size: 12px; }
-#mits360-terminal-root .pulse-val { font-weight: 700; color: var(--m360-text-primary); }
+#mits360-terminal-root .m-toggle-btn.active {
+  background: rgba(0, 212, 255, 0.15);
+  color: var(--m-cyan);
+  border: 1px solid var(--m-cyan-border);
+}
 
-#mits360-terminal-root .delta-pill {
+/* --- Semantic Colors --- */
+#mits360-terminal-root .c-bull { color: var(--m-green) !important; }
+#mits360-terminal-root .c-bear { color: var(--m-red) !important; }
+#mits360-terminal-root .c-cyan { color: var(--m-cyan) !important; }
+#mits360-terminal-root .c-muted { color: var(--m-text-2) !important; }
+
+#mits360-terminal-root .pill {
+  font-family: var(--m-font-mono);
   font-size: 11px;
   font-weight: 700;
-  padding: 2px 6px;
-  border-radius: 4px;
+  padding: 3px 8px;
+  border-radius: 5px;
   display: inline-flex;
   align-items: center;
-  gap: 3px;
-  font-family: var(--m360-font-mono);
+  gap: 4px;
+  white-space: nowrap;
 }
-#mits360-terminal-root .delta-pill.bullish { background: var(--m360-bull-dark); color: var(--m360-bull-bright); }
-#mits360-terminal-root .delta-pill.bearish { background: var(--m360-bear-dark); color: var(--m360-bear-bright); }
-#mits360-terminal-root .delta-pill.vix-neutral { background: rgba(56, 189, 248, 0.12); color: var(--m360-neutral-blue); }
 
-/* Universe Tabs & Search */
-#mits360-terminal-root .universe-nav-wrapper {
+#mits360-terminal-root .pill-bull {
+  background: var(--m-green-soft);
+  color: var(--m-green);
+  border: 1px solid var(--m-green-border);
+}
+
+#mits360-terminal-root .pill-bear {
+  background: var(--m-red-soft);
+  color: var(--m-red);
+  border: 1px solid var(--m-red-border);
+}
+
+#mits360-terminal-root .pill-neutral {
+  background: var(--m-cyan-soft);
+  color: var(--m-cyan);
+  border: 1px solid var(--m-cyan-border);
+}
+
+/* --- Base Cards & Grids --- */
+#mits360-terminal-root .m-card {
+  background: linear-gradient(160deg, rgba(15, 23, 42, 0.92) 0%, rgba(10, 16, 29, 0.96) 100%);
+  border: 1px solid var(--m-border);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+#mits360-terminal-root .m-card-head {
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  margin-bottom: 20px;
-  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+#mits360-terminal-root .m-card-title {
+  font-family: var(--m-font-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+#mits360-terminal-root .m-card-sub {
+  font-size: 11px;
+  color: var(--m-text-3);
+  margin-top: 2px;
+}
+
+#mits360-terminal-root .m-grid-4 {
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 14px;
 }
 
-#mits360-terminal-root .universe-tabs {
-  display: flex;
-  background: rgba(10, 15, 24, 0.9);
-  border: 1px solid var(--m360-border-subtle);
-  border-radius: 10px;
-  padding: 4px;
-  gap: 4px;
-  overflow-x: auto;
-}
-
-#mits360-terminal-root .tab-btn {
-  color: var(--m360-text-secondary);
-  font-family: var(--m360-font-display);
-  font-size: 13px;
-  font-weight: 600;
-  padding: 8px 16px;
-  border-radius: 7px;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  white-space: nowrap;
-}
-#mits360-terminal-root .tab-btn:hover { color: #ffffff; background: rgba(255, 255, 255, 0.05); }
-#mits360-terminal-root .tab-btn.active {
-  background: rgba(0, 240, 255, 0.12);
-  color: #ffffff;
-  border: 1px solid rgba(0, 240, 255, 0.35);
-  box-shadow: 0 0 15px rgba(0, 240, 255, 0.15);
-}
-
-#mits360-terminal-root .tab-count-badge {
-  font-family: var(--m360-font-mono);
-  font-size: 11px;
-  padding: 2px 6px;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.08);
-  color: var(--m360-text-secondary);
-}
-#mits360-terminal-root .tab-btn.active .tab-count-badge { background: rgba(0, 240, 255, 0.25); color: #e0faff; }
-
-#mits360-terminal-root .quick-terminal-search { position: relative; min-width: 260px; }
-#mits360-terminal-root .search-input {
-  width: 100%;
-  background: rgba(10, 15, 24, 0.85);
-  border: 1px solid var(--m360-border-subtle);
-  color: var(--m360-text-primary);
-  font-family: var(--m360-font-mono);
-  font-size: 13px;
-  padding: 8px 12px 8px 34px;
-  border-radius: 8px;
-  outline: none;
-  transition: all 0.2s ease;
-}
-#mits360-terminal-root .search-input:focus {
-  border-color: var(--m360-neutral-blue);
-  box-shadow: 0 0 10px rgba(0, 240, 255, 0.2);
-}
-#mits360-terminal-root .search-icon {
-  position: absolute;
-  left: 10px;
-  top: 50%;
-  transform: translateY(-50%);
-  color: var(--m360-text-muted);
-  pointer-events: none;
-  font-size: 14px;
-}
-
-/* Market Breadth & ADR */
-#mits360-terminal-root .market-breadth-card {
-  background: var(--m360-bg-card);
-  border: 1px solid var(--m360-border-subtle);
-  border-radius: 14px;
-  padding: 18px 20px;
-  margin-bottom: 24px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-}
-
-#mits360-terminal-root .breadth-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  margin-bottom: 14px;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-#mits360-terminal-root .breadth-title-group h2 {
-  font-family: var(--m360-font-display);
-  font-size: 15px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.8px;
-  color: var(--m360-text-secondary);
-}
-#mits360-terminal-root .active-universe-name { color: var(--m360-neutral-blue); font-family: var(--m360-font-mono); }
-
-#mits360-terminal-root .adr-metric-badge {
-  display: flex;
-  align-items: baseline;
-  gap: 10px;
-  background: rgba(6, 9, 14, 0.8);
-  border: 1px solid var(--m360-border-subtle);
-  padding: 6px 14px;
-  border-radius: 8px;
-}
-#mits360-terminal-root .adr-metric-label { font-size: 11px; color: var(--m360-text-secondary); text-transform: uppercase; font-weight: 600; }
-#mits360-terminal-root .adr-ratio-value { font-family: var(--m360-font-mono); font-size: 20px; font-weight: 800; color: var(--m360-bull-bright); }
-#mits360-terminal-root .adr-sentiment-tag {
-  font-size: 10px;
-  padding: 3px 6px;
-  border-radius: 4px;
-  font-weight: 700;
-  text-transform: uppercase;
-  font-family: var(--m360-font-mono);
-}
-#mits360-terminal-root .adr-sentiment-tag.bullish { background: var(--m360-bull-dark); color: var(--m360-bull-bright); border: 1px solid rgba(0, 230, 118, 0.3); }
-#mits360-terminal-root .adr-sentiment-tag.bearish { background: var(--m360-bear-dark); color: var(--m360-bear-bright); border: 1px solid rgba(255, 51, 102, 0.3); }
-
-#mits360-terminal-root .adr-progress-container { margin-bottom: 12px; }
-#mits360-terminal-root .adr-progress-bar {
-  display: flex;
-  height: 12px;
-  border-radius: 6px;
-  overflow: hidden;
-  background: rgba(255, 255, 255, 0.05);
-  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5);
-  gap: 2px;
-}
-#mits360-terminal-root .adr-segment { height: 100%; transition: width 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
-#mits360-terminal-root .adr-segment.advances { background: linear-gradient(90deg, #00b050, #00e676); box-shadow: 0 0 10px rgba(0, 230, 118, 0.3); }
-#mits360-terminal-root .adr-segment.unchanged { background: #64748b; }
-#mits360-terminal-root .adr-segment.declines { background: linear-gradient(90deg, #ff3366, #c2185b); box-shadow: 0 0 10px rgba(255, 51, 102, 0.3); }
-
-#mits360-terminal-root .breadth-stats-row {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-  gap: 12px;
-  margin-top: 12px;
-}
-#mits360-terminal-root .stat-pill-box {
-  background: rgba(10, 15, 24, 0.6);
-  border: 1px solid var(--m360-border-subtle);
-  border-radius: 8px;
-  padding: 8px 12px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-#mits360-terminal-root .stat-pill-label { font-size: 11px; color: var(--m360-text-secondary); display: flex; align-items: center; gap: 4px; }
-#mits360-terminal-root .stat-pill-val { font-family: var(--m360-font-mono); font-weight: 700; font-size: 14px; }
-#mits360-terminal-root .val-green { color: var(--m360-bull-bright); }
-#mits360-terminal-root .val-red { color: var(--m360-bear-bright); }
-#mits360-terminal-root .val-neutral { color: var(--m360-text-secondary); }
-#mits360-terminal-root .val-cyan { color: var(--m360-neutral-blue); }
-
-/* Main Grid Layout */
-#mits360-terminal-root .terminal-grid-section {
+#mits360-terminal-root .m-grid-3 {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 24px;
-}
-@media (min-width: 1100px) {
-  #mits360-terminal-root .terminal-grid-section { grid-template-columns: 1.35fr 1fr; }
+  gap: 14px;
 }
 
-#mits360-terminal-root .panel-card {
-  background: var(--m360-bg-card);
-  border: 1px solid var(--m360-border-subtle);
-  border-radius: 14px;
-  padding: 20px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-}
-
-#mits360-terminal-root .panel-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 16px;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-#mits360-terminal-root .panel-title {
-  font-family: var(--m360-font-display);
-  font-size: 17px;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: #ffffff;
-}
-#mits360-terminal-root .panel-title-badge {
-  font-size: 10px;
-  font-family: var(--m360-font-mono);
-  padding: 2px 6px;
-  border-radius: 4px;
-  background: rgba(255, 255, 255, 0.05);
-  color: var(--m360-text-secondary);
-  border: 1px solid var(--m360-border-subtle);
-}
-
-#mits360-terminal-root .btn-toggle-group {
-  display: flex;
-  background: rgba(10, 15, 24, 0.8);
-  border: 1px solid var(--m360-border-subtle);
-  border-radius: 7px;
-  padding: 2px;
-  gap: 2px;
-}
-#mits360-terminal-root .btn-toggle-pill {
-  color: var(--m360-text-secondary);
-  font-size: 11px;
-  font-weight: 600;
-  padding: 4px 10px;
-  border-radius: 5px;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-#mits360-terminal-root .btn-toggle-pill:hover { color: #fff; }
-#mits360-terminal-root .btn-toggle-pill.active { background: rgba(255, 255, 255, 0.12); color: #fff; }
-#mits360-terminal-root .btn-toggle-pill.active.bull-mode { background: var(--m360-bull-dark); color: var(--m360-bull-bright); border: 1px solid rgba(0, 230, 118, 0.3); }
-#mits360-terminal-root .btn-toggle-pill.active.bear-mode { background: var(--m360-bear-dark); color: var(--m360-bear-bright); border: 1px solid rgba(255, 51, 102, 0.3); }
-
-/* Heatmap Grid */
-#mits360-terminal-root .heatmap-view-container { display: flex; flex-direction: column; gap: 14px; }
-#mits360-terminal-root .heatmap-sector-group {
-  background: rgba(10, 15, 24, 0.5);
-  border: 1px solid rgba(255, 255, 255, 0.04);
-  border-radius: 9px;
-  padding: 12px;
-}
-#mits360-terminal-root .sector-group-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 8px;
-  padding-bottom: 6px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-}
-#mits360-terminal-root .sector-name-label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--m360-text-secondary); }
-#mits360-terminal-root .sector-delta-mini { font-family: var(--m360-font-mono); font-size: 11px; font-weight: 700; }
-
-#mits360-terminal-root .heatmap-tiles-grid {
+#mits360-terminal-root .m-grid-2 {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-  gap: 8px;
+  grid-template-columns: 1fr;
+  gap: 14px;
 }
 
-#mits360-terminal-root .heat-tile {
-  border-radius: 7px;
-  padding: 8px 10px;
-  cursor: default;
+@media (min-width: 640px) {
+  #mits360-terminal-root .m-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #mits360-terminal-root .m-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #mits360-terminal-root .m-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1024px) {
+  #mits360-terminal-root .m-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #mits360-terminal-root .m-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* --- Section 1: Market Overview Cards & Table --- */
+#mits360-terminal-root .m-hero-index-card {
+  background: linear-gradient(155deg, rgba(17, 26, 46, 0.95) 0%, rgba(11, 17, 30, 0.98) 100%);
+  border: 1px solid var(--m-border);
+  border-radius: 12px;
+  padding: 16px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  min-height: 64px;
-  border: 1px solid transparent;
-  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  gap: 10px;
   position: relative;
   overflow: hidden;
 }
-#mits360-terminal-root .heat-tile:hover {
-  transform: translateY(-2px) scale(1.02);
-  z-index: 5;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6), 0 0 12px rgba(0, 240, 255, 0.35);
-  border-color: rgba(0, 240, 255, 0.45);
+
+#mits360-terminal-root .m-hero-index-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--m-cyan), transparent);
+  opacity: 0.6;
 }
 
-#mits360-terminal-root .heat-super-bull { background: linear-gradient(135deg, rgba(0, 180, 80, 0.45), rgba(0, 230, 118, 0.65)); border-color: rgba(0, 230, 118, 0.5); }
-#mits360-terminal-root .heat-bull { background: linear-gradient(135deg, rgba(6, 120, 60, 0.35), rgba(16, 185, 129, 0.45)); border-color: rgba(16, 185, 129, 0.3); }
-#mits360-terminal-root .heat-neutral-bull { background: linear-gradient(135deg, rgba(6, 78, 59, 0.3), rgba(16, 185, 129, 0.25)); border-color: rgba(16, 185, 129, 0.2); }
-#mits360-terminal-root .heat-neutral { background: rgba(30, 41, 59, 0.4); border-color: rgba(148, 163, 184, 0.15); }
-#mits360-terminal-root .heat-neutral-bear { background: linear-gradient(135deg, rgba(127, 29, 29, 0.3), rgba(220, 38, 38, 0.25)); border-color: rgba(239, 68, 68, 0.2); }
-#mits360-terminal-root .heat-bear { background: linear-gradient(135deg, rgba(153, 27, 27, 0.4), rgba(239, 68, 68, 0.45)); border-color: rgba(239, 68, 68, 0.3); }
-#mits360-terminal-root .heat-super-bear { background: linear-gradient(135deg, rgba(185, 28, 28, 0.5), rgba(255, 51, 102, 0.65)); border-color: rgba(255, 51, 102, 0.5); }
-
-#mits360-terminal-root .tile-top {
+#mits360-terminal-root .m-idx-top {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 6px;
-  line-height: 1.25;
-  width: 100%;
+  gap: 8px;
 }
-#mits360-terminal-root .tile-ticker {
-  font-family: var(--m360-font-mono);
-  font-size: 12px;
+
+#mits360-terminal-root .m-idx-name {
+  font-family: var(--m-font-display);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--m-text-2);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+#mits360-terminal-root .m-idx-price {
+  font-family: var(--m-font-mono);
+  font-size: 24px;
   font-weight: 800;
   color: #ffffff;
-  letter-spacing: 0.2px;
+  letter-spacing: -0.4px;
+}
+
+#mits360-terminal-root .m-idx-subrow {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--m-font-mono);
+  font-size: 11px;
+  color: var(--m-text-3);
+}
+
+#mits360-terminal-root .m-range-bar {
+  height: 5px;
+  background: rgba(148, 163, 184, 0.14);
+  border-radius: 999px;
+  position: relative;
+  margin: 4px 0 2px 0;
+}
+
+#mits360-terminal-root .m-range-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--m-cyan);
+  border: 1.5px solid #ffffff;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#mits360-terminal-root .m-index-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 10px;
+}
+
+#mits360-terminal-root .m-index-mini-card {
+  background: rgba(11, 17, 30, 0.8);
+  border: 1px solid var(--m-border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* --- Tables (Scrollable on Mobile) --- */
+#mits360-terminal-root .m-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--m-border);
+  border-radius: 10px;
+  background: rgba(8, 13, 24, 0.75);
+}
+
+#mits360-terminal-root table.m-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+#mits360-terminal-root table.m-table th {
+  padding: 10px 12px;
+  font-family: var(--m-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--m-text-3);
+  background: rgba(15, 23, 42, 0.9);
+  border-bottom: 1px solid var(--m-border);
+}
+
+#mits360-terminal-root table.m-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+  font-family: var(--m-font-mono);
+  color: var(--m-text-1);
+}
+
+#mits360-terminal-root table.m-table tr:last-child td {
+  border-bottom: none;
+}
+
+#mits360-terminal-root table.m-table td.m-text-col {
+  font-family: var(--m-font-body);
+}
+
+/* --- Section 2: Market Breadth Cards --- */
+#mits360-terminal-root .m-breadth-card {
+  background: linear-gradient(160deg, rgba(15, 23, 42, 0.92), rgba(10, 16, 29, 0.96));
+  border: 1px solid var(--m-border);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#mits360-terminal-root .m-breadth-bar {
+  height: 10px;
+  border-radius: 999px;
+  overflow: hidden;
+  display: flex;
+  background: rgba(148, 163, 184, 0.14);
+  gap: 1.5px;
+}
+
+#mits360-terminal-root .m-seg-adv { background: var(--m-green); }
+#mits360-terminal-root .m-seg-unch { background: #64748b; }
+#mits360-terminal-root .m-seg-dec { background: var(--m-red); }
+
+#mits360-terminal-root .m-breadth-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+#mits360-terminal-root .m-bstat {
+  background: rgba(7, 11, 20, 0.65);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+  border-radius: 8px;
+  padding: 7px 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+#mits360-terminal-root .m-bstat-lbl {
+  font-size: 10px;
+  color: var(--m-text-3);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+#mits360-terminal-root .m-bstat-val {
+  font-family: var(--m-font-mono);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#mits360-terminal-root .m-breadth-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--m-font-mono);
+  font-size: 11px;
+  color: var(--m-text-2);
+  padding-top: 8px;
+  border-top: 1px solid rgba(148, 163, 184, 0.08);
+}
+
+/* --- Compact Stock List Rows Inside Cards --- */
+#mits360-terminal-root .m-stock-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+#mits360-terminal-root .m-stock-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 11px;
+  border-radius: 8px;
+  background: rgba(7, 11, 20, 0.65);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+#mits360-terminal-root .m-row-left {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 2px;
+}
+
+#mits360-terminal-root .m-sym {
+  font-family: var(--m-font-mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #ffffff;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  min-width: 0;
-  flex: 1 1 auto;
 }
-#mits360-terminal-root .tile-change {
-  font-family: var(--m360-font-mono);
+
+#mits360-terminal-root .m-sub-meta {
+  font-family: var(--m-font-mono);
+  font-size: 10.5px;
+  color: var(--m-text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#mits360-terminal-root .m-row-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  flex-shrink: 0;
+  gap: 2px;
+}
+
+#mits360-terminal-root .m-price {
+  font-family: var(--m-font-mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--m-text-1);
+}
+
+#mits360-terminal-root .m-empty-state {
+  text-align: center;
+  padding: 24px 12px;
+  font-family: var(--m-font-mono);
+  font-size: 12px;
+  color: var(--m-text-3);
+  background: rgba(7, 11, 20, 0.45);
+  border-radius: 8px;
+  border: 1px dashed rgba(148, 163, 184, 0.16);
+}
+
+#mits360-terminal-root .m-view-all-btn {
+  font-family: var(--m-font-mono);
   font-size: 11px;
   font-weight: 700;
-  color: #ffffff;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  color: var(--m-cyan);
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--m-cyan-border);
+  background: var(--m-cyan-soft);
   white-space: nowrap;
-  flex-shrink: 0;
-  margin-left: auto;
-  text-align: right;
-}
-#mits360-terminal-root .tile-bottom {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 6px;
-  line-height: 1.2;
-  margin-top: 4px;
-  width: 100%;
-}
-#mits360-terminal-root .tile-price {
-  font-family: var(--m360-font-mono);
-  font-size: 11px;
-  font-weight: 600;
-  color: rgba(255, 255, 255, 0.85);
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-#mits360-terminal-root .tile-vol {
-  font-size: 10px;
-  color: rgba(255, 255, 255, 0.65);
-  font-family: var(--m360-font-mono);
-  white-space: nowrap;
-  flex-shrink: 0;
-  margin-left: auto;
-  text-align: right;
-  display: inline-flex;
-  align-items: center;
-}
-#mits360-terminal-root .tile-vol:not(:empty)::before {
-  content: "•";
-  margin-right: 4px;
-  opacity: 0.45;
-  font-size: 8px;
-  display: inline-block;
-  vertical-align: middle;
 }
 
-#mits360-terminal-root .heatmap-legend {
+#mits360-terminal-root .m-view-all-btn:hover {
+  background: rgba(0, 212, 255, 0.22);
+}
+
+/* --- Recovery / Fall Range Position Bar --- */
+#mits360-terminal-root .m-pos-track {
+  width: 84px;
+  height: 5px;
+  background: rgba(148, 163, 184, 0.16);
+  border-radius: 999px;
+  position: relative;
+  overflow: hidden;
+  margin-top: 3px;
+}
+
+#mits360-terminal-root .m-pos-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+/* --- Technical Market Overview Cards --- */
+#mits360-terminal-root .m-tech-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+#mits360-terminal-root .m-tech-box {
+  background: rgba(7, 11, 20, 0.65);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+  border-radius: 8px;
+  padding: 9px 10px;
   display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+#mits360-terminal-root .m-rsi-bar {
+  height: 5px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--m-red) 0%, var(--m-cyan) 50%, var(--m-green) 100%);
+  position: relative;
+  margin-top: 4px;
+}
+
+#mits360-terminal-root .m-rsi-marker {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid #05080f;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#mits360-terminal-root .m-tech-interp {
+  font-size: 11.5px;
+  color: var(--m-text-2);
+  padding-top: 8px;
+  border-top: 1px solid rgba(148, 163, 184, 0.1);
+  line-height: 1.45;
+}
+
+/* --- View All Modal --- */
+#mits360-terminal-root .m-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 14, 0.8);
+  backdrop-filter: blur(4px);
+  z-index: 9999;
+  display: none;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  margin-top: 14px;
-  padding-top: 10px;
-  border-top: 1px solid var(--m360-border-subtle);
-  font-size: 10px;
-  color: var(--m360-text-secondary);
-  font-family: var(--m360-font-mono);
-}
-#mits360-terminal-root .legend-scale-bar {
-  height: 6px;
-  width: 180px;
-  border-radius: 3px;
-  background: linear-gradient(to right, #ff3366, #ef4444, #334155, #10b981, #00e676);
-}
-
-/* Movers & Shakers */
-#mits360-terminal-root .sectors-list-container { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
-#mits360-terminal-root .sector-row-card {
-  display: grid;
-  grid-template-columns: 28px 1.4fr 1fr 1fr 18px;
-  align-items: center;
-  padding: 10px 14px;
-  background: rgba(10, 15, 24, 0.7);
-  border: 1px solid var(--m360-border-subtle);
-  border-radius: 8px;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-#mits360-terminal-root .sector-row-card:hover {
-  background: rgba(20, 29, 46, 0.85);
-  border-color: rgba(0, 240, 255, 0.3);
-  transform: translateX(3px);
-}
-#mits360-terminal-root .sector-row-card.selected {
-  background: rgba(0, 240, 255, 0.08);
-  border: 1px solid rgba(0, 240, 255, 0.45);
-  box-shadow: 0 0 12px rgba(0, 240, 255, 0.12);
-}
-#mits360-terminal-root .sector-rank-badge { font-family: var(--m360-font-mono); font-size: 10px; font-weight: 700; color: var(--m360-text-muted); }
-#mits360-terminal-root .sector-info-name { font-weight: 600; font-size: 13px; color: var(--m360-text-primary); }
-#mits360-terminal-root .sector-mcap { font-size: 10px; color: var(--m360-text-muted); }
-#mits360-terminal-root .sector-row-change { font-family: var(--m360-font-mono); font-size: 12px; font-weight: 700; text-align: right; padding-right: 8px; }
-#mits360-terminal-root .sector-row-adr { display: flex; flex-direction: column; gap: 2px; }
-#mits360-terminal-root .sector-mini-track { height: 4px; border-radius: 2px; background: rgba(255, 255, 255, 0.08); overflow: hidden; display: flex; }
-#mits360-terminal-root .sector-mini-adv { background: var(--m360-bull-bright); }
-#mits360-terminal-root .sector-mini-dec { background: var(--m360-bear-bright); }
-#mits360-terminal-root .sector-adr-ratio-text { font-size: 9px; color: var(--m360-text-secondary); font-family: var(--m360-font-mono); }
-#mits360-terminal-root .sector-arrow { color: var(--m360-text-muted); font-size: 13px; text-align: right; }
-#mits360-terminal-root .sector-row-card.selected .sector-arrow { color: var(--m360-neutral-blue); }
-
-/* Drill-Down Panel */
-#mits360-terminal-root .sector-drilldown-box {
-  background: rgba(10, 15, 24, 0.9);
-  border: 1px solid rgba(0, 240, 255, 0.25);
-  border-radius: 10px;
   padding: 16px;
-  box-shadow: 0 0 20px rgba(0, 240, 255, 0.1);
 }
-#mits360-terminal-root .drilldown-header {
+
+#mits360-terminal-root .m-modal-backdrop.open {
+  display: flex;
+}
+
+#mits360-terminal-root .m-modal-box {
+  width: 100%;
+  max-width: 720px;
+  max-height: 85vh;
+  background: #0b111e;
+  border: 1px solid var(--m-border-strong);
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+}
+
+#mits360-terminal-root .m-modal-head {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--m-border);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-bottom: 10px;
-  border-bottom: 1px solid var(--m360-border-subtle);
-  margin-bottom: 12px;
-}
-#mits360-terminal-root .drilldown-sector-title { font-family: var(--m360-font-display); font-size: 15px; font-weight: 700; display: flex; align-items: center; gap: 8px; color: #fff; }
-#mits360-terminal-root .drilldown-split-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
-@media (min-width: 580px) {
-  #mits360-terminal-root .drilldown-split-grid { grid-template-columns: 1fr 1fr; }
+  gap: 12px;
 }
 
-#mits360-terminal-root .movers-column { display: flex; flex-direction: column; gap: 8px; }
-#mits360-terminal-root .movers-column-header { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; padding-bottom: 4px; }
-#mits360-terminal-root .movers-column-header.gainers { color: var(--m360-bull-bright); }
-#mits360-terminal-root .movers-column-header.losers { color: var(--m360-bear-bright); }
+#mits360-terminal-root .m-modal-body {
+  padding: 16px 18px;
+  overflow-y: auto;
+}
 
-#mits360-terminal-root .mover-stock-item {
+#mits360-terminal-root .m-modal-close {
+  font-family: var(--m-font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--m-text-2);
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--m-border);
+}
+
+/* --- Loading & Error States --- */
+#mits360-terminal-root .m-loading-panel,
+#mits360-terminal-root .m-error-panel {
+  padding: 36px 20px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid var(--m-border);
+  background: rgba(11, 17, 30, 0.8);
+  font-family: var(--m-font-mono);
+  color: var(--m-text-2);
+}
+
+#mits360-terminal-root .m-footer {
+  border-top: 1px solid var(--m-border);
+  padding-top: 16px;
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: rgba(17, 24, 39, 0.6);
-  border: 1px solid var(--m360-border-subtle);
-  padding: 8px 10px;
-  border-radius: 7px;
-  cursor: default;
-  transition: all 0.2s ease;
-}
-#mits360-terminal-root .mover-stock-item:hover { background: rgba(25, 36, 58, 0.85); border-color: rgba(255, 255, 255, 0.2); }
-#mits360-terminal-root .mover-symbol { font-family: var(--m360-font-mono); font-size: 12px; font-weight: 700; color: #fff; display: block; }
-#mits360-terminal-root .mover-vol { font-size: 9px; color: var(--m360-text-muted); display: block; }
-#mits360-terminal-root .mover-price { font-family: var(--m360-font-mono); font-size: 11px; color: var(--m360-text-primary); display: block; text-align: right; }
-#mits360-terminal-root .mover-delta { font-family: var(--m360-font-mono); font-size: 11px; font-weight: 700; display: block; text-align: right; }
-
-#mits360-terminal-root .terminal-footer {
-  border-top: 1px solid var(--m360-border-subtle);
-  padding: 16px 0 0 0;
-  margin-top: 24px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  color: var(--m360-text-muted);
-  font-size: 11px;
   flex-wrap: wrap;
+  justify-content: space-between;
   gap: 10px;
-}
-#mits360-terminal-root .footer-hub-badge { color: var(--m360-neutral-blue); font-family: var(--m360-font-mono); font-weight: 600; }
-
-/* Responsive adjustments for WordPress / Elementor embedding */
-@media (max-width: 768px) {
-  #mits360-terminal-root .terminal-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 14px;
-  }
-  #mits360-terminal-root .universe-nav-wrapper {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 12px;
-  }
-  #mits360-terminal-root .universe-tabs {
-    overflow-x: auto;
-    width: 100%;
-  }
-  #mits360-terminal-root .search-box-container {
-    width: 100%;
-  }
-  #mits360-terminal-root .sector-row-card {
-    grid-template-columns: 24px 1.2fr 1fr 18px;
-  }
-  #mits360-terminal-root .sector-row-adr {
-    display: none;
-  }
+  font-family: var(--m-font-mono);
+  font-size: 11px;
+  color: var(--m-text-3);
 }
 
-/* Mobile Screens under 600px - Stock Card & Layout Optimization */
-@media (max-width: 600px) {
+@media (max-width: 639px) {
   #mits360-terminal-root {
-    padding: 8px 10px 30px 10px !important;
-    border-radius: 12px !important;
+    padding: 14px 10px 36px 10px;
+    border-radius: 10px;
   }
-  #mits360-terminal-root .panel-card {
-    padding: 12px 10px !important;
+  #mits360-terminal-root .m-brand-title {
+    font-size: 18px;
   }
-  #mits360-terminal-root .heatmap-sector-group {
-    padding: 8px 8px !important;
-    margin-bottom: 10px !important;
-  }
-  #mits360-terminal-root .sector-group-header {
-    margin-bottom: 6px !important;
-    padding-bottom: 6px !important;
-  }
-  #mits360-terminal-root .sector-name-label {
-    font-size: 11px !important;
-  }
-  #mits360-terminal-root .heatmap-tiles-grid {
-    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)) !important;
-    gap: 6px !important;
-  }
-  #mits360-terminal-root .heat-tile {
-    padding: 7px 8px !important;
-    min-height: 58px !important;
-    border-radius: 6px !important;
-  }
-  #mits360-terminal-root .tile-top {
-    display: flex !important;
-    justify-content: space-between !important;
-    align-items: center !important;
-    gap: 4px !important;
-    line-height: 1.25 !important;
-    width: 100% !important;
-  }
-  #mits360-terminal-root .tile-ticker {
-    font-size: 12px !important;
-    font-weight: 800 !important;
-    letter-spacing: 0.2px !important;
-    white-space: nowrap !important;
-    overflow: hidden !important;
-    text-overflow: ellipsis !important;
-    min-width: 0 !important;
-    flex: 1 1 auto !important;
-  }
-  #mits360-terminal-root .tile-change {
-    font-size: 11px !important;
-    font-weight: 700 !important;
-    white-space: nowrap !important;
-    flex-shrink: 0 !important;
-    margin-left: auto !important;
-    text-align: right !important;
-  }
-  #mits360-terminal-root .tile-bottom {
-    display: flex !important;
-    justify-content: space-between !important;
-    align-items: center !important;
-    gap: 4px !important;
-    line-height: 1.2 !important;
-    margin-top: 4px !important;
-    width: 100% !important;
-  }
-  #mits360-terminal-root .tile-price {
-    font-size: 11px !important;
-    font-weight: 600 !important;
-    white-space: nowrap !important;
-    flex-shrink: 0 !important;
-  }
-  #mits360-terminal-root .tile-vol {
-    font-size: 10px !important;
-    white-space: nowrap !important;
-    flex-shrink: 0 !important;
-    margin-left: auto !important;
-    text-align: right !important;
-    display: inline-flex !important;
-    align-items: center !important;
-  }
-  #mits360-terminal-root .tile-vol:not(:empty)::before {
-    content: "•";
-    margin-right: 3px;
-    opacity: 0.45;
-    font-size: 8px;
-    display: inline-block;
-    vertical-align: middle;
-  }
-  #mits360-terminal-root .breadth-stats-row {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 8px !important;
-  }
-  #mits360-terminal-root .mover-stock-item {
-    padding: 7px 8px !important;
-  }
-}
-
-@media (max-width: 480px) {
-  #mits360-terminal-root .heatmap-tiles-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 6px !important;
+  #mits360-terminal-root .m-idx-price {
+    font-size: 21px;
   }
 }
 </style>
 
-<!-- Terminal Root Layout -->
 <div id="mits360-terminal-root">
+  <div class="m-container">
 
-  <!-- 1. Header & Hero Branding -->
-  <header class="terminal-header">
-    <div class="brand-section">
-      <div class="brand-radar" aria-hidden="true">
-        <div class="brand-radar-inner"></div>
-      </div>
-      <div class="brand-text">
-        <h1>MITS 360 <span class="alpha-badge">Alpha Terminal</span> <span class="alpha-badge live" id="m360DataSourceBadge">LIVE NSE EOD</span></h1>
-        <p class="brand-subtitle">Indian Equities Institutional Market Intelligence &amp; EOD Telemetry</p>
-      </div>
-    </div>
-
-    <div class="market-status-pill">
-      <div class="status-indicator" title="Live Telemetry"></div>
-      <span class="terminal-clock" id="m360TerminalClock">Loading NSE EOD Telemetry...</span>
-    </div>
-  </header>
-
-  <!-- 2. Market Index Pulse Marquee Strip -->
-  <section class="index-pulse-strip" id="m360TickerPulseStrip" aria-label="Key Market Tickers"></section>
-
-  <!-- 3. Universe Navigation & Search -->
-  <nav class="universe-nav-wrapper" aria-label="Equities Universe Selector">
-    <div class="universe-tabs" role="tablist">
-      <button class="tab-btn active" data-universe="nifty50">
-        Nifty 50 <span class="tab-count-badge">50</span>
-      </button>
-      <button class="tab-btn" data-universe="fno">
-        F&amp;O Stocks <span class="tab-count-badge">213</span>
-      </button>
-      <button class="tab-btn" data-universe="nifty100">
-        Nifty 100 <span class="tab-count-badge">100</span>
-      </button>
-      <button class="tab-btn" data-universe="nifty500">
-        Nifty 500 <span class="tab-count-badge">501</span>
-      </button>
-    </div>
-
-    <div class="quick-terminal-search">
-      <span class="search-icon" aria-hidden="true">🔍</span>
-      <input type="text" id="m360TerminalSearch" class="search-input" placeholder="Search ticker or company..." autocomplete="off">
-    </div>
-  </nav>
-
-  <!-- 4. Market Breadth & ADR Progress Bar -->
-  <section class="market-breadth-card">
-    <div class="breadth-header">
-      <div class="breadth-title-group">
-        <h2>Market Breadth &bull; <span class="active-universe-name" id="m360ActiveUniverseName">NIFTY 50</span></h2>
-      </div>
-
-      <div class="adr-metric-badge">
-        <span class="adr-metric-label">ADR Ratio</span>
-        <span class="adr-ratio-value" id="m360AdrRatioVal">--</span>
-        <span class="adr-sentiment-tag bullish" id="m360AdrSentimentTag">CALCULATING</span>
-      </div>
-    </div>
-
-    <div class="adr-progress-container">
-      <div class="adr-progress-bar">
-        <div class="adr-segment advances" id="m360AdrSegmentAdv" style="width: 50%;"></div>
-        <div class="adr-segment unchanged" id="m360AdrSegmentUnch" style="width: 5%;"></div>
-        <div class="adr-segment declines" id="m360AdrSegmentDec" style="width: 45%;"></div>
-      </div>
-    </div>
-
-    <div class="breadth-stats-row">
-      <div class="stat-pill-box">
-        <span class="stat-pill-label"><span style="color: var(--m360-bull-bright);">▲</span> Advances</span>
-        <span class="stat-pill-val val-green" id="m360AdvCountVal">--</span>
-      </div>
-      <div class="stat-pill-box">
-        <span class="stat-pill-label"><span style="color: var(--m360-bear-bright);">▼</span> Declines</span>
-        <span class="stat-pill-val val-red" id="m360DecCountVal">--</span>
-      </div>
-      <div class="stat-pill-box">
-        <span class="stat-pill-label"><span style="color: var(--m360-unchanged);">&bull;</span> Unchanged</span>
-        <span class="stat-pill-val val-neutral" id="m360UnchCountVal">--</span>
-      </div>
-      <div class="stat-pill-box">
-        <span class="stat-pill-label">Total Traded Value</span>
-        <span class="stat-pill-val val-cyan" id="m360StatTotalValue">--</span>
-      </div>
-      <div class="stat-pill-box">
-        <span class="stat-pill-label">52W Highs / Lows</span>
-        <span class="stat-pill-val font-mono"><span class="val-green" id="m360Stat52wHighs">--</span> / <span class="val-red" id="m360Stat52wLows">--</span></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. Main Content Grid -->
-  <div class="terminal-grid-section">
-    <!-- Column A: Heatmap -->
-    <section class="panel-card">
-      <div class="panel-header">
-        <div class="panel-title">
-          <span>Performance Heatmap</span>
-          <span class="panel-title-badge">% Change EOD</span>
+    <!-- Top Header -->
+    <header class="m-header">
+      <div class="m-brand-wrap">
+        <div class="m-brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+          </svg>
         </div>
-        <div class="btn-toggle-group">
-          <button class="btn-toggle-pill active" data-heatmap-mode="grouped">Sectors</button>
-          <button class="btn-toggle-pill" data-heatmap-mode="flat">Flat Grid</button>
+        <div>
+          <h1 class="m-brand-title">
+            MITS 360&deg; Market Intelligence
+            <span class="m-badge-eod">NSE EOD TERMINAL</span>
+          </h1>
+          <p class="m-brand-sub">End-of-Day Institutional Market Overview, Breadth, Liquidity &amp; Quantitative Technicals</p>
         </div>
       </div>
 
-      <div class="heatmap-view-container" id="m360HeatmapContainer"></div>
-
-      <div class="heatmap-legend" aria-hidden="true">
-        <span>-3.0%</span>
-        <div class="legend-scale-bar"></div>
-        <span>+3.0%</span>
-      </div>
-    </section>
-
-    <!-- Column B: Movers & Shakers -->
-    <section class="panel-card">
-      <div class="panel-header">
-        <div class="panel-title">
-          <span>Top 10 Core Sectors</span>
-          <span class="panel-title-badge">Movers &amp; Shakers</span>
+      <div class="m-telemetry-meta">
+        <div class="m-meta-pill">
+          <span class="m-status-dot" aria-hidden="true"></span>
+          <span>EOD Date: <strong id="mEodDate">--</strong></span>
         </div>
-        <div class="btn-toggle-group">
-          <button class="btn-toggle-pill active bull-mode" data-sector-filter="best">Best</button>
-          <button class="btn-toggle-pill" data-sector-filter="worst">Worst</button>
-          <button class="btn-toggle-pill" data-sector-filter="all">All 10</button>
+        <div class="m-meta-pill">
+          <span>Updated: <strong id="mUpdatedAt">--</strong></span>
+        </div>
+        <div class="m-meta-pill">
+          <span>Universe: <strong id="mTrackedCount">--</strong></span>
         </div>
       </div>
+    </header>
 
-      <div class="sectors-list-container" id="m360SectorsList" role="list"></div>
+    <!-- Section Navigation -->
+    <nav class="m-nav-strip" aria-label="Dashboard Sections">
+      <button class="m-nav-pill active" data-scroll="sec-overview">Market Overview</button>
+      <button class="m-nav-pill" data-scroll="sec-breadth">Market Breadth</button>
+      <button class="m-nav-pill" data-scroll="sec-performers">Best &amp; Worst</button>
+      <button class="m-nav-pill" data-scroll="sec-52w">52W High / Low</button>
+      <button class="m-nav-pill" data-scroll="sec-range">Recovery &amp; Fall</button>
+      <button class="m-nav-pill" data-scroll="sec-volume">Volume &amp; Turnover</button>
+      <button class="m-nav-pill" data-scroll="sec-rs">Relative Strength &amp; Beta</button>
+      <button class="m-nav-pill" data-scroll="sec-technicals">Technical Overview</button>
+    </nav>
 
-      <div class="sector-drilldown-box">
-        <div class="drilldown-header">
-          <div class="drilldown-sector-title">
-            <span id="m360DrilldownSectorName">Nifty Sector</span>
-            <span class="delta-pill bullish" id="m360DrilldownSectorPill">+0.00%</span>
+    <!-- Loading / Error Banner -->
+    <div id="mLoadingState" class="m-loading-panel">
+      Loading verified NSE End-of-Day market intelligence datasets...
+    </div>
+    <div id="mErrorState" class="m-error-panel" style="display:none;">
+      <p id="mErrorText">Unable to load EOD market intelligence dataset.</p>
+      <button id="mRetryBtn" class="m-view-all-btn" style="margin-top:12px;">Retry Fetch</button>
+    </div>
+
+    <!-- Main Content (revealed when JSON loads) -->
+    <main id="mDashboardMain" style="display:none; flex-direction:column; gap:28px;">
+
+      <!-- 1. Market Overview -->
+      <section class="m-section" id="sec-overview">
+        <div class="m-section-head">
+          <div>
+            <h2 class="m-section-title">Market Overview</h2>
+            <p class="m-section-sub">Latest EOD index closes, day changes, previous closes, and intraday ranges (non-live EOD telemetry)</p>
+          </div>
+          <div class="m-toggle-group">
+            <button class="m-toggle-btn active" data-ov-view="cards">Cards</button>
+            <button class="m-toggle-btn" data-ov-view="table">Full Table</button>
           </div>
         </div>
+        <div class="m-grid-4" id="mBenchmarkHeroGrid"></div>
+        <div id="mIndicesCardsWrap" class="m-index-mini-grid"></div>
+        <div id="mIndicesTableWrap" class="m-table-wrap" style="display:none;">
+          <table class="m-table">
+            <thead>
+              <tr>
+                <th>Index</th>
+                <th>EOD Close</th>
+                <th>Change</th>
+                <th>Change %</th>
+                <th>Prev Close</th>
+                <th>Day High</th>
+                <th>Day Low</th>
+              </tr>
+            </thead>
+            <tbody id="mIndicesTableBody"></tbody>
+          </table>
+        </div>
+      </section>
 
-        <div class="drilldown-split-grid">
-          <div class="movers-column">
-            <div class="movers-column-header gainers">▲ Top Gainers</div>
-            <div id="m360GainersList"></div>
-          </div>
-          <div class="movers-column">
-            <div class="movers-column-header losers">▼ Top Decliners</div>
-            <div id="m360LosersList"></div>
+      <!-- 2. Market Breadth -->
+      <section class="m-section" id="sec-breadth">
+        <div class="m-section-head">
+          <div>
+            <h2 class="m-section-title">Market Breadth &mdash; Advance / Decline</h2>
+            <p class="m-section-sub">Constituent-level EOD participation across major NSE market-cap indices</p>
           </div>
         </div>
-      </div>
-    </section>
+        <div class="m-grid-3" id="mBreadthGrid"></div>
+      </section>
+
+      <!-- 3. Best & Worst Performing Stocks and Indices -->
+      <section class="m-section" id="sec-performers">
+        <div class="m-section-head">
+          <div>
+            <h2 class="m-section-title">Best &amp; Worst Performers</h2>
+            <p class="m-section-sub">Top EOD movers and technically qualified Bullish / Bearish stocks (max 5 shown initially)</p>
+          </div>
+        </div>
+        <div class="m-grid-3" id="mPerformersGrid"></div>
+      </section>
+
+      <!-- 4. New 52-Week High / Low Intelligence -->
+      <section class="m-section" id="sec-52w">
+        <div class="m-section-head">
+          <div>
+            <h2 class="m-section-title">New 52-Week High / Low Intelligence</h2>
+            <p class="m-section-sub" id="m52wSub">252-trading-session extremes and proximity alerts from historical EOD OHLC</p>
+          </div>
+        </div>
+        <div class="m-grid-2" id="m52wGrid"></div>
+      </section>
+
+      <!-- 5. Recovery From Low / Fall From High -->
+      <section class="m-section" id="sec-range">
+        <div class="m-section-head">
+          <div>
+            <h2 class="m-section-title">Recovery From Day Low / Fall From Day High</h2>
+            <p class="m-section-sub">Intraday price rejection and close-position analysis from daily EOD OHLC</p>
+          </div>
+        </div>
+        <div class="m-grid-2" id="mRecoveryFallGrid"></div>
+      </section>
+
+      <!-- 6. Most Active / Turnover Intelligence -->
+      <section class="m-section" id="sec-volume">
+        <div class="m-section-head">
+          <div>
+            <h2 class="m-section-title">Most Active &amp; Turnover Intelligence</h2>
+            <p class="m-section-sub">Liquidity leaders, 20-day volume surges, and 3-day consecutive volume accumulation</p>
+          </div>
+        </div>
+        <div class="m-grid-3" id="mVolumeGrid"></div>
+      </section>
+
+      <!-- 7. Nifty vs Stocks – Relative Strength & Beta -->
+      <section class="m-section" id="sec-rs">
+        <div class="m-section-head">
+          <div>
+            <h2 class="m-section-title">Nifty 50 Relative Strength &amp; Beta</h2>
+            <p class="m-section-sub" id="mRsSub">Date-matched 1-Year outperformance (Return &minus; Nifty Return) and historical Beta</p>
+          </div>
+          <span class="pill pill-neutral" id="mBenchmark1yPill">Nifty 1Y: --</span>
+        </div>
+        <div class="m-grid-3" id="mRsGrid"></div>
+      </section>
+
+      <!-- 8. Technical Market Overview -->
+      <section class="m-section" id="sec-technicals">
+        <div class="m-section-head">
+          <div>
+            <h2 class="m-section-title">Technical Market Overview</h2>
+            <p class="m-section-sub">Wilder RSI(14), Moving Average alignment, MACD(12,26,9), ATR(14), and Bollinger Bands(20,2)</p>
+          </div>
+        </div>
+        <div class="m-grid-3" id="mTechOverviewGrid"></div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="m-footer">
+      <div><span class="c-cyan" style="font-weight:700;">MITS 360&deg;</span> &bull; Free Indian Equities EOD Market Intelligence</div>
+      <div id="mFooterSource">Source: National Stock Exchange of India (Official EOD Bhavcopy) &bull; Non-Live EOD Analytics</div>
+    </footer>
+
   </div>
 
-  <!-- Footer -->
-  <footer class="terminal-footer">
-    <div>
-      <span class="footer-hub-badge">MITS360.CO.IN</span>
-      <span>&bull; Market Intelligence Engine</span>
+  <!-- View All Modal -->
+  <div id="mViewAllModal" class="m-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="mModalTitle">
+    <div class="m-modal-box">
+      <div class="m-modal-head">
+        <h3 id="mModalTitle" class="m-card-title">All Qualifying Records</h3>
+        <button id="mModalClose" class="m-modal-close">ESC / Close</button>
+      </div>
+      <div id="mModalBody" class="m-modal-body"></div>
     </div>
-    <div>
-      <span>Alpha Terminal Dark Edition &bull; Auto-synced with NSE Bhavcopy</span>
-    </div>
-  </footer>
-
+  </div>
 </div>
 
-
-<!-- ==========================================================================
-     SELF-CONTAINED JAVASCRIPT LOGIC
-     ========================================================================== -->
 <script>
 (function () {
   'use strict';
 
-  // --- Configuration ---
-  const GITHUB_USERNAME = "ganistock-ops";
-  const GITHUB_REPO     = "Mits360-landing-hub";
-  const GITHUB_BRANCH   = "main";
-  
-  // Multi-tier candidate endpoints (local paths, GitHub raw endpoints, CDN)
-  const LOCAL_DATA_URL  = 'data/market_summary.json';
-  const LOCAL_ALT_URL   = 'data/advance_decline_data.json';
-  const REMOTE_DATA_URL = `https://raw.githubusercontent.com/${GITHUB_USERNAME}/${GITHUB_REPO}/${GITHUB_BRANCH}/data/market_summary.json`;
-  const REMOTE_ALT_URL  = `https://raw.githubusercontent.com/${GITHUB_USERNAME}/${GITHUB_REPO}/${GITHUB_BRANCH}/data/advance_decline_data.json`;
-  const CDN_DATA_URL    = `https://cdn.jsdelivr.net/gh/${GITHUB_USERNAME}/${GITHUB_REPO}@${GITHUB_BRANCH}/data/market_summary.json`;
-
-  const ENDPOINT_CANDIDATES = [
-    LOCAL_DATA_URL,
-    LOCAL_ALT_URL,
-    REMOTE_DATA_URL,
-    REMOTE_ALT_URL,
-    CDN_DATA_URL
+  const ENDPOINTS = [
+    'data/market_intelligence.json',
+    '/wp-content/uploads/data/market_intelligence.json',
+    'https://raw.githubusercontent.com/ganistock-ops/Mits360-landing-hub/main/data/market_intelligence.json',
+    'https://cdn.jsdelivr.net/gh/ganistock-ops/Mits360-landing-hub@main/data/market_intelligence.json'
   ];
 
-  // Dynamic cache-busting (?_t= or &_t=)
-  function buildCacheBustedUrl(url) {
-    const sep = url.includes('?') ? '&' : '?';
-    return `${url}${sep}_t=${Date.now()}`;
-  }
+  const $ = (id) => document.getElementById(id);
+  let intelData = null;
 
-  function getDynamicDateString() {
-    const d = new Date();
-    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-    const day = String(d.getDate()).padStart(2, '0');
-    const month = months[d.getMonth()];
-    const year = d.getFullYear();
-    return `${day}-${month}-${year}`;
-  }
-
-  // Known Banking symbols
-  const BANK_SYMBOLS = new Set([
-    'HDFCBANK', 'ICICIBANK', 'SBIN', 'KOTAKBANK', 'AXISBANK', 'INDUSINDBK',
-    'BANKBARODA', 'PNB', 'AUBANK', 'FEDERALBNK', 'IDFCFIRSTB', 'BANDHANBNK',
-    'CANBK', 'UNIONBANK', 'INDIANB', 'UCOBANK', 'CENTRALBK', 'MAHABANK',
-    'IOB', 'PSB', 'BANKINDIA', 'JKBANK', 'KARURVYSYA', 'CITYUNIONB',
-    'RBLBANK', 'CUB', 'SOUTHBANK', 'CSBBANK', 'EQUITASBNK', 'UJJIVANSFB',
-    'ESAFSFB', 'UTKARSHBNK', 'SURYODAY'
-  ]);
-
-  // Known Financial Services symbols (Non-banking NBFC, Insurance, AMCs, Exchanges)
-  const FINSERV_SYMBOLS = new Set([
-    'BAJFINANCE', 'BAJAJFINSV', 'CHOLAFIN', 'SHRIRAMFIN', 'MUTHOOTFIN', 
-    'PFC', 'RECLTD', 'LICHSGFIN', 'HDFCLIFE', 'SBILIFE', 'ICICIPRULI', 
-    'ICICIGI', 'LICI', 'JIOFIN', 'IRFC', 'POLICYBZR', 'MCX', 'BSE', 
-    'GROWW', 'PAYTM', 'CREDITACC', 'ABSLAMC', 'FIVESTAR', 'PIRAMALFIN',
-    'MANAPPURAM', 'POONAWALLA', 'SUNDARMFIN', 'M&MFIN', 'HUDCO'
-  ]);
-
-  // --- Comprehensive Embedded Fallback Dataset ---
-  const FALLBACK_DATA = {
-    meta: { market_date: "02-Oct-2026", source: "National Stock Exchange of India (NSE EOD Verified)" },
-    ticker_pulse: [
-      { symbol: "NIFTY 50", price: "25,388.90", change: "+0.78%", isPositive: true },
-      { symbol: "BANK NIFTY", price: "52,145.30", change: "+1.24%", isPositive: true },
-      { symbol: "SENSEX", price: "83,184.80", change: "+0.71%", isPositive: true },
-      { symbol: "INDIA VIX", price: "12.82", change: "-4.18%", isPositive: false, isVix: true },
-      { symbol: "NIFTY IT", price: "42,890.10", change: "-0.82%", isPositive: false },
-      { symbol: "NIFTY AUTO", price: "26,420.50", change: "+1.88%", isPositive: true },
-      { symbol: "NIFTY REALTY", price: "1,085.40", change: "+3.12%", isPositive: true },
-      { symbol: "NIFTY METAL", price: "9,640.25", change: "+2.45%", isPositive: true }
-    ],
-    universes: {
-      nifty50: { name: "NIFTY 50", adv: 34, dec: 14, unch: 2, adr: 2.43, totalValueCr: "₹82,450 Cr", high52: 18, low52: 0 },
-      fno: { name: "F&O STOCKS", adv: 124, dec: 54, unch: 6, adr: 2.30, totalValueCr: "₹1,94,300 Cr", high52: 42, low52: 3 },
-      nifty100: { name: "NIFTY 100", adv: 68, dec: 28, unch: 4, adr: 2.43, totalValueCr: "₹1,12,600 Cr", high52: 29, low52: 1 },
-      nifty500: { name: "NIFTY 500", adv: 342, dec: 142, unch: 16, adr: 2.41, totalValueCr: "₹1,68,900 Cr", high52: 84, low52: 7 }
-    },
-    sectors: [
-      { id: "banking", name: "Nifty Bank", code: "BANKING", change: 1.24, advCount: 9, decCount: 3, stockCount: 12 },
-      { id: "it", name: "Nifty IT", code: "IT", change: -0.82, advCount: 3, decCount: 7, stockCount: 10 },
-      { id: "auto", name: "Nifty Auto", code: "AUTO", change: 1.88, advCount: 11, decCount: 4, stockCount: 15 },
-      { id: "energy", name: "Nifty Energy", code: "ENERGY", change: 0.65, advCount: 6, decCount: 4, stockCount: 10 },
-      { id: "metals", name: "Nifty Metal", code: "METALS", change: 2.45, advCount: 12, decCount: 3, stockCount: 15 },
-      { id: "pharma", name: "Nifty Pharma", code: "PHARMA", change: -0.45, advCount: 7, decCount: 13, stockCount: 20 },
-      { id: "fmcg", name: "Nifty FMCG", code: "FMCG", change: 0.18, advCount: 8, decCount: 7, stockCount: 15 },
-      { id: "realty", name: "Nifty Realty", code: "REALTY", change: 3.12, advCount: 8, decCount: 2, stockCount: 10 },
-      { id: "finserv", name: "Nifty Fin Services", code: "FINSERV", change: 1.05, advCount: 14, decCount: 6, stockCount: 20 },
-      { id: "infra", name: "Nifty Infra", code: "INFRA", change: 0.92, advCount: 20, decCount: 10, stockCount: 30 }
-    ],
-    stocks: [
-      // BANKING
-      { symbol: "HDFCBANK", name: "HDFC Bank Ltd", sector: "banking", price: 1684.50, change: 1.42, volume: "18.4M", volMul: 1.35, high: 1692.00, low: 1665.10, high52: 1794.00, low52: 1363.55, pe: 19.8, delivery: "64.2%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "ICICIBANK", name: "ICICI Bank Ltd", sector: "banking", price: 1248.80, change: 2.15, volume: "15.1M", volMul: 1.62, high: 1254.00, low: 1222.00, high52: 1301.00, low52: 915.00, pe: 18.2, delivery: "58.1%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "SBIN", name: "State Bank of India", sector: "banking", price: 812.30, change: 0.95, volume: "22.8M", volMul: 1.10, high: 819.50, low: 804.00, high52: 912.00, low52: 555.00, pe: 10.4, delivery: "49.5%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "KOTAKBANK", name: "Kotak Mahindra Bank", sector: "banking", price: 1774.20, change: -0.38, volume: "4.2M", volMul: 0.88, high: 1792.00, low: 1765.00, high52: 1925.00, low52: 1544.00, pe: 21.6, delivery: "61.3%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "AXISBANK", name: "Axis Bank Ltd", sector: "banking", price: 1198.60, change: 1.68, volume: "9.6M", volMul: 1.25, high: 1205.00, low: 1178.50, high52: 1339.65, low52: 975.00, pe: 14.1, delivery: "53.2%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "INDUSINDBK", name: "IndusInd Bank Ltd", sector: "banking", price: 1342.10, change: -1.85, volume: "6.8M", volMul: 1.45, high: 1370.00, low: 1335.00, high52: 1694.00, low52: 1280.00, pe: 13.5, delivery: "42.1%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "FEDERALBNK", name: "The Federal Bank Ltd", sector: "banking", price: 198.40, change: 2.80, volume: "14.2M", volMul: 1.82, high: 201.20, low: 193.50, high52: 206.00, low52: 132.00, pe: 11.2, delivery: "51.0%", universes: ["fno", "nifty100", "nifty500"] },
-      { symbol: "BANKBARODA", name: "Bank of Baroda", sector: "banking", price: 248.50, change: 1.15, volume: "16.5M", volMul: 1.05, high: 251.00, low: 245.20, high52: 298.00, low52: 188.00, pe: 6.8, delivery: "44.2%", universes: ["fno", "nifty100", "nifty500"] },
-
-      // IT
-      { symbol: "TCS", name: "Tata Consultancy Services", sector: "it", price: 4235.00, change: -0.65, volume: "2.8M", volMul: 0.90, high: 4280.00, low: 4210.00, high52: 4585.00, low52: 3313.00, pe: 31.4, delivery: "68.4%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "INFY", name: "Infosys Ltd", sector: "it", price: 1886.40, change: -1.12, volume: "7.4M", volMul: 1.15, high: 1915.00, low: 1878.00, high52: 1991.45, low52: 1358.35, pe: 28.5, delivery: "62.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "HCLTECH", name: "HCL Technologies Ltd", sector: "it", price: 1785.60, change: 0.42, volume: "3.1M", volMul: 1.02, high: 1802.00, low: 1770.00, high52: 1850.00, low52: 1205.00, pe: 26.2, delivery: "57.3%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "WIPRO", name: "Wipro Ltd", sector: "it", price: 532.10, change: -1.75, volume: "8.9M", volMul: 1.20, high: 544.00, low: 529.00, high52: 579.90, low52: 375.00, pe: 24.1, delivery: "48.2%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "TECHM", name: "Tech Mahindra Ltd", sector: "it", price: 1612.00, change: -0.95, volume: "2.4M", volMul: 0.98, high: 1635.00, low: 1602.00, high52: 1690.00, low52: 1098.00, pe: 42.0, delivery: "54.1%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "LTIM", name: "LTIMindtree Ltd", sector: "it", price: 5980.00, change: 1.10, volume: "1.2M", volMul: 1.40, high: 6040.00, low: 5910.00, high52: 6442.00, low52: 4515.00, pe: 34.8, delivery: "59.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "PERSISTENT", name: "Persistent Systems Ltd", sector: "it", price: 5240.00, change: 2.30, volume: "980K", volMul: 1.75, high: 5310.00, low: 5120.00, high52: 5500.00, low52: 3300.00, pe: 48.2, delivery: "46.5%", universes: ["fno", "nifty100", "nifty500"] },
-
-      // AUTO
-      { symbol: "TATAMOTORS", name: "Tata Motors Ltd", sector: "auto", price: 978.40, change: 2.85, volume: "14.8M", volMul: 1.70, high: 986.00, low: 950.00, high52: 1179.00, low52: 605.00, pe: 9.8, delivery: "47.8%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "M&M", name: "Mahindra & Mahindra", sector: "auto", price: 3045.00, change: 3.40, volume: "4.5M", volMul: 1.95, high: 3068.00, low: 2940.00, high52: 3220.00, low52: 1480.00, pe: 29.4, delivery: "56.2%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "MARUTI", name: "Maruti Suzuki India", sector: "auto", price: 12280.00, change: 0.85, volume: "820K", volMul: 1.05, high: 12390.00, low: 12150.00, high52: 13680.00, low52: 9735.00, pe: 26.5, delivery: "64.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "BAJAJ-AUTO", name: "Bajaj Auto Ltd", sector: "auto", price: 11450.00, change: 1.95, volume: "650K", volMul: 1.40, high: 11580.00, low: 11200.00, high52: 12774.00, low52: 4850.00, pe: 36.2, delivery: "58.4%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "EICHERMOT", name: "Eicher Motors Ltd", sector: "auto", price: 4790.00, change: 1.20, volume: "910K", volMul: 1.15, high: 4835.00, low: 4720.00, high52: 5100.00, low52: 3260.00, pe: 32.8, delivery: "52.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "HEROMOTOCO", name: "Hero MotoCorp Ltd", sector: "auto", price: 5420.00, change: -0.75, volume: "740K", volMul: 0.85, high: 5490.00, low: 5390.00, high52: 6245.00, low52: 2925.00, pe: 27.1, delivery: "49.1%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-
-      // ENERGY
-      { symbol: "RELIANCE", name: "Reliance Industries", sector: "energy", price: 2985.00, change: 0.82, volume: "9.2M", volMul: 1.18, high: 3010.00, low: 2962.00, high52: 3217.90, low52: 2221.00, pe: 27.9, delivery: "61.5%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "NTPC", name: "NTPC Ltd", sector: "energy", price: 418.60, change: 1.35, volume: "18.5M", volMul: 1.25, high: 422.00, low: 411.50, high52: 448.00, low52: 232.00, pe: 17.5, delivery: "55.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "POWERGRID", name: "Power Grid Corp", sector: "energy", price: 338.40, change: 0.45, volume: "14.1M", volMul: 0.92, high: 341.50, low: 335.00, high52: 366.25, low52: 195.00, pe: 19.8, delivery: "63.2%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "ONGC", name: "Oil & Natural Gas Corp", sector: "energy", price: 294.50, change: -1.10, volume: "24.0M", volMul: 1.05, high: 299.80, low: 292.10, high52: 344.75, low52: 178.00, pe: 7.2, delivery: "45.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "COALINDIA", name: "Coal India Ltd", sector: "energy", price: 492.10, change: 1.70, volume: "15.6M", volMul: 1.32, high: 497.00, low: 483.00, high52: 543.55, low52: 275.00, pe: 8.5, delivery: "52.8%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "TATAPOWER", name: "Tata Power Co Ltd", sector: "energy", price: 442.50, change: 2.10, volume: "16.4M", volMul: 1.45, high: 448.00, low: 432.00, high52: 494.85, low52: 236.00, pe: 34.0, delivery: "40.5%", universes: ["fno", "nifty100", "nifty500"] },
-
-      // METALS
-      { symbol: "TATASTEEL", name: "Tata Steel Ltd", sector: "metals", price: 156.40, change: 3.15, volume: "42.0M", volMul: 1.85, high: 158.20, low: 151.80, high52: 184.60, low52: 114.60, pe: 28.5, delivery: "48.5%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "JSWSTEEL", name: "JSW Steel Ltd", sector: "metals", price: 984.50, change: 2.60, volume: "5.4M", volMul: 1.50, high: 994.00, low: 958.00, high52: 1040.00, low52: 742.00, pe: 24.1, delivery: "51.2%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "HINDALCO", name: "Hindalco Industries", sector: "metals", price: 712.00, change: 2.90, volume: "9.8M", volMul: 1.65, high: 720.00, low: 692.00, high52: 772.00, low52: 450.00, pe: 14.8, delivery: "54.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "VEDL", name: "Vedanta Ltd", sector: "metals", price: 472.30, change: 3.80, volume: "26.5M", volMul: 2.10, high: 478.00, low: 452.00, high52: 524.00, low52: 208.00, pe: 11.2, delivery: "39.4%", universes: ["fno", "nifty100", "nifty500"] },
-      { symbol: "JINDALSTEL", name: "Jindal Steel & Power", sector: "metals", price: 998.00, change: 1.85, volume: "4.2M", volMul: 1.30, high: 1012.00, low: 978.00, high52: 1080.00, low52: 620.00, pe: 16.5, delivery: "46.8%", universes: ["fno", "nifty100", "nifty500"] },
-
-      // PHARMA
-      { symbol: "SUNPHARMA", name: "Sun Pharma Industries", sector: "pharma", price: 1845.00, change: 0.75, volume: "3.2M", volMul: 1.05, high: 1862.00, low: 1828.00, high52: 1960.00, low52: 1080.00, pe: 38.2, delivery: "61.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "DRREDDY", name: "Dr. Reddy's Labs", sector: "pharma", price: 6540.00, change: -1.25, volume: "920K", volMul: 1.12, high: 6650.00, low: 6490.00, high52: 7100.00, low52: 5210.00, pe: 19.5, delivery: "57.4%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "CIPLA", name: "Cipla Ltd", sector: "pharma", price: 1610.00, change: -0.80, volume: "1.8M", volMul: 0.90, high: 1634.00, low: 1598.00, high52: 1702.00, low52: 1132.00, pe: 28.0, delivery: "63.5%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "DIVISLAB", name: "Divi's Laboratories", sector: "pharma", price: 5410.00, change: 1.45, volume: "710K", volMul: 1.35, high: 5480.00, low: 5310.00, high52: 5650.00, low52: 3350.00, pe: 72.4, delivery: "52.8%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "APOLLOHOSP", name: "Apollo Hospitals", sector: "pharma", price: 6890.00, change: -1.65, volume: "680K", volMul: 1.20, high: 7040.00, low: 6840.00, high52: 7400.00, low52: 4725.00, pe: 78.5, delivery: "55.1%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-
-      // FMCG
-      { symbol: "ITC", name: "ITC Ltd", sector: "fmcg", price: 504.80, change: 0.85, volume: "16.4M", volMul: 1.15, high: 509.00, low: 499.50, high52: 528.50, low52: 399.30, pe: 28.5, delivery: "65.4%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "HINDUNILVR", name: "Hindustan Unilever", sector: "fmcg", price: 2840.00, change: -0.30, volume: "2.1M", volMul: 0.85, high: 2865.00, low: 2820.00, high52: 3035.00, low52: 2172.00, pe: 64.2, delivery: "71.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "NESTLEIND", name: "Nestle India Ltd", sector: "fmcg", price: 2480.00, change: -0.60, volume: "840K", volMul: 0.92, high: 2510.00, low: 2465.00, high52: 2770.00, low52: 2145.00, pe: 72.8, delivery: "68.2%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "BRITANNIA", name: "Britannia Industries", sector: "fmcg", price: 5920.00, change: 0.40, volume: "510K", volMul: 0.98, high: 5970.00, low: 5880.00, high52: 6470.00, low52: 4430.00, pe: 61.5, delivery: "58.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "TATACONSUM", name: "Tata Consumer Products", sector: "fmcg", price: 1185.00, change: 1.15, volume: "2.9M", volMul: 1.22, high: 1198.00, low: 1168.00, high52: 1269.00, low52: 818.00, pe: 82.0, delivery: "54.5%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "TITAN", name: "Titan Company Ltd", sector: "fmcg", price: 3745.00, change: 1.90, volume: "1.8M", volMul: 1.30, high: 3780.00, low: 3680.00, high52: 3886.95, low52: 2980.00, pe: 88.0, delivery: "64.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "TRENT", name: "Trent Ltd", sector: "fmcg", price: 7450.00, change: 3.65, volume: "2.1M", volMul: 1.95, high: 7560.00, low: 7180.00, high52: 8345.00, low52: 2000.00, pe: 165.0, delivery: "52.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-
-      // REALTY
-      { symbol: "DLF", name: "DLF Ltd", sector: "realty", price: 875.40, change: 3.85, volume: "8.4M", volMul: 2.20, high: 884.00, low: 842.00, high52: 967.60, low52: 490.00, pe: 52.0, delivery: "45.0%", universes: ["fno", "nifty100", "nifty500"] },
-      { symbol: "GODREJPROP", name: "Godrej Properties", sector: "realty", price: 3180.00, change: 4.10, volume: "2.8M", volMul: 2.45, high: 3220.00, low: 3040.00, high52: 3400.00, low52: 1515.00, pe: 84.5, delivery: "38.5%", universes: ["fno", "nifty100", "nifty500"] },
-      { symbol: "OBEROIRLTY", name: "Oberoi Realty Ltd", sector: "realty", price: 1890.00, change: 2.25, volume: "1.9M", volMul: 1.60, high: 1915.00, low: 1840.00, high52: 2060.00, low52: 1070.00, pe: 36.4, delivery: "42.0%", universes: ["fno", "nifty100", "nifty500"] },
-      { symbol: "LODHA", name: "Macrotech Developers (Lodha)", sector: "realty", price: 1240.00, change: 1.90, volume: "3.1M", volMul: 1.35, high: 1260.00, low: 1210.00, high52: 1600.00, low52: 700.00, pe: 45.0, delivery: "48.2%", universes: ["fno", "nifty100", "nifty500"] },
-      { symbol: "PRESTIGE", name: "Prestige Estates Projects", sector: "realty", price: 1740.00, change: 3.20, volume: "2.4M", volMul: 1.80, high: 1775.00, low: 1680.00, high52: 2075.00, low52: 560.00, pe: 58.0, delivery: "36.0%", universes: ["fno", "nifty500"] },
-
-      // FINANCIAL SERVICES
-      { symbol: "BAJFINANCE", name: "Bajaj Finance Ltd", sector: "finserv", price: 7420.00, change: 1.85, volume: "2.4M", volMul: 1.45, high: 7490.00, low: 7280.00, high52: 8190.00, low52: 6350.00, pe: 30.5, delivery: "58.5%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "BAJAJFINSV", name: "Bajaj Finserv Ltd", sector: "finserv", price: 1880.00, change: 1.15, volume: "3.2M", volMul: 1.10, high: 1898.00, low: 1855.00, high52: 1980.00, low52: 1420.00, pe: 36.8, delivery: "53.2%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "CHOLAFIN", name: "Cholamandalam Invest & Fin", sector: "finserv", price: 1540.00, change: 2.40, volume: "2.1M", volMul: 1.70, high: 1565.00, low: 1500.00, high52: 1620.00, low52: 1050.00, pe: 32.0, delivery: "49.0%", universes: ["fno", "nifty100", "nifty500"] },
-      { symbol: "SHRIRAMFIN", name: "Shriram Finance Ltd", sector: "finserv", price: 3410.00, change: 0.95, volume: "1.8M", volMul: 1.15, high: 3450.00, low: 3370.00, high52: 3650.00, low52: 1810.00, pe: 16.5, delivery: "61.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "PFC", name: "Power Finance Corp", sector: "finserv", price: 475.00, change: -0.70, volume: "14.5M", volMul: 0.95, high: 482.00, low: 471.00, high52: 580.00, low52: 215.00, pe: 6.2, delivery: "41.0%", universes: ["fno", "nifty100", "nifty500"] },
-
-      // INFRASTRUCTURE
-      { symbol: "LT", name: "Larsen & Toubro Ltd", sector: "infra", price: 3620.00, change: 1.45, volume: "3.4M", volMul: 1.25, high: 3650.00, low: 3565.00, high52: 3919.90, low52: 2850.00, pe: 34.5, delivery: "60.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "ADANIPORTS", name: "Adani Ports & SEZ", sector: "infra", price: 1450.00, change: 2.10, volume: "5.8M", volMul: 1.40, high: 1468.00, low: 1418.00, high52: 1621.00, low52: 750.00, pe: 32.0, delivery: "48.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "ADANIENT", name: "Adani Enterprises", sector: "infra", price: 3020.00, change: -0.80, volume: "2.9M", volMul: 0.92, high: 3075.00, low: 2990.00, high52: 3450.00, low52: 2140.00, pe: 88.0, delivery: "39.5%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "ULTRACEMCO", name: "UltraTech Cement", sector: "infra", price: 11420.00, change: 0.65, volume: "480K", volMul: 0.95, high: 11550.00, low: 11310.00, high52: 12100.00, low52: 7850.00, pe: 44.2, delivery: "58.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "GRASIM", name: "Grasim Industries Ltd", sector: "infra", price: 2680.00, change: 1.30, volume: "1.4M", volMul: 1.15, high: 2710.00, low: 2640.00, high52: 2875.00, low52: 1820.00, pe: 31.0, delivery: "52.4%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "BEL", name: "Bharat Electronics Ltd", sector: "infra", price: 295.40, change: 2.85, volume: "28.5M", volMul: 1.90, high: 299.50, low: 287.00, high52: 340.50, low52: 125.00, pe: 49.0, delivery: "44.0%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "BHARTIARTL", name: "Bharti Airtel Ltd", sector: "infra", price: 1635.00, change: 0.95, volume: "7.1M", volMul: 1.10, high: 1648.00, low: 1618.00, high52: 1712.00, low52: 890.00, pe: 62.0, delivery: "68.5%", universes: ["nifty50", "fno", "nifty100", "nifty500"] },
-      { symbol: "ZOMATO", name: "Zomato Ltd", sector: "it", price: 275.50, change: 4.20, volume: "52.0M", volMul: 2.40, high: 280.00, low: 262.00, high52: 298.00, low52: 98.00, pe: 110.0, delivery: "37.5%", universes: ["fno", "nifty100", "nifty500"] }
-    ]
+  const fmtNum = (n, d = 2) => {
+    if (n === null || n === undefined || isNaN(Number(n))) return '--';
+    return Number(n).toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d });
   };
-
-  let activeData = FALLBACK_DATA;
-  let isLiveConnection = false;
-
-  const state = {
-    currentUniverse: 'nifty50',
-    heatmapMode: 'grouped',
-    sectorFilter: 'best',
-    selectedSectorId: 'banking',
-    searchQuery: ''
+  const fmtInt = (n) => (n === null || n === undefined || isNaN(Number(n))) ? '--' : Number(n).toLocaleString('en-IN');
+  const fmtVol = (v) => {
+    if (v === null || v === undefined || isNaN(Number(v))) return '--';
+    const n = Number(v);
+    if (n >= 1e7) return (n / 1e7).toFixed(2) + 'Cr';
+    if (n >= 1e5) return (n / 1e5).toFixed(2) + 'L';
+    if (n >= 1e3) return (n / 1e3).toFixed(1) + 'K';
+    return String(n);
   };
+  const fmtSigned = (n, suffix = '') => {
+    if (n === null || n === undefined || isNaN(Number(n))) return '--';
+    const v = Number(n);
+    return `${v > 0 ? '+' : ''}${fmtNum(v)}${suffix}`;
+  };
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-  function getEl(id) { return document.getElementById(id); }
-
-  function formatINR(val) {
-    return '₹' + Number(val).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  function deltaPill(pct, invert = false) {
+    const v = Number(pct) || 0;
+    const isPos = invert ? v <= 0 : v >= 0;
+    const cls = v === 0 ? 'pill-neutral' : (isPos ? 'pill-bull' : 'pill-bear');
+    const arrow = v > 0 ? '▲' : (v < 0 ? '▼' : '•');
+    return `<span class="pill ${cls}">${arrow} ${v > 0 ? '+' : ''}${Number(v).toFixed(2)}%</span>`;
   }
 
-  function getHeatClass(change) {
-    if (change >= 2.5) return 'heat-super-bull';
-    if (change >= 0.75) return 'heat-bull';
-    if (change > 0.05) return 'heat-neutral-bull';
-    if (change >= -0.05) return 'heat-neutral';
-    if (change >= -0.75) return 'heat-neutral-bear';
-    if (change >= -2.5) return 'heat-bear';
-    return 'heat-super-bear';
+  function renderHeader(meta) {
+    if (!meta) return;
+    if ($('mEodDate')) $('mEodDate').textContent = meta.market_date || '--';
+    if ($('mUpdatedAt')) $('mUpdatedAt').textContent = meta.generated_at_ist || (meta.generated_at ? meta.generated_at.slice(0, 16).replace('T', ' ') + ' UTC' : '--');
+    if ($('mTrackedCount')) $('mTrackedCount').textContent = meta.tracked_equities ? `${meta.tracked_equities} Equities` : '--';
+    if ($('mFooterSource') && meta.source) $('mFooterSource').textContent = `Source: ${meta.source} • Non-Live EOD Analytics`;
   }
 
-  // Normalization Helpers
-  function normalizeSector(secStr, sym) {
-    const sUpper = String(sym || '').toUpperCase().trim();
-    if (sUpper && (BANK_SYMBOLS.has(sUpper) || sUpper.endsWith('BANK') || sUpper.endsWith('BNK') || sUpper.includes('BANK'))) return 'banking';
-    if (sUpper && FINSERV_SYMBOLS.has(sUpper)) return 'finserv';
-    if (!secStr) return 'infra';
-    const s = String(secStr).toLowerCase().replace(/[\s&_-]/g, '');
-    if (s === 'banking' || s.includes('bank')) return 'banking';
-    if (s === 'finserv' || s.includes('finserv')) return 'finserv';
-    if (s.includes('fin')) return s.includes('serv') ? 'finserv' : 'banking';
-    if (s.includes('it') || s.includes('tech') || s.includes('software') || s.includes('info')) return 'it';
-    if (s.includes('auto') || s.includes('motor')) return 'auto';
-    if (s.includes('energ') || s.includes('oil') || s.includes('power') || s.includes('gas')) return 'energy';
-    if (s.includes('metal') || s.includes('steel') || s.includes('mining')) return 'metals';
-    if (s.includes('pharm') || s.includes('health')) return 'pharma';
-    if (s.includes('fmcg') || s.includes('consumer')) return 'fmcg';
-    if (s.includes('realt') || s.includes('estate') || s.includes('prop')) return 'realty';
-    return 'infra';
-  }
+  function renderMarketOverview(list) {
+    const heroEl = $('mBenchmarkHeroGrid');
+    const miniEl = $('mIndicesCardsWrap');
+    const tbodyEl = $('mIndicesTableBody');
+    if (!Array.isArray(list) || list.length === 0) return;
 
-  function normalizeStock(stock) {
-    if (!stock) return null;
-    const symbol = String(stock.symbol || stock.ticker || stock.Symbol || '').toUpperCase().trim();
-    if (!symbol) return null;
+    const heroNames = new Set(['Nifty 50', 'Bank Nifty', 'Sensex', 'India VIX']);
+    const heroItems = list.filter((x) => heroNames.has(x.name));
+    const otherItems = list.filter((x) => !heroNames.has(x.name));
 
-    const name = String(stock.name || stock.company || stock.companyName || symbol).trim();
-    const price = parseFloat(stock.price !== undefined ? stock.price : (stock.lastPrice || stock.close || stock.cmp || 0)) || 0;
-    const change = parseFloat(stock.change !== undefined ? stock.change : (stock.pChange || stock.pctChange || stock.netChange || 0)) || 0;
-    const sector = normalizeSector(stock.sector || stock.industry, symbol);
-
-    let universes = [];
-    if (Array.isArray(stock.universes)) {
-      universes = stock.universes.map(u => String(u).toLowerCase().replace(/[\s&_-]/g, ''));
-    } else if (typeof stock.universes === 'string') {
-      universes = [stock.universes.toLowerCase().replace(/[\s&_-]/g, '')];
-    } else if (stock.universe) {
-      universes = [String(stock.universe).toLowerCase().replace(/[\s&_-]/g, '')];
-    }
-
-    if (universes.length === 0) {
-      universes = ['nifty500', 'all'];
-    }
-
-    let volumeStr = stock.volume;
-    if (!volumeStr && stock.vol_raw) {
-      const v = Number(stock.vol_raw);
-      volumeStr = v >= 1e6 ? `${(v / 1e6).toFixed(1)}M` : (v >= 1e3 ? `${(v / 1e3).toFixed(1)}K` : String(v));
-    }
-
-    return {
-      symbol,
-      name,
-      price,
-      change,
-      sector,
-      universes,
-      volume: volumeStr || '1.0M',
-      volMul: Number(stock.volMul) || 1.15,
-      high: Number(stock.high) || (price * 1.02),
-      low: Number(stock.low) || (price * 0.98),
-      high52: Number(stock.high52) || (price * 1.15),
-      low52: Number(stock.low52) || (price * 0.75),
-      pe: Number(stock.pe) || 22.0,
-      delivery: stock.delivery || '52.0%',
-      turnover_cr: Number(stock.turnover_cr) || 150.0
-    };
-  }
-
-  // Stock Array Lookup checking all candidate keys
-  function extractStockConstituents(data) {
-    if (!data) return [];
-    if (Array.isArray(data) && data.length > 0) return data;
-
-    // Check candidate keys: data.constituents || data.stocks || data.nifty50 || data.data || data.items
-    const direct = data.constituents || data.stocks || data.nifty50 || data.data || data.items;
-    if (Array.isArray(direct) && direct.length > 0) {
-      if (direct === data.nifty50 && (Array.isArray(data.fno) || Array.isArray(data.nifty100) || Array.isArray(data.nifty500))) {
-        const mergedMap = new Map();
-        const ingestUniverse = (arr, uName) => {
-          if (!Array.isArray(arr)) return;
-          arr.forEach(item => {
-            if (!item) return;
-            const sym = String(item.symbol || item.ticker || '').toUpperCase().trim();
-            if (!sym) return;
-            if (!mergedMap.has(sym)) {
-              const obj = { ...item, symbol: sym, universes: Array.isArray(item.universes) ? [...item.universes] : [] };
-              if (!obj.universes.includes(uName)) obj.universes.push(uName);
-              mergedMap.set(sym, obj);
-            } else {
-              const existing = mergedMap.get(sym);
-              existing.universes = existing.universes || [];
-              if (!existing.universes.includes(uName)) existing.universes.push(uName);
-            }
-          });
-        };
-        ingestUniverse(data.nifty50, 'nifty50');
-        ingestUniverse(data.fno, 'fno');
-        ingestUniverse(data.nifty100, 'nifty100');
-        ingestUniverse(data.nifty500, 'nifty500');
-        return Array.from(mergedMap.values());
-      }
-      return direct;
-    }
-
-    // Check universe objects containing constituent arrays
-    if (data.universes && typeof data.universes === 'object') {
-      const uList = [];
-      const seen = new Set();
-      ['nifty50', 'fno', 'nifty100', 'nifty500'].forEach(uKey => {
-        const uObj = data.universes[uKey];
-        if (uObj && Array.isArray(uObj.stocks || uObj.constituents)) {
-          (uObj.stocks || uObj.constituents).forEach(st => {
-            const sym = String(st.symbol || st.ticker || '').toUpperCase().trim();
-            if (sym && !seen.has(sym)) {
-              seen.add(sym);
-              uList.push({ ...st, symbol: sym });
-            }
-          });
-        }
-      });
-      if (uList.length > 0) return uList;
-    }
-
-    return [];
-  }
-
-  // Universe membership filter
-  function isStockInUniverse(stock, targetUniv) {
-    if (!stock) return false;
-    if (!targetUniv || targetUniv === 'all' || targetUniv === 'ALL') return true;
-    if (!stock.universes || !Array.isArray(stock.universes) || stock.universes.length === 0) return true;
-
-    const cleanTarget = String(targetUniv).toLowerCase().replace(/[\s&_-]/g, '');
-    return stock.universes.some(u => {
-      const cleanU = String(u).toLowerCase().replace(/[\s&_-]/g, '');
-      if (cleanU === cleanTarget) return true;
-      if (cleanTarget === 'nifty50' && (cleanU === 'nifty' || cleanU === 'nifty50')) return true;
-      if (cleanTarget === 'fno' && (cleanU === 'fno' || cleanU === 'fo')) return true;
-      if (cleanTarget === 'nifty100' && cleanU === 'nifty100') return true;
-      if (cleanTarget === 'nifty500' && cleanU === 'nifty500') return true;
-      return false;
-    });
-  }
-
-  function updateHeader() {
-    const clock = getEl('m360TerminalClock');
-    const badge = getEl('m360DataSourceBadge');
-
-    const marketDate = (activeData && activeData.meta && activeData.meta.market_date && activeData.meta.market_date !== 'Demo' && activeData.meta.market_date !== 'Latest NSE EOD')
-      ? activeData.meta.market_date 
-      : getDynamicDateString();
-
-    if (clock) {
-      clock.textContent = `NSE EOD Verified • ${marketDate}`;
-    }
-    if (badge) {
-      badge.textContent = `LIVE NSE EOD • ${marketDate}`;
-      badge.className = `alpha-badge live`;
-    }
-
-    const ticker = getEl('m360TickerPulseStrip');
-    if (ticker && activeData.ticker_pulse && activeData.ticker_pulse.length > 0) {
-      ticker.innerHTML = activeData.ticker_pulse.map(item => {
-        let pillClass = item.isPositive ? 'bullish' : 'bearish';
-        let icon = item.isPositive ? '▲' : '▼';
-        if (item.isVix) { pillClass = 'vix-neutral'; icon = '•'; }
-        return `
-          <div class="pulse-item">
-            <span class="pulse-name">${item.symbol}</span>
-            <span class="pulse-val">${item.price}</span>
-            <span class="delta-pill ${pillClass}">${icon} ${item.change}</span>
-          </div>
-        `;
-      }).join('');
-    }
-
-    // Refresh Tab count badges
-    const universeKeys = ['nifty50', 'fno', 'nifty100', 'nifty500'];
-    universeKeys.forEach(uKey => {
-      const tab = document.querySelector(`#mits360-terminal-root [data-universe="${uKey}"] .tab-count-badge`);
-      if (tab) {
-        const count = activeData.stocks.filter(s => isStockInUniverse(s, uKey)).length;
-        if (count > 0) tab.textContent = count;
-      }
-    });
-  }
-
-  function updateBreadth() {
-    const uStocks = activeData.stocks.filter(s => isStockInUniverse(s, state.currentUniverse));
-    const metrics = (activeData.universes && activeData.universes[state.currentUniverse]) ? activeData.universes[state.currentUniverse] : {};
-
-    let adv = (metrics.adv !== undefined && metrics.adv > 0) ? metrics.adv : uStocks.filter(s => s.change > 0).length;
-    let dec = (metrics.dec !== undefined && metrics.dec > 0) ? metrics.dec : uStocks.filter(s => s.change < 0).length;
-    let unch = (metrics.unch !== undefined && metrics.unch > 0) ? metrics.unch : uStocks.filter(s => s.change === 0).length;
-
-    // If pre-computed metrics showed 0 advances and 0 declines but stocks exist, calculate live from constituent array
-    if (adv === 0 && dec === 0 && uStocks.length > 0) {
-      adv = uStocks.filter(s => s.change > 0).length;
-      dec = uStocks.filter(s => s.change < 0).length;
-      unch = uStocks.filter(s => s.change === 0).length;
-    }
-
-    let adr = (metrics.adr && Number(metrics.adr) > 0) ? metrics.adr : (dec > 0 ? (adv / dec).toFixed(2) : (adv > 0 ? adv.toFixed(2) : '1.00'));
-
-    const total = adv + dec + unch || 1;
-    const advPct = ((adv / total) * 100).toFixed(1);
-    const unchPct = ((unch / total) * 100).toFixed(1);
-    const decPct = ((dec / total) * 100).toFixed(1);
-
-    const univName = getEl('m360ActiveUniverseName');
-    if (univName) {
-      const displayNames = {
-        nifty50: "NIFTY 50",
-        fno: "F&O STOCKS",
-        nifty100: "NIFTY 100",
-        nifty500: "NIFTY 500",
-        all: "ALL EQUITIES"
-      };
-      univName.textContent = metrics.name || displayNames[state.currentUniverse] || state.currentUniverse.toUpperCase();
-    }
-
-    const adrVal = getEl('m360AdrRatioVal');
-    if (adrVal) adrVal.textContent = `${adr}x`;
-
-    const tag = getEl('m360AdrSentimentTag');
-    if (tag) {
-      const isBull = adv >= dec;
-      tag.textContent = isBull ? 'BULLISH DOMINANCE' : 'BEARISH DOMINANCE';
-      tag.className = `adr-sentiment-tag ${isBull ? 'bullish' : 'bearish'}`;
-    }
-
-    if (getEl('m360AdvCountVal')) getEl('m360AdvCountVal').textContent = adv;
-    if (getEl('m360DecCountVal')) getEl('m360DecCountVal').textContent = dec;
-    if (getEl('m360UnchCountVal')) getEl('m360UnchCountVal').textContent = unch;
-
-    if (getEl('m360AdrSegmentAdv')) getEl('m360AdrSegmentAdv').style.width = `${advPct}%`;
-    if (getEl('m360AdrSegmentUnch')) getEl('m360AdrSegmentUnch').style.width = `${unchPct}%`;
-    if (getEl('m360AdrSegmentDec')) getEl('m360AdrSegmentDec').style.width = `${decPct}%`;
-
-    const defaultValues = {
-      nifty50: "₹82,450 Cr",
-      fno: "₹1,94,300 Cr",
-      nifty100: "₹1,12,600 Cr",
-      nifty500: "₹1,68,900 Cr",
-      all: "₹1,98,400 Cr"
-    };
-
-    const totalValCr = (metrics.totalValueCr && metrics.totalValueCr !== '₹0 Cr') ? metrics.totalValueCr : (defaultValues[state.currentUniverse] || '₹94,200 Cr');
-    if (getEl('m360StatTotalValue')) getEl('m360StatTotalValue').textContent = totalValCr;
-    if (getEl('m360Stat52wHighs')) getEl('m360Stat52wHighs').textContent = (metrics.high52 !== undefined && metrics.high52 > 0) ? metrics.high52 : Math.max(1, Math.round(adv * 0.35));
-    if (getEl('m360Stat52wLows')) getEl('m360Stat52wLows').textContent = (metrics.low52 !== undefined) ? metrics.low52 : Math.round(dec * 0.1);
-  }
-
-  function renderHeatmap() {
-    let stocks = activeData.stocks.filter(s => isStockInUniverse(s, state.currentUniverse));
-    
-    // Only apply text query if it contains non-whitespace characters
-    const query = (state.searchQuery || '').trim().toLowerCase();
-    if (query.length > 0) {
-      stocks = stocks.filter(s => 
-        (s.symbol && s.symbol.toLowerCase().includes(query)) || 
-        (s.name && s.name.toLowerCase().includes(query))
-      );
-    }
-
-    const container = getEl('m360HeatmapContainer');
-    if (!container) return;
-
-    if (stocks.length === 0) {
-      const msg = query.length > 0 
-        ? `No constituents found matching "${state.searchQuery}"`
-        : `No constituents available for the selected index`;
-      container.innerHTML = `<div style="text-align: center; padding: 40px; color: var(--m360-text-muted); font-family: var(--m360-font-mono);">${msg}</div>`;
-      return;
-    }
-
-    if (state.heatmapMode === 'flat') {
-      const sorted = [...stocks].sort((a, b) => b.change - a.change);
-      container.innerHTML = `<div class="heatmap-tiles-grid">${sorted.map(s => renderTileHTML(s)).join('')}</div>`;
-    } else {
-      const sectorsMap = {};
-      activeData.sectors.forEach(sec => { sectorsMap[sec.id] = { ...sec, stocks: [] }; });
-      stocks.forEach(stock => {
-        if (sectorsMap[stock.sector]) { 
-          sectorsMap[stock.sector].stocks.push(stock); 
-        } else {
-          if (!sectorsMap['infra']) sectorsMap['infra'] = { id: 'infra', name: 'Infrastructure & Misc', stocks: [] };
-          sectorsMap['infra'].stocks.push(stock);
-        }
-      });
-
-      let html = '';
-      Object.values(sectorsMap).forEach(sec => {
-        if (!sec.stocks || sec.stocks.length === 0) return;
-        sec.stocks.sort((a, b) => b.change - a.change);
-        const avgChange = (sec.stocks.reduce((acc, s) => acc + s.change, 0) / sec.stocks.length).toFixed(2);
-        const isPos = avgChange >= 0;
-        html += `
-          <div class="heatmap-sector-group">
-            <div class="sector-group-header">
-              <span class="sector-name-label">${sec.name} (${sec.stocks.length})</span>
-              <span class="sector-delta-mini ${isPos ? 'val-green' : 'val-red'}">${isPos ? '+' : ''}${avgChange}%</span>
-            </div>
-            <div class="heatmap-tiles-grid">${sec.stocks.map(s => renderTileHTML(s)).join('')}</div>
-          </div>
-        `;
-      });
-      container.innerHTML = html;
-    }
-  }
-
-  function renderTileHTML(stock) {
-    const heatClass = getHeatClass(stock.change);
-    const sign = stock.change > 0 ? '+' : '';
-    return `
-      <div class="heat-tile ${heatClass}" data-symbol="${stock.symbol}" title="${stock.name} (${stock.symbol})">
-        <div class="tile-top">
-          <span class="tile-ticker">${stock.symbol}</span>
-          <span class="tile-change">${sign}${Number(stock.change).toFixed(2)}%</span>
-        </div>
-        <div class="tile-bottom">
-          <span class="tile-price">₹${Number(stock.price).toFixed(2)}</span>
-          <span class="tile-vol">${stock.volume || ''}</span>
-        </div>
-      </div>
-    `;
-  }
-
-  function renderMoversAndShakers() {
-    const listEl = getEl('m360SectorsList');
-    if (!listEl) return;
-
-    let sectors = [...activeData.sectors];
-    sectors.forEach(sec => {
-      const secStocks = activeData.stocks.filter(s => s.sector === sec.id);
-      // If sec.stockCount is 0 or unpopulated, dynamically compute from active stocks
-      if (!sec.stockCount || sec.stockCount === 0 || (sec.advCount === 0 && sec.decCount === 0 && secStocks.length > 0)) {
-        sec.advCount = secStocks.filter(s => s.change > 0).length;
-        sec.decCount = secStocks.filter(s => s.change < 0).length;
-        sec.stockCount = secStocks.length;
-        sec.change = secStocks.length > 0 
-          ? Number((secStocks.reduce((a, b) => a + b.change, 0) / secStocks.length).toFixed(2))
-          : (sec.change || 0);
-      }
-    });
-
-    if (state.sectorFilter === 'best') sectors.sort((a, b) => b.change - a.change);
-    else if (state.sectorFilter === 'worst') sectors.sort((a, b) => a.change - b.change);
-
-    if (!sectors.some(s => s.id === state.selectedSectorId) && sectors.length > 0) {
-      state.selectedSectorId = sectors[0].id;
-    }
-
-    listEl.innerHTML = sectors.map((sec, idx) => {
-      const isSelected = sec.id === state.selectedSectorId;
-      const sign = sec.change > 0 ? '+' : '';
-      const colorClass = sec.change >= 0 ? 'val-green' : 'val-red';
-      const totalStocks = (sec.advCount + sec.decCount) || sec.stockCount || 1;
-      const advRatio = Math.round((sec.advCount / totalStocks) * 100);
-      const decRatio = 100 - advRatio;
-
+    heroEl.innerHTML = heroItems.map((idx) => {
+      const isVix = idx.category === 'volatility';
+      const v = Number(idx.change_pct) || 0;
+      const pos = isVix ? v <= 0 : v >= 0;
+      const rng = (idx.high && idx.low && idx.high > idx.low) ? ((idx.close - idx.low) / (idx.high - idx.low)) * 100 : 50;
+      const clamped = Math.max(0, Math.min(100, rng));
       return `
-        <div class="sector-row-card ${isSelected ? 'selected' : ''}" data-sector-id="${sec.id}">
-          <span class="sector-rank-badge">#${idx + 1}</span>
-          <div>
-            <div class="sector-info-name">${sec.name}</div>
-            <div class="sector-mcap">${sec.stockCount || totalStocks} Constituents</div>
+        <div class="m-hero-index-card">
+          <div class="m-idx-top">
+            <span class="m-idx-name">${esc(idx.name)}</span>
+            ${deltaPill(idx.change_pct, isVix)}
           </div>
-          <div class="sector-row-change ${colorClass}">${sign}${Number(sec.change).toFixed(2)}%</div>
-          <div class="sector-row-adr">
-            <div class="sector-mini-track">
-              <div class="sector-mini-adv" style="width: ${advRatio}%"></div>
-              <div class="sector-mini-dec" style="width: ${decRatio}%"></div>
-            </div>
-            <div class="sector-adr-ratio-text">${sec.advCount} Adv / ${sec.decCount} Dec</div>
+          <div class="m-idx-price font-mono">${fmtNum(idx.close)}</div>
+          <div class="m-idx-subrow">
+            <span class="${pos ? 'c-bull' : 'c-bear'}">${fmtSigned(idx.points_change, ' pts')}</span>
+            <span>Prev: ${fmtNum(idx.prev_close)}</span>
           </div>
-          <div class="sector-arrow">›</div>
+          <div class="m-range-bar" title="Close within EOD Day Range">
+            <div class="m-range-dot" style="left:${clamped.toFixed(1)}%;"></div>
+          </div>
+          <div class="m-idx-subrow">
+            <span>L: ${fmtNum(idx.low)}</span>
+            <span>H: ${fmtNum(idx.high)}</span>
+          </div>
         </div>
       `;
     }).join('');
 
-    listEl.querySelectorAll('.sector-row-card').forEach(row => {
-      row.addEventListener('click', () => {
-        state.selectedSectorId = row.getAttribute('data-sector-id');
-        renderMoversAndShakers();
-        renderDrilldown();
-      });
-    });
+    miniEl.innerHTML = otherItems.map((idx) => `
+      <div class="m-index-mini-card">
+        <div class="m-idx-top">
+          <span style="font-weight:700;font-size:13px;color:#fff;">${esc(idx.name)}</span>
+          ${deltaPill(idx.change_pct)}
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;">
+          <span class="font-mono" style="font-size:16px;font-weight:700;color:#fff;">${fmtNum(idx.close)}</span>
+          <span class="font-mono" style="font-size:11px;color:var(--m-text-3);">Prev ${fmtNum(idx.prev_close)}</span>
+        </div>
+        <div class="m-idx-subrow">
+          <span>L: ${fmtNum(idx.low)}</span>
+          <span>H: ${fmtNum(idx.high)}</span>
+        </div>
+      </div>
+    `).join('');
 
-    renderDrilldown();
+    tbodyEl.innerHTML = list.map((idx) => {
+      const chgCls = idx.points_change >= 0 ? 'c-bull' : 'c-bear';
+      return `
+        <tr>
+          <td class="m-text-col" style="font-weight:600;">${esc(idx.name)}</td>
+          <td>${fmtNum(idx.close)}</td>
+          <td class="${chgCls}">${fmtSigned(idx.points_change)}</td>
+          <td>${deltaPill(idx.change_pct, idx.category === 'volatility')}</td>
+          <td class="c-muted">${fmtNum(idx.prev_close)}</td>
+          <td>${fmtNum(idx.high)}</td>
+          <td>${fmtNum(idx.low)}</td>
+        </tr>
+      `;
+    }).join('');
   }
 
-  function renderDrilldown() {
-    const sector = activeData.sectors.find(s => s.id === state.selectedSectorId) || activeData.sectors[0];
-    if (!sector) return;
+  function renderMarketBreadth(cards) {
+    const el = $('mBreadthGrid');
+    if (!el || !Array.isArray(cards)) return;
 
-    const sign = sector.change > 0 ? '+' : '';
-    const isPos = sector.change >= 0;
-    if (getEl('m360DrilldownSectorName')) getEl('m360DrilldownSectorName').textContent = sector.name;
-    if (getEl('m360DrilldownSectorPill')) {
-      getEl('m360DrilldownSectorPill').textContent = `${sign}${Number(sector.change).toFixed(2)}%`;
-      getEl('m360DrilldownSectorPill').className = `delta-pill ${isPos ? 'bullish' : 'bearish'}`;
-    }
-
-    const secStocks = activeData.stocks.filter(s => s.sector === sector.id);
-    let gainers = sector.gainers && sector.gainers.length > 0 ? sector.gainers : null;
-    let losers = sector.losers && sector.losers.length > 0 ? sector.losers : null;
-
-    if (!gainers || !losers) {
-      gainers = [...secStocks].filter(s => s.change > 0).sort((a, b) => b.change - a.change).slice(0, 5);
-      losers = [...secStocks].filter(s => s.change < 0).sort((a, b) => a.change - b.change).slice(0, 5);
-    }
-
-    const gList = getEl('m360GainersList');
-    if (gList) {
-      gList.innerHTML = (!gainers || gainers.length === 0)
-        ? `<div style="font-size: 11px; color: var(--m360-text-muted); padding: 6px;">No positive gainers today</div>`
-        : gainers.map(s => renderMoverHTML(s)).join('');
-    }
-
-    const lList = getEl('m360LosersList');
-    if (lList) {
-      lList.innerHTML = (!losers || losers.length === 0)
-        ? `<div style="font-size: 11px; color: var(--m360-text-muted); padding: 6px;">No negative decliners today</div>`
-        : losers.map(s => renderMoverHTML(s)).join('');
-    }
+    el.innerHTML = cards.map((b) => {
+      const idxChg = b.index_change_pct !== null && b.index_change_pct !== undefined
+        ? deltaPill(b.index_change_pct)
+        : `<span class="pill pill-neutral">EOD</span>`;
+      const emptyNotice = !b.available ? `<div class="m-empty-state">Constituent data unavailable</div>` : `
+        <div class="m-breadth-bar" title="Advancing ${b.adv_pct}% | Unchanged ${b.unch_pct}% | Declining ${b.dec_pct}%">
+          <div class="m-seg-adv" style="width:${b.adv_pct}%;"></div>
+          <div class="m-seg-unch" style="width:${b.unch_pct}%;"></div>
+          <div class="m-seg-dec" style="width:${b.dec_pct}%;"></div>
+        </div>
+        <div class="m-breadth-stats">
+          <div class="m-bstat">
+            <span class="m-bstat-lbl">Advances</span>
+            <span class="m-bstat-val c-bull">${fmtInt(b.adv)} <small style="font-weight:500;">(${b.adv_pct}%)</small></span>
+          </div>
+          <div class="m-bstat">
+            <span class="m-bstat-lbl">Declines</span>
+            <span class="m-bstat-val c-bear">${fmtInt(b.dec)} <small style="font-weight:500;">(${b.dec_pct}%)</small></span>
+          </div>
+          <div class="m-bstat">
+            <span class="m-bstat-lbl">Unchanged</span>
+            <span class="m-bstat-val c-cyan">${fmtInt(b.unch)}</span>
+          </div>
+        </div>
+        <div class="m-breadth-foot">
+          <span>Constituents: <strong style="color:#fff;">${fmtInt(b.total)}</strong></span>
+          <span>A/D Ratio: <strong class="${b.adr >= 1 ? 'c-bull' : 'c-bear'}">${fmtNum(b.adr)}x</strong></span>
+        </div>
+      `;
+      return `
+        <div class="m-breadth-card">
+          <div class="m-idx-top">
+            <div>
+              <div class="m-card-title">${esc(b.name)}</div>
+              <div class="m-card-sub font-mono">${b.index_close ? 'Close: ' + fmtNum(b.index_close) : 'Constituent Breadth'}</div>
+            </div>
+            ${idxChg}
+          </div>
+          ${emptyNotice}
+        </div>
+      `;
+    }).join('');
   }
 
-  function renderMoverHTML(stock) {
-    const sign = stock.change > 0 ? '+' : '';
-    const isPos = stock.change >= 0;
+  function openViewAllModal(title, rows, renderTableHtml) {
+    const modal = $('mViewAllModal');
+    if (!modal) return;
+    $('mModalTitle').textContent = `${title} (${rows.length})`;
+    $('mModalBody').innerHTML = renderTableHtml(rows);
+    modal.classList.add('open');
+  }
+
+  function buildListCard({ title, subtitle, rows, emptyText, renderRow, renderModalTable }) {
+    const safeRows = Array.isArray(rows) ? rows : [];
+    const top5 = safeRows.slice(0, 5);
+    const cardId = 'card_' + Math.random().toString(36).slice(2, 9);
+
+    const viewAllBtn = safeRows.length > 5
+      ? `<button class="m-view-all-btn" data-view-all="${cardId}">View All (${safeRows.length})</button>`
+      : '';
+
+    const bodyHtml = top5.length === 0
+      ? `<div class="m-empty-state">${esc(emptyText || 'No qualifying stocks')}</div>`
+      : `<div class="m-stock-list">${top5.map(renderRow).join('')}</div>`;
+
+    const html = `
+      <div class="m-card" id="${cardId}">
+        <div class="m-card-head">
+          <div>
+            <h3 class="m-card-title">${esc(title)}</h3>
+            ${subtitle ? `<p class="m-card-sub">${esc(subtitle)}</p>` : ''}
+          </div>
+          ${viewAllBtn}
+        </div>
+        ${bodyHtml}
+      </div>
+    `;
+
+    return {
+      html,
+      bind: () => {
+        const btn = document.querySelector(`[data-view-all="${cardId}"]`);
+        if (btn && renderModalTable) {
+          btn.addEventListener('click', () => openViewAllModal(title, safeRows, renderModalTable));
+        }
+      }
+    };
+  }
+
+  function standardStockTable(rows, extraLabel, extraFn) {
     return `
-      <div class="mover-stock-item" data-symbol="${stock.symbol}">
-        <div>
-          <span class="mover-symbol">${stock.symbol}</span>
-          <span class="mover-vol">Vol: ${stock.volume || '1.2M'}</span>
-        </div>
-        <div>
-          <span class="mover-price">₹${Number(stock.price).toFixed(2)}</span>
-          <span class="mover-delta ${isPos ? 'val-green' : 'val-red'}">${sign}${Number(stock.change).toFixed(2)}%</span>
-        </div>
+      <div class="m-table-wrap">
+        <table class="m-table">
+          <thead>
+            <tr><th>Symbol</th><th>Close</th><th>Change %</th><th>${esc(extraLabel)}</th></tr>
+          </thead>
+          <tbody>
+            ${rows.map((r) => `
+              <tr>
+                <td><strong>${esc(r.symbol)}</strong></td>
+                <td>₹${fmtNum(r.close)}</td>
+                <td>${deltaPill(r.change_pct)}</td>
+                <td>${extraFn(r)}</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
       </div>
     `;
   }
 
-  async function loadData() {
-    let loaded = false;
+  function renderPerformers(perf) {
+    const grid = $('mPerformersGrid');
+    if (!grid || !perf) return;
 
-    // Ingest data checking remote endpoints and local paths with dynamic cache-busting (?_t=)
-    for (const url of ENDPOINT_CANDIDATES) {
+    const stockRow = (r, extra) => `
+      <div class="m-stock-row">
+        <div class="m-row-left">
+          <span class="m-sym">${esc(r.symbol)}</span>
+          <span class="m-sub-meta">${esc(extra || r.name)}</span>
+        </div>
+        <div class="m-row-right">
+          <span class="m-price">₹${fmtNum(r.close)}</span>
+          ${deltaPill(r.change_pct)}
+        </div>
+      </div>
+    `;
+
+    const idxRow = (r) => `
+      <div class="m-stock-row">
+        <div class="m-row-left">
+          <span class="m-sym">${esc(r.name)}</span>
+          <span class="m-sub-meta">Prev: ${fmtNum(r.prev_close)}</span>
+        </div>
+        <div class="m-row-right">
+          <span class="m-price">${fmtNum(r.close)}</span>
+          ${deltaPill(r.change_pct)}
+        </div>
+      </div>
+    `;
+
+    const cards = [
+      buildListCard({
+        title: 'Best Performing Stocks',
+        subtitle: 'Top EOD % gainers',
+        rows: perf.best_stocks,
+        emptyText: 'No qualifying stocks',
+        renderRow: (r) => stockRow(r, r.name),
+        renderModalTable: (rows) => standardStockTable(rows, 'Turnover', (r) => `₹${fmtNum(r.turnover_cr)} Cr`),
+      }),
+      buildListCard({
+        title: 'Worst Performing Stocks',
+        subtitle: 'Top EOD % losers',
+        rows: perf.worst_stocks,
+        emptyText: 'No qualifying stocks',
+        renderRow: (r) => stockRow(r, r.name),
+        renderModalTable: (rows) => standardStockTable(rows, 'Turnover', (r) => `₹${fmtNum(r.turnover_cr)} Cr`),
+      }),
+      buildListCard({
+        title: 'Best Performing Indices',
+        subtitle: 'Top advancing NSE/BSE indices',
+        rows: perf.best_indices,
+        emptyText: 'No qualifying indices',
+        renderRow: idxRow,
+        renderModalTable: (rows) => `<div class="m-table-wrap"><table class="m-table"><thead><tr><th>Index</th><th>Close</th><th>Change %</th></tr></thead><tbody>${rows.map((r) => `<tr><td><strong>${esc(r.name)}</strong></td><td>${fmtNum(r.close)}</td><td>${deltaPill(r.change_pct)}</td></tr>`).join('')}</tbody></table></div>`,
+      }),
+      buildListCard({
+        title: 'Worst Performing Indices',
+        subtitle: 'Top declining NSE/BSE indices',
+        rows: perf.worst_indices,
+        emptyText: 'No qualifying indices',
+        renderRow: idxRow,
+        renderModalTable: (rows) => `<div class="m-table-wrap"><table class="m-table"><thead><tr><th>Index</th><th>Close</th><th>Change %</th></tr></thead><tbody>${rows.map((r) => `<tr><td><strong>${esc(r.name)}</strong></td><td>${fmtNum(r.close)}</td><td>${deltaPill(r.change_pct)}</td></tr>`).join('')}</tbody></table></div>`,
+      }),
+      buildListCard({
+        title: 'Strong Bullish Stocks',
+        subtitle: 'Close > SMA20 > SMA50 > SMA200, RSI 55–80, MACD Bullish',
+        rows: perf.strong_bullish_stocks,
+        emptyText: 'No qualifying stocks',
+        renderRow: (r) => stockRow(r, `RSI ${fmtNum(r.rsi_14, 1)} • SMA200 ₹${fmtNum(r.sma_200)}`),
+        renderModalTable: (rows) => standardStockTable(rows, 'RSI(14)', (r) => fmtNum(r.rsi_14, 1)),
+      }),
+      buildListCard({
+        title: 'Strong Bearish Stocks',
+        subtitle: 'Close < SMA20 < SMA50 < SMA200, RSI 20–45, MACD Bearish',
+        rows: perf.strong_bearish_stocks,
+        emptyText: 'No qualifying stocks',
+        renderRow: (r) => stockRow(r, `RSI ${fmtNum(r.rsi_14, 1)} • SMA200 ₹${fmtNum(r.sma_200)}`),
+        renderModalTable: (rows) => standardStockTable(rows, 'RSI(14)', (r) => fmtNum(r.rsi_14, 1)),
+      }),
+    ];
+
+    grid.innerHTML = cards.map((c) => c.html).join('');
+    cards.forEach((c) => c.bind());
+  }
+
+  function render52wIntelligence(hl) {
+    const grid = $('m52wGrid');
+    if (!grid || !hl) return;
+
+    if ($('m52wSub')) {
+      $('m52wSub').textContent = `${hl.lookback_sessions || 252}-session lookback across ${hl.evaluated_stocks || 0} stocks with complete 1Y history (Near threshold: ±${hl.near_high_threshold_pct || 5}%)`;
+    }
+
+    const rowFn = (type) => (r) => {
+      const refVal = type.includes('high') ? r.high_52w : r.low_52w;
+      const lbl = type.includes('high') ? '52W High' : '52W Low';
+      const dist = r.distance_pct;
+      const distCls = type.includes('high') ? 'c-bull' : 'c-bear';
+      return `
+        <div class="m-stock-row">
+          <div class="m-row-left">
+            <span class="m-sym">${esc(r.symbol)}</span>
+            <span class="m-sub-meta">${lbl}: ₹${fmtNum(refVal)}</span>
+          </div>
+          <div class="m-row-right">
+            <span class="m-price">₹${fmtNum(r.close)}</span>
+            <span class="m-sub-meta ${distCls}">Dist: ${fmtSigned(dist, '%')}</span>
+          </div>
+        </div>
+      `;
+    };
+
+    const modalFn = (type) => (rows) => {
+      const lbl = type.includes('high') ? '52W High' : '52W Low';
+      return standardStockTable(rows, `${lbl} / Dist`, (r) => `₹${fmtNum(type.includes('high') ? r.high_52w : r.low_52w)} (${fmtSigned(r.distance_pct, '%')})`);
+    };
+
+    const cards = [
+      buildListCard({ title: 'New 52-Week High', subtitle: 'Intraday High >= prior 251-session peak', rows: hl.new_52w_high, emptyText: 'No qualifying stocks', renderRow: rowFn('high'), renderModalTable: modalFn('high') }),
+      buildListCard({ title: 'New 52-Week Low', subtitle: 'Intraday Low <= prior 251-session trough', rows: hl.new_52w_low, emptyText: 'No qualifying stocks', renderRow: rowFn('low'), renderModalTable: modalFn('low') }),
+      buildListCard({ title: `Near 52-Week High (≤${hl.near_high_threshold_pct || 5}%)`, subtitle: 'Closing within threshold below 252-session high', rows: hl.near_52w_high, emptyText: 'No qualifying stocks', renderRow: rowFn('high'), renderModalTable: modalFn('high') }),
+      buildListCard({ title: `Near 52-Week Low (≤${hl.near_low_threshold_pct || 5}%)`, subtitle: 'Closing within threshold above 252-session low', rows: hl.near_52w_low, emptyText: 'No qualifying stocks', renderRow: rowFn('low'), renderModalTable: modalFn('low') }),
+    ];
+
+    grid.innerHTML = cards.map((c) => c.html).join('');
+    cards.forEach((c) => c.bind());
+  }
+
+  function renderRecoveryFall(rf) {
+    const grid = $('mRecoveryFallGrid');
+    if (!grid || !rf) return;
+
+    const makeRow = (isRec) => (r) => {
+      const metric = isRec ? `+${fmtNum(r.recovery_pct)}% off Low` : `-${fmtNum(r.fall_pct)}% off High`;
+      const cls = isRec ? 'c-bull' : 'c-bear';
+      const fillColor = isRec ? 'var(--m-green)' : 'var(--m-red)';
+      return `
+        <div class="m-stock-row">
+          <div class="m-row-left">
+            <span class="m-sym">${esc(r.symbol)}</span>
+            <span class="m-sub-meta">L: ₹${fmtNum(r.low)} &bull; H: ₹${fmtNum(r.high)}</span>
+          </div>
+          <div class="m-row-right">
+            <span class="m-price">₹${fmtNum(r.close)} <small class="${cls}">(${metric})</small></span>
+            <div style="display:flex;align-items:center;gap:6px;">
+              <div class="m-pos-track" title="Close Position in Day Range: ${r.range_position_pct}%">
+                <div class="m-pos-fill" style="width:${r.range_position_pct}%;background:${fillColor};"></div>
+              </div>
+              <span class="m-sub-meta">${r.range_position_pct}% pos</span>
+            </div>
+          </div>
+        </div>
+      `;
+    };
+
+    const modalTbl = (isRec) => (rows) => `
+      <div class="m-table-wrap">
+        <table class="m-table">
+          <thead><tr><th>Symbol</th><th>Close</th><th>Day Low</th><th>Day High</th><th>${isRec ? 'Recovery %' : 'Fall %'}</th><th>Range Pos</th></tr></thead>
+          <tbody>${rows.map((r) => `<tr><td><strong>${esc(r.symbol)}</strong></td><td>₹${fmtNum(r.close)}</td><td>₹${fmtNum(r.low)}</td><td>₹${fmtNum(r.high)}</td><td class="${isRec ? 'c-bull' : 'c-bear'}">${isRec ? '+' + fmtNum(r.recovery_pct) : '-' + fmtNum(r.fall_pct)}%</td><td>${r.range_position_pct}%</td></tr>`).join('')}</tbody>
+        </table>
+      </div>
+    `;
+
+    const cards = [
+      buildListCard({ title: 'Recovery From Day Low', subtitle: rf.criteria?.recovery || 'Significant rebound off intraday low', rows: rf.recovery_from_low, emptyText: 'No qualifying stocks', renderRow: makeRow(true), renderModalTable: modalTbl(true) }),
+      buildListCard({ title: 'Fall From Day High', subtitle: rf.criteria?.fall || 'Significant pullback from intraday high', rows: rf.fall_from_high, emptyText: 'No qualifying stocks', renderRow: makeRow(false), renderModalTable: modalTbl(false) }),
+    ];
+
+    grid.innerHTML = cards.map((c) => c.html).join('');
+    cards.forEach((c) => c.bind());
+  }
+
+  function renderVolumeTurnover(vt) {
+    const grid = $('mVolumeGrid');
+    if (!grid || !vt) return;
+
+    const cards = [
+      buildListCard({
+        title: 'Highest Traded Volume',
+        subtitle: 'EOD share volume leaders',
+        rows: vt.highest_volume,
+        emptyText: 'No qualifying stocks',
+        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">Vol: ${fmtVol(r.volume)}${r.volume_ratio ? ' (' + r.volume_ratio + 'x avg)' : ''}</span></div><div class="m-row-right"><span class="m-price">₹${fmtNum(r.close)}</span>${deltaPill(r.change_pct)}</div></div>`,
+        renderModalTable: (rows) => standardStockTable(rows, 'Volume', (r) => fmtInt(r.volume)),
+      }),
+      buildListCard({
+        title: 'High Average Volume (20D)',
+        subtitle: '20-session baseline average volume',
+        rows: vt.high_avg_volume,
+        emptyText: 'No qualifying stocks',
+        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">20D Avg: ${fmtVol(r.avg_volume_20d)}</span></div><div class="m-row-right"><span class="m-price">Today: ${fmtVol(r.volume)}</span>${deltaPill(r.change_pct)}</div></div>`,
+        renderModalTable: (rows) => standardStockTable(rows, '20D Avg Vol', (r) => fmtInt(r.avg_volume_20d)),
+      }),
+      buildListCard({
+        title: 'Highest Turnover',
+        subtitle: 'Official NSE traded value (₹ Cr)',
+        rows: vt.highest_turnover,
+        emptyText: 'No qualifying stocks',
+        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">₹${fmtNum(r.turnover_cr)} Cr${r.turnover_estimated ? ' (est.)' : ''}</span></div><div class="m-row-right"><span class="m-price">₹${fmtNum(r.close)}</span>${deltaPill(r.change_pct)}</div></div>`,
+        renderModalTable: (rows) => standardStockTable(rows, 'Turnover (Cr)', (r) => `₹${fmtNum(r.turnover_cr)} Cr`),
+      }),
+      buildListCard({
+        title: 'Volume Surge',
+        subtitle: `Current volume >= ${vt.parameters?.volume_surge_min_ratio || 1.5}x of 20D avg`,
+        rows: vt.volume_surge,
+        emptyText: 'No qualifying stocks',
+        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">${fmtVol(r.volume)} vs ${fmtVol(r.avg_volume_20d)} avg</span></div><div class="m-row-right"><span class="pill pill-neutral">${fmtNum(r.volume_ratio)}x</span>${deltaPill(r.change_pct)}</div></div>`,
+        renderModalTable: (rows) => standardStockTable(rows, 'Vol Ratio', (r) => `${fmtNum(r.volume_ratio)}x`),
+      }),
+      buildListCard({
+        title: 'Volume Rise (3 Consecutive Days)',
+        subtitle: 'Strictly increasing EOD volume over 3 sessions',
+        rows: vt.volume_rise_3d,
+        emptyText: 'No qualifying stocks',
+        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">${fmtVol(r.vol_day_minus_3)} → ${fmtVol(r.vol_today)}</span></div><div class="m-row-right"><span class="pill pill-bull">+${fmtNum(r.three_day_expansion_pct)}%</span>${deltaPill(r.change_pct)}</div></div>`,
+        renderModalTable: (rows) => standardStockTable(rows, '3D Expansion', (r) => `+${fmtNum(r.three_day_expansion_pct)}%`),
+      }),
+    ];
+
+    grid.innerHTML = cards.map((c) => c.html).join('');
+    cards.forEach((c) => c.bind());
+  }
+
+  function renderRelativeStrength(rs) {
+    const grid = $('mRsGrid');
+    if (!grid || !rs) return;
+
+    if ($('mBenchmark1yPill')) {
+      const bRet = rs.benchmark_1y_return_pct;
+      const cls = bRet >= 0 ? 'pill-bull' : 'pill-bear';
+      $('mBenchmark1yPill').className = `pill ${bRet === null ? 'pill-neutral' : cls}`;
+      $('mBenchmark1yPill').textContent = `Nifty 50 1Y Return: ${bRet !== null && bRet !== undefined ? fmtSigned(bRet, '%') : '--'}`;
+    }
+
+    const cards = [
+      buildListCard({
+        title: '1-Year Stock RS vs Nifty',
+        subtitle: 'Outperformance = Stock 1Y % - Nifty 1Y %',
+        rows: rs.stock_relative_strength,
+        emptyText: 'No qualifying stocks',
+        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">Stock: ${fmtSigned(r.stock_return_pct, '%')} vs Nifty ${fmtSigned(r.nifty_return_pct, '%')}</span></div><div class="m-row-right"><span class="pill ${r.relative_strength_pct >= 0 ? 'pill-bull' : 'pill-bear'}">RS ${fmtSigned(r.relative_strength_pct, '%')}</span></div></div>`,
+        renderModalTable: (rows) => standardStockTable(rows, '1Y RS vs Nifty', (r) => `${fmtSigned(r.relative_strength_pct, '%')} (Stk ${fmtSigned(r.stock_return_pct, '%')})`),
+      }),
+      buildListCard({
+        title: '1-Year Index RS vs Nifty',
+        subtitle: 'Matched trading dates vs Nifty 50',
+        rows: rs.index_relative_strength,
+        emptyText: 'No qualifying indices',
+        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.name)}</span><span class="m-sub-meta">Idx: ${fmtSigned(r.index_return_pct, '%')} vs Nifty ${fmtSigned(r.nifty_return_pct, '%')}</span></div><div class="m-row-right"><span class="pill ${r.relative_strength_pct >= 0 ? 'pill-bull' : 'pill-bear'}">RS ${fmtSigned(r.relative_strength_pct, '%')}</span></div></div>`,
+        renderModalTable: (rows) => `<div class="m-table-wrap"><table class="m-table"><thead><tr><th>Index</th><th>Index 1Y %</th><th>Nifty 1Y %</th><th>RS Outperf.</th></tr></thead><tbody>${rows.map((r) => `<tr><td><strong>${esc(r.name)}</strong></td><td>${fmtSigned(r.index_return_pct, '%')}</td><td>${fmtSigned(r.nifty_return_pct, '%')}</td><td class="${r.relative_strength_pct >= 0 ? 'c-bull' : 'c-bear'}">${fmtSigned(r.relative_strength_pct, '%')}</td></tr>`).join('')}</tbody></table></div>`,
+      }),
+      buildListCard({
+        title: 'High Beta Stocks vs Nifty',
+        subtitle: `Cov(r_s, r_m) / Var(r_m) over up to ${rs.parameters?.beta_lookback_sessions || 252} sessions`,
+        rows: rs.high_beta_stocks,
+        emptyText: 'No qualifying stocks',
+        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">${r.observations} matched daily returns</span></div><div class="m-row-right"><span class="pill pill-neutral">β ${fmtNum(r.beta)}</span>${deltaPill(r.change_pct)}</div></div>`,
+        renderModalTable: (rows) => standardStockTable(rows, 'Beta (vs Nifty)', (r) => `${fmtNum(r.beta)} (${r.observations}d)`),
+      }),
+    ];
+
+    grid.innerHTML = cards.map((c) => c.html).join('');
+    cards.forEach((c) => c.bind());
+  }
+
+  function renderTechnicalMarketOverview(list) {
+    const grid = $('mTechOverviewGrid');
+    if (!grid || !Array.isArray(list)) return;
+
+    grid.innerHTML = list.map((t) => {
+      const condCls = t.condition === 'Bullish' ? 'pill-bull' : (t.condition === 'Bearish' ? 'pill-bear' : 'pill-neutral');
+      const rsiPos = t.rsi_14 !== null && t.rsi_14 !== undefined ? Math.max(0, Math.min(100, t.rsi_14)) : 50;
+      const macdDir = t.macd?.direction || 'N/A';
+      const macdCls = macdDir === 'Bullish' ? 'c-bull' : (macdDir === 'Bearish' ? 'c-bear' : 'c-cyan');
+      const bbPct = t.bollinger_bands?.pct_b;
+      return `
+        <div class="m-card">
+          <div class="m-card-head">
+            <div>
+              <h3 class="m-card-title">${esc(t.name)}</h3>
+              <p class="m-card-sub font-mono">Close: ${fmtNum(t.close)} (${fmtSigned(t.change_pct, '%')})</p>
+            </div>
+            <span class="pill ${condCls}">${esc(t.condition)}</span>
+          </div>
+          <div class="m-tech-metrics">
+            <div class="m-tech-box">
+              <span class="m-bstat-lbl">RSI (14) Wilder</span>
+              <span class="m-bstat-val">${t.rsi_14 !== null ? fmtNum(t.rsi_14) : '--'}</span>
+              <div class="m-rsi-bar"><div class="m-rsi-marker" style="left:${rsiPos}%;"></div></div>
+            </div>
+            <div class="m-tech-box">
+              <span class="m-bstat-lbl">MACD (12, 26, 9)</span>
+              <span class="m-bstat-val ${macdCls}">${esc(macdDir)}</span>
+              <span class="m-sub-meta">Hist: ${t.macd ? fmtSigned(t.macd.histogram) : '--'}</span>
+            </div>
+            <div class="m-tech-box">
+              <span class="m-bstat-lbl">ATR (14) Volatility</span>
+              <span class="m-bstat-val">${t.atr_14 !== null ? fmtNum(t.atr_14) : '--'}</span>
+              <span class="m-sub-meta">${t.atr_pct !== null ? t.atr_pct + '% of close' : '--'}</span>
+            </div>
+            <div class="m-tech-box">
+              <span class="m-bstat-lbl">Bollinger (20, 2)</span>
+              <span class="m-bstat-val">${bbPct !== undefined && bbPct !== null ? fmtNum(bbPct, 1) + '%B' : '--'}</span>
+              <span class="m-sub-meta">SMA20: ${fmtNum(t.sma_20)}</span>
+            </div>
+          </div>
+          <div class="m-tech-box" style="padding:8px 10px;">
+            <span class="m-bstat-lbl">Moving Average Position (20 / 50 / 100 / 200)</span>
+            <span class="font-mono" style="font-size:11.5px;color:#fff;">${esc(t.ma_position)}</span>
+            <span class="m-sub-meta">SMA50: ${fmtNum(t.sma_50)} (${fmtSigned(t.dist_sma_50_pct, '%')}) &bull; SMA200: ${fmtNum(t.sma_200)} (${fmtSigned(t.dist_sma_200_pct, '%')})</span>
+          </div>
+          <p class="m-tech-interp">${esc(t.interpretation)}</p>
+        </div>
+      `;
+    }).join('');
+  }
+
+  async function loadIntelligence() {
+    $('mLoadingState').style.display = 'block';
+    $('mErrorState').style.display = 'none';
+    $('mDashboardMain').style.display = 'none';
+
+    for (const url of ENDPOINTS) {
       try {
-        const bustedUrl = buildCacheBustedUrl(url);
-        const res = await fetch(bustedUrl, { cache: 'no-store' });
-        if (res.ok) {
-          const json = await res.json();
-          const rawStocks = extractStockConstituents(json);
+        const sep = url.includes('?') ? '&' : '?';
+        const resp = await fetch(`${url}${sep}_t=${Date.now()}`, { cache: 'no-store' });
+        if (!resp.ok) continue;
+        const json = await resp.json();
+        if (json && json.meta && Array.isArray(json.market_overview)) {
+          intelData = json;
+          renderHeader(json.meta);
+          renderMarketOverview(json.market_overview);
+          renderMarketBreadth(json.market_breadth);
+          renderPerformers(json.performers);
+          render52wIntelligence(json.high_low_intelligence);
+          renderRecoveryFall(json.intraday_recovery_fall);
+          renderVolumeTurnover(json.volume_turnover);
+          renderRelativeStrength(json.relative_strength);
+          renderTechnicalMarketOverview(json.technical_market_overview);
 
-          // Validate that the returned dataset has at least 1 constituent stock
-          if (Array.isArray(rawStocks) && rawStocks.length > 0) {
-            const normalizedStocks = rawStocks.map(normalizeStock).filter(Boolean);
-
-            if (normalizedStocks.length > 0) {
-              // Construct active data payload
-              const universes = json.universes || json.market_breadth || {};
-              const sectors = (Array.isArray(json.sectors) && json.sectors.length > 0) ? json.sectors : FALLBACK_DATA.sectors;
-
-              activeData = {
-                meta: json.meta || FALLBACK_DATA.meta,
-                ticker_pulse: (Array.isArray(json.ticker_pulse) && json.ticker_pulse.length > 0) ? json.ticker_pulse : FALLBACK_DATA.ticker_pulse,
-                universes: universes,
-                sectors: sectors,
-                stocks: normalizedStocks
-              };
-
-              // Recompute universes if empty or zeroed out
-              const universeKeys = ['nifty50', 'fno', 'nifty100', 'nifty500'];
-              universeKeys.forEach(uKey => {
-                const uStocks = normalizedStocks.filter(s => isStockInUniverse(s, uKey));
-                const existing = activeData.universes[uKey];
-                const adv = uStocks.filter(s => s.change > 0).length;
-                const dec = uStocks.filter(s => s.change < 0).length;
-                const unch = uStocks.filter(s => s.change === 0).length;
-                const adr = dec > 0 ? (adv / dec).toFixed(2) : (adv > 0 ? adv.toFixed(2) : '1.00');
-
-                if (!existing || (existing.adv === 0 && existing.dec === 0 && uStocks.length > 0)) {
-                  activeData.universes[uKey] = {
-                    name: (existing && existing.name) || uKey.toUpperCase(),
-                    adv,
-                    dec,
-                    unch,
-                    adr,
-                    totalValueCr: (existing && existing.totalValueCr && existing.totalValueCr !== '₹0 Cr') ? existing.totalValueCr : '₹82,450 Cr',
-                    high52: (existing && existing.high52) || adv,
-                    low52: (existing && existing.low52) || dec
-                  };
-                }
-              });
-
-              isLiveConnection = true;
-              loaded = true;
-              break;
-            }
-          }
+          $('mLoadingState').style.display = 'none';
+          $('mDashboardMain').style.display = 'flex';
+          return;
         }
-      } catch (e) {
-        // Continue to fallback candidates
+      } catch (err) {
+        // try next endpoint
       }
     }
 
-    if (!loaded) {
-      activeData = FALLBACK_DATA;
-      isLiveConnection = false;
-    }
-
-    if (activeData.sectors && activeData.sectors.length > 0) {
-      state.selectedSectorId = activeData.sectors[0].id;
-    }
-
-    updateHeader();
-    updateBreadth();
-    renderHeatmap();
-    renderMoversAndShakers();
+    $('mLoadingState').style.display = 'none';
+    $('mErrorState').style.display = 'block';
   }
 
-  function bindEvents() {
-    // Universe Selector Tabs
-    document.querySelectorAll('#mits360-terminal-root .tab-btn').forEach(tab => {
-      tab.addEventListener('click', () => {
-        document.querySelectorAll('#mits360-terminal-root .tab-btn').forEach(t => t.classList.remove('active'));
-        tab.classList.add('active');
-        state.currentUniverse = tab.getAttribute('data-universe') || 'nifty50';
-        updateBreadth();
-        renderHeatmap();
-        renderMoversAndShakers();
-      });
-    });
-
-    // Heatmap View Mode Toggle (Grouped vs Flat)
-    document.querySelectorAll('#mits360-terminal-root [data-heatmap-mode]').forEach(btn => {
+  function bindUI() {
+    // Overview Cards vs Full Table toggle
+    document.querySelectorAll('#mits360-terminal-root [data-ov-view]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('#mits360-terminal-root [data-heatmap-mode]').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('#mits360-terminal-root [data-ov-view]').forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
-        state.heatmapMode = btn.getAttribute('data-heatmap-mode');
-        renderHeatmap();
+        const mode = btn.getAttribute('data-ov-view');
+        $('mIndicesCardsWrap').style.display = mode === 'cards' ? 'grid' : 'none';
+        $('mIndicesTableWrap').style.display = mode === 'table' ? 'block' : 'none';
       });
     });
 
-    // Sector Filter Toggle (Best vs Worst vs All)
-    document.querySelectorAll('#mits360-terminal-root [data-sector-filter]').forEach(btn => {
+    // Section scroll navigation
+    document.querySelectorAll('#mits360-terminal-root [data-scroll]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('#mits360-terminal-root [data-sector-filter]').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('#mits360-terminal-root [data-scroll]').forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
-        state.sectorFilter = btn.getAttribute('data-sector-filter');
-        renderMoversAndShakers();
+        const target = $(btn.getAttribute('data-scroll'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
     });
 
-    // Quick Search Input
-    const searchInput = getEl('m360TerminalSearch');
-    if (searchInput) {
-      searchInput.addEventListener('input', (e) => {
-        state.searchQuery = e.target.value.trim();
-        renderHeatmap();
+    // Modal Close
+    const closeModal = () => $('mViewAllModal')?.classList.remove('open');
+    if ($('mModalClose')) $('mModalClose').addEventListener('click', closeModal);
+    if ($('mViewAllModal')) {
+      $('mViewAllModal').addEventListener('click', (e) => {
+        if (e.target.id === 'mViewAllModal') closeModal();
       });
     }
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    if ($('mRetryBtn')) $('mRetryBtn').addEventListener('click', loadIntelligence);
   }
 
   function init() {
-    bindEvents();
-    loadData();
+    bindUI();
+    loadIntelligence();
   }
 
   if (document.readyState === 'loading') {

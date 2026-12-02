@@ -997,7 +997,7 @@ html, body {
         <div class="nv-meta-telemetry">
           <span id="m360TradeDate">DATE: 11-SEP-2026</span>
           <span>&bull;</span>
-          <span id="m360MarketStatus" style="color: var(--nv-green);">NSE EOD VERIFIED</span>
+          <span id="m360MarketStatus" style="color: var(--nv-green);">NSE EOD DATA</span>
         </div>
       </div>
 
@@ -1383,6 +1383,33 @@ html, body {
     </section>
 
     <!-- ==================================================================
+         4b. Section 4: Moving Averages Suite (SMA & EMA)
+         ================================================================== -->
+    <section class="nv-section-card" aria-label="Moving Averages Suite" id="m360MaSection" style="display:none;">
+      <div class="nv-card-header">
+        <div class="nv-header-left">
+          <h2 class="nv-card-title">Moving Averages Suite (SMA &amp; EMA)</h2>
+          <p class="nv-card-desc">EOD price positioning across 5 to 200-session Simple &amp; Exponential Moving Averages.</p>
+        </div>
+      </div>
+      <div class="nv-table-scroll-wrap">
+        <table class="nv-table" id="m360MaTable">
+          <thead>
+            <tr>
+              <th class="sticky-col">Average</th>
+              <th>Type</th>
+              <th>Value</th>
+              <th>Distance (pts)</th>
+              <th>Distance (%)</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="m360MaBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          5. Footer Institutional System Stamp
          ================================================================== -->
     <footer class="nv-footer-stamp">
@@ -1492,9 +1519,29 @@ html, body {
     }).join('');
   }
 
-  function renderPivots(pivotsList) {
+  function renderPivots(pivotsData) {
     const tbody = $('m360PivotsBody');
-    if (!tbody || !pivotsList || !Array.isArray(pivotsList)) return;
+    if (!tbody || !pivotsData) return;
+
+    let pivotsList = [];
+    if (Array.isArray(pivotsData)) {
+      pivotsList = pivotsData;
+    } else if (typeof pivotsData === 'object') {
+      const order = [
+        ['standard', 'Standard (Classic)'],
+        ['camarilla', 'Camarilla Equation'],
+        ['fibonacci', 'Fibonacci Ratio'],
+        ['woodie', "Woodie's Model"],
+      ];
+      order.forEach(([key, label]) => {
+        if (pivotsData[key]) {
+          pivotsList.push({ type: label, ...pivotsData[key] });
+        }
+      });
+    }
+    if (pivotsList.length === 0) return;
+
+    const fmtPivotCell = (v) => (v !== undefined && v !== null && !isNaN(v)) ? formatNum(v) : '—';
 
     tbody.innerHTML = pivotsList.map(item => {
       const typeLabel = item.type.includes('Standard') ? 'Standard (Classic)' : 
@@ -1504,15 +1551,36 @@ html, body {
       return `
         <tr>
           <td class="sticky-col pivot-type-title">${typeLabel}</td>
-          <td class="pivot-sup">${formatNum(item.s4)}</td>
-          <td class="pivot-sup">${formatNum(item.s3)}</td>
-          <td class="pivot-sup">${formatNum(item.s2)}</td>
-          <td class="pivot-sup">${formatNum(item.s1)}</td>
-          <td class="pivot-center-cell" style="text-align:center;">${formatNum(item.pivot)}</td>
-          <td class="pivot-res">${formatNum(item.r1)}</td>
-          <td class="pivot-res">${formatNum(item.r2)}</td>
-          <td class="pivot-res">${formatNum(item.r3)}</td>
-          <td class="pivot-res">${formatNum(item.r4)}</td>
+          <td class="pivot-sup">${fmtPivotCell(item.s4)}</td>
+          <td class="pivot-sup">${fmtPivotCell(item.s3)}</td>
+          <td class="pivot-sup">${fmtPivotCell(item.s2)}</td>
+          <td class="pivot-sup">${fmtPivotCell(item.s1)}</td>
+          <td class="pivot-center-cell" style="text-align:center;">${fmtPivotCell(item.pivot)}</td>
+          <td class="pivot-res">${fmtPivotCell(item.r1)}</td>
+          <td class="pivot-res">${fmtPivotCell(item.r2)}</td>
+          <td class="pivot-res">${fmtPivotCell(item.r3)}</td>
+          <td class="pivot-res">${fmtPivotCell(item.r4)}</td>
+        </tr>
+      `;
+    }).join('');
+  }
+
+  function renderMovingAverages(maList) {
+    const section = $('m360MaSection');
+    const tbody = $('m360MaBody');
+    if (!section || !tbody || !Array.isArray(maList) || maList.length === 0) return;
+    section.style.display = '';
+    tbody.innerHTML = maList.map(ma => {
+      const isBull = ma.status === 'Bullish';
+      const sign = ma.distance >= 0 ? '+' : '';
+      return `
+        <tr>
+          <td class="sticky-col" style="font-weight:700;">${ma.name}</td>
+          <td>${ma.type}</td>
+          <td>₹${formatNum(ma.value)}</td>
+          <td class="${isBull ? 'pivot-res' : 'pivot-sup'}">${sign}${formatNum(ma.distance)}</td>
+          <td><span class="return-badge ${isBull ? 'badge-pos' : 'badge-neg'}">${sign}${Number(ma.percent).toFixed(2)}%</span></td>
+          <td><span class="return-badge ${isBull ? 'badge-pos' : 'badge-neg'}">${ma.status}</span></td>
         </tr>
       `;
     }).join('');
@@ -1633,8 +1701,7 @@ html, body {
     const endpoints = [
       'data/nifty_view_data.json',
       '/wp-content/uploads/data/nifty_view_data.json',
-      'https://raw.githubusercontent.com/ganistock-ops/Mits360-landing-hub/main/data/nifty_view_data.json',
-      'data/market_summary.json'
+      'https://raw.githubusercontent.com/ganistock-ops/Mits360-landing-hub/main/data/nifty_view_data.json'
     ];
 
     for (const url of endpoints) {
@@ -1642,12 +1709,13 @@ html, body {
         const resp = await fetch(url + '?t=' + Date.now());
         if (resp.ok) {
           const json = await resp.json();
-          if (json && json.meta) {
-            console.log('[MITS 360] Nifty View live telemetry successfully ingested from:', url);
+          if (json && json.meta && json.meta.current_price !== undefined) {
+            console.log('[MITS 360] Nifty View EOD telemetry ingested from:', url);
             activeData = json;
             renderHeader(activeData.meta);
             if (activeData.returns_matrix) renderReturns(activeData.returns_matrix);
             if (activeData.pivots) renderPivots(activeData.pivots);
+            if (activeData.moving_averages) renderMovingAverages(activeData.moving_averages);
             renderDailyRangeDynamics(activeData.meta);
             return;
           }

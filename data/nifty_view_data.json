@@ -1,9 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T12:41:50.404896+00:00",
+    "generated_at": "2026-12-02T14:56:12.689204+00:00",
     "market_date": "02-Dec-2026",
     "index_name": "NIFTY 50",
     "current_price": 25670.0,
+    "prev_close": 25893.25,
     "open": 25800.7,
     "high": 25813.85,
     "low": 25536.8,

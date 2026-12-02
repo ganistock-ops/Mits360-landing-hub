@@ -889,7 +889,7 @@ html, body {
     <header class="bn-header-block">
       <div class="bn-badge-pill">
         <div class="bn-radar-dot" aria-hidden="true"></div>
-        <span>Bank Nifty Intelligence &bull; Live NSE EOD</span>
+        <span>Bank Nifty Intelligence &bull; NSE EOD Data</span>
       </div>
 
       <div class="bn-header-title-row">
@@ -1139,6 +1139,36 @@ html, body {
     </section>
 
     <!-- ==================================================================
+         4b. Section 4: Moving Averages Suite (SMA & EMA)
+         ================================================================== -->
+    <section class="nv-section-card" aria-label="Moving Averages Suite" id="bnMaSection" style="display:none;">
+      <div class="nv-card-header">
+        <div class="nv-card-title-group">
+          <div class="nv-card-icon-pill">📈</div>
+          <div>
+            <h2 class="nv-card-title">Moving Averages Suite (SMA &amp; EMA)</h2>
+            <p class="nv-card-subtitle">EOD price positioning across 5 to 200-session Simple &amp; Exponential Moving Averages</p>
+          </div>
+        </div>
+      </div>
+      <div class="table-responsive-wrapper">
+        <table class="nv-data-table" id="bnMaTable">
+          <thead>
+            <tr>
+              <th class="sticky-col">Average</th>
+              <th>Type</th>
+              <th>Value</th>
+              <th>Distance (pts)</th>
+              <th>Distance (%)</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="bnMaBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================================================================
          5. Footer Institutional System Stamp
          ================================================================== -->
     <footer class="bn-footer-stamp">
@@ -1265,9 +1295,29 @@ html, body {
     }).join('');
   }
 
-  function renderPivots(pivotsList) {
+  function renderPivots(pivotsData) {
     const tbody = $('bnPivotsBody');
-    if (!tbody || !pivotsList || !Array.isArray(pivotsList)) return;
+    if (!tbody || !pivotsData) return;
+
+    let pivotsList = [];
+    if (Array.isArray(pivotsData)) {
+      pivotsList = pivotsData;
+    } else if (typeof pivotsData === 'object') {
+      const order = [
+        ['standard', 'Standard (Classic)'],
+        ['camarilla', 'Camarilla Equation'],
+        ['fibonacci', 'Fibonacci Ratio'],
+        ['woodie', "Woodie's Model"],
+      ];
+      order.forEach(([key, label]) => {
+        if (pivotsData[key]) {
+          pivotsList.push({ type: label, ...pivotsData[key] });
+        }
+      });
+    }
+    if (pivotsList.length === 0) return;
+
+    const fmtPivotCell = (v) => (v !== undefined && v !== null && !isNaN(v)) ? formatNum(v) : '—';
 
     tbody.innerHTML = pivotsList.map(item => {
       const typeLabel = item.type.includes('Standard') ? 'Standard (Classic)' : 
@@ -1277,15 +1327,36 @@ html, body {
       return `
         <tr>
           <td class="sticky-col pivot-type-title">${typeLabel}</td>
-          <td class="pivot-sup">${formatNum(item.s4)}</td>
-          <td class="pivot-sup">${formatNum(item.s3)}</td>
-          <td class="pivot-sup">${formatNum(item.s2)}</td>
-          <td class="pivot-sup">${formatNum(item.s1)}</td>
-          <td class="pivot-center-cell" style="text-align:center;">${formatNum(item.pivot)}</td>
-          <td class="pivot-res">${formatNum(item.r1)}</td>
-          <td class="pivot-res">${formatNum(item.r2)}</td>
-          <td class="pivot-res">${formatNum(item.r3)}</td>
-          <td class="pivot-res">${formatNum(item.r4)}</td>
+          <td class="pivot-sup">${fmtPivotCell(item.s4)}</td>
+          <td class="pivot-sup">${fmtPivotCell(item.s3)}</td>
+          <td class="pivot-sup">${fmtPivotCell(item.s2)}</td>
+          <td class="pivot-sup">${fmtPivotCell(item.s1)}</td>
+          <td class="pivot-center-cell" style="text-align:center;">${fmtPivotCell(item.pivot)}</td>
+          <td class="pivot-res">${fmtPivotCell(item.r1)}</td>
+          <td class="pivot-res">${fmtPivotCell(item.r2)}</td>
+          <td class="pivot-res">${fmtPivotCell(item.r3)}</td>
+          <td class="pivot-res">${fmtPivotCell(item.r4)}</td>
+        </tr>
+      `;
+    }).join('');
+  }
+
+  function renderMovingAverages(maList) {
+    const section = $('bnMaSection');
+    const tbody = $('bnMaBody');
+    if (!section || !tbody || !Array.isArray(maList) || maList.length === 0) return;
+    section.style.display = '';
+    tbody.innerHTML = maList.map(ma => {
+      const isBull = ma.status === 'Bullish';
+      const sign = ma.distance >= 0 ? '+' : '';
+      return `
+        <tr>
+          <td class="sticky-col" style="font-weight:700; color:var(--bn-cyan);">${ma.name}</td>
+          <td>${ma.type}</td>
+          <td>₹${formatNum(ma.value)}</td>
+          <td class="${isBull ? 'val-bull' : 'val-bear'}">${sign}${formatNum(ma.distance)}</td>
+          <td><span class="return-pill ${isBull ? 'badge-bull' : 'badge-bear'}">${sign}${Number(ma.percent).toFixed(2)}%</span></td>
+          <td><span class="return-pill ${isBull ? 'badge-bull' : 'badge-bear'}">${ma.status}</span></td>
         </tr>
       `;
     }).join('');
@@ -1407,8 +1478,7 @@ html, body {
     const endpoints = [
       'data/banknifty_view_data.json',
       '/wp-content/uploads/data/banknifty_view_data.json',
-      'https://raw.githubusercontent.com/ganistock-ops/Mits360-landing-hub/main/data/banknifty_view_data.json',
-      'data/market_summary.json'
+      'https://raw.githubusercontent.com/ganistock-ops/Mits360-landing-hub/main/data/banknifty_view_data.json'
     ];
 
     for (const url of endpoints) {
@@ -1416,12 +1486,13 @@ html, body {
         const resp = await fetch(url + '?t=' + Date.now());
         if (resp.ok) {
           const json = await resp.json();
-          if (json && json.meta) {
-            console.log('[MITS 360] Bank Nifty View live telemetry successfully ingested from:', url);
+          if (json && json.meta && json.meta.current_price !== undefined) {
+            console.log('[MITS 360] Bank Nifty View EOD telemetry ingested from:', url);
             activeData = json;
             renderHeader(activeData.meta);
             if (activeData.returns_matrix) renderReturns(activeData.returns_matrix);
             if (activeData.pivots) renderPivots(activeData.pivots);
+            if (activeData.moving_averages) renderMovingAverages(activeData.moving_averages);
             renderDailyRangeDynamics(activeData.meta);
             return;
           }
