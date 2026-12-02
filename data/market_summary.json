@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T12:11:29.176589+00:00",
+    "generated_at": "2026-12-02T10:16:00.684591+00:00",
     "market_date": "01-Dec-2026",
     "market_date_iso": "2026-12-01",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -7689,26 +7689,6 @@
       ]
     },
     {
-      "symbol": "REDINGTON",
-      "name": "Redington Ltd.",
-      "sector": "infra",
-      "price": 319.1,
-      "change": -2.28,
-      "volume": "2.5M",
-      "vol_raw": 2487492,
-      "volMul": 1.25,
-      "high": 329.9,
-      "low": 318.05,
-      "high52": 379.38,
-      "low52": 238.54,
-      "pe": 31.0,
-      "delivery": "50.0%",
-      "turnover_cr": 80.03,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "PGEL",
       "name": "PG Electroplast Ltd.",
       "sector": "fmcg",
@@ -7727,6 +7707,26 @@
       "universes": [
         "nifty500",
         "fno"
+      ]
+    },
+    {
+      "symbol": "REDINGTON",
+      "name": "Redington Ltd.",
+      "sector": "infra",
+      "price": 319.1,
+      "change": -2.28,
+      "volume": "2.5M",
+      "vol_raw": 2487492,
+      "volMul": 1.25,
+      "high": 329.9,
+      "low": 318.05,
+      "high52": 379.38,
+      "low52": 238.54,
+      "pe": 31.0,
+      "delivery": "50.0%",
+      "turnover_cr": 80.03,
+      "universes": [
+        "nifty500"
       ]
     },
     {
@@ -9642,6 +9642,26 @@
       ]
     },
     {
+      "symbol": "TEGA",
+      "name": "Tega Industries Ltd.",
+      "sector": "infra",
+      "price": 1618.2,
+      "change": 1.4,
+      "volume": "212.8K",
+      "vol_raw": 212826,
+      "volMul": 1.25,
+      "high": 1648.3,
+      "low": 1566.1,
+      "high52": 1895.54,
+      "low52": 1174.57,
+      "pe": 31.0,
+      "delivery": "50.0%",
+      "turnover_cr": 34.61,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
       "symbol": "NBCC",
       "name": "NBCC (India) Ltd.",
       "sector": "infra",
@@ -9660,26 +9680,6 @@
       "universes": [
         "nifty500",
         "fno"
-      ]
-    },
-    {
-      "symbol": "TEGA",
-      "name": "Tega Industries Ltd.",
-      "sector": "infra",
-      "price": 1618.2,
-      "change": 1.4,
-      "volume": "212.8K",
-      "vol_raw": 212826,
-      "volMul": 1.25,
-      "high": 1648.3,
-      "low": 1566.1,
-      "high52": 1895.54,
-      "low52": 1174.57,
-      "pe": 31.0,
-      "delivery": "50.0%",
-      "turnover_cr": 34.61,
-      "universes": [
-        "nifty500"
       ]
     },
     {
@@ -11066,26 +11066,6 @@
       ]
     },
     {
-      "symbol": "RAINBOW",
-      "name": "Rainbow Childrens Medicare Ltd.",
-      "sector": "pharma",
-      "price": 1250.3,
-      "change": -0.88,
-      "volume": "144.1K",
-      "vol_raw": 144118,
-      "volMul": 1.25,
-      "high": 1289.0,
-      "low": 1245.0,
-      "high52": 1482.35,
-      "low52": 933.75,
-      "pe": 34.0,
-      "delivery": "50.0%",
-      "turnover_cr": 18.09,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "BAJAJHFL",
       "name": "Bajaj Housing Finance Ltd.",
       "sector": "finserv",
@@ -11099,6 +11079,26 @@
       "high52": 93.04,
       "low52": 60.01,
       "pe": 24.0,
+      "delivery": "50.0%",
+      "turnover_cr": 18.09,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "RAINBOW",
+      "name": "Rainbow Childrens Medicare Ltd.",
+      "sector": "pharma",
+      "price": 1250.3,
+      "change": -0.88,
+      "volume": "144.1K",
+      "vol_raw": 144118,
+      "volMul": 1.25,
+      "high": 1289.0,
+      "low": 1245.0,
+      "high52": 1482.35,
+      "low52": 933.75,
+      "pe": 34.0,
       "delivery": "50.0%",
       "turnover_cr": 18.09,
       "universes": [
@@ -11387,26 +11387,6 @@
       ]
     },
     {
-      "symbol": "HDBFS",
-      "name": "HDB Financial Services Ltd.",
-      "sector": "finserv",
-      "price": 538.5,
-      "change": -0.6,
-      "volume": "287.9K",
-      "vol_raw": 287889,
-      "volMul": 1.25,
-      "high": 544.95,
-      "low": 536.05,
-      "high52": 626.69,
-      "low52": 402.04,
-      "pe": 24.0,
-      "delivery": "50.0%",
-      "turnover_cr": 15.55,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "GPIL",
       "name": "Godawari Power & Ispat Ltd.",
       "sector": "infra",
@@ -11420,6 +11400,26 @@
       "high52": 242.74,
       "low52": 155.82,
       "pe": 31.0,
+      "delivery": "50.0%",
+      "turnover_cr": 15.55,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "HDBFS",
+      "name": "HDB Financial Services Ltd.",
+      "sector": "finserv",
+      "price": 538.5,
+      "change": -0.6,
+      "volume": "287.9K",
+      "vol_raw": 287889,
+      "volMul": 1.25,
+      "high": 544.95,
+      "low": 536.05,
+      "high52": 626.69,
+      "low52": 402.04,
+      "pe": 24.0,
       "delivery": "50.0%",
       "turnover_cr": 15.55,
       "universes": [
