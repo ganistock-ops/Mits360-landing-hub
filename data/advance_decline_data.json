@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T11:36:52.309692+00:00",
+    "generated_at": "2026-12-02T12:41:50.061149+00:00",
     "market_date": "02-Dec-2026",
     "market_date_iso": "2026-12-02",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -12,6 +12,13 @@
       "price": "25,670.00",
       "change": "-0.86%",
       "isPositive": false,
+      "isVix": false
+    },
+    {
+      "symbol": "NIFTY AUTO",
+      "price": "28,199.40",
+      "change": "+0.08%",
+      "isPositive": true,
       "isVix": false
     },
     {
@@ -29,13 +36,6 @@
       "isVix": false
     },
     {
-      "symbol": "NIFTY AUTO",
-      "price": "28,199.40",
-      "change": "+0.08%",
-      "isPositive": true,
-      "isVix": false
-    },
-    {
       "symbol": "NIFTY METAL",
       "price": "11,896.55",
       "change": "-0.16%",
@@ -48,13 +48,6 @@
       "change": "-1.02%",
       "isPositive": false,
       "isVix": false
-    },
-    {
-      "symbol": "INDIA VIX",
-      "price": "16.09",
-      "change": "+2.03%",
-      "isPositive": false,
-      "isVix": true
     }
   ],
   "market_breadth": {
@@ -179,7 +172,7 @@
       "name": "Nifty Bank",
       "code": "BANKING",
       "change": -0.6,
-      "turnoverCr": 0.0,
+      "turnoverCr": 8432.55,
       "advCount": 5,
       "decCount": 21,
       "stockCount": 26,
@@ -405,7 +398,7 @@
       "name": "Nifty IT",
       "code": "IT",
       "change": -2.24,
-      "turnoverCr": 0.0,
+      "turnoverCr": 3432.18,
       "advCount": 3,
       "decCount": 22,
       "stockCount": 25,
@@ -631,7 +624,7 @@
       "name": "Nifty Auto",
       "code": "AUTO",
       "change": 0.08,
-      "turnoverCr": 0.0,
+      "turnoverCr": 4898.06,
       "advCount": 13,
       "decCount": 27,
       "stockCount": 40,
@@ -851,7 +844,7 @@
       "name": "Nifty Energy",
       "code": "ENERGY",
       "change": -0.86,
-      "turnoverCr": 0.0,
+      "turnoverCr": 8513.17,
       "advCount": 3,
       "decCount": 16,
       "stockCount": 19,
@@ -1074,7 +1067,7 @@
       "name": "Nifty Metal",
       "code": "METALS",
       "change": -0.16,
-      "turnoverCr": 0.0,
+      "turnoverCr": 7600.19,
       "advCount": 6,
       "decCount": 14,
       "stockCount": 20,
@@ -1296,7 +1289,7 @@
       "name": "Nifty Pharma",
       "code": "PHARMA",
       "change": 0.03,
-      "turnoverCr": 0.0,
+      "turnoverCr": 3997.99,
       "advCount": 17,
       "decCount": 27,
       "stockCount": 44,
@@ -1515,7 +1508,7 @@
       "name": "Nifty FMCG",
       "code": "FMCG",
       "change": -1.45,
-      "turnoverCr": 0.0,
+      "turnoverCr": 2353.54,
       "advCount": 7,
       "decCount": 37,
       "stockCount": 44,
@@ -1738,7 +1731,7 @@
       "name": "Nifty Realty",
       "code": "REALTY",
       "change": -1.02,
-      "turnoverCr": 0.0,
+      "turnoverCr": 1091.16,
       "advCount": 3,
       "decCount": 8,
       "stockCount": 11,
@@ -1960,7 +1953,7 @@
       "name": "Nifty Fin Services",
       "code": "FINSERV",
       "change": -0.65,
-      "turnoverCr": 0.0,
+      "turnoverCr": 10946.91,
       "advCount": 8,
       "decCount": 65,
       "stockCount": 73,
@@ -2179,7 +2172,7 @@
       "name": "Nifty Infra",
       "code": "INFRA",
       "change": -1.2,
-      "turnoverCr": 0.0,
+      "turnoverCr": 12106.01,
       "advCount": 58,
       "decCount": 134,
       "stockCount": 194,

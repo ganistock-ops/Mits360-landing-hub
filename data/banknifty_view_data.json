@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T11:36:52.584416+00:00",
+    "generated_at": "2026-12-02T12:41:50.704023+00:00",
     "market_date": "02-Dec-2026",
     "index_name": "BANK NIFTY",
     "current_price": 63785.55,
@@ -9,9 +9,9 @@
     "low": 63239.25,
     "points_change": -382.5,
     "change_pct": -0.6,
-    "pe": 13.39,
-    "pb": 1.7,
-    "div_yield": 0.69,
+    "pe": 14.1,
+    "pb": 1.92,
+    "div_yield": 0.98,
     "status": "FINALIZED"
   },
   "returns_matrix": [
