@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T12:29:50.081869+00:00",
+    "generated_at": "2026-12-03T14:35:48.838924+00:00",
     "market_date": "03-Dec-2026",
     "market_date_iso": "2026-12-03",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -235,7 +235,7 @@
       "name": "Nifty Bank",
       "code": "BANKING",
       "change": -0.8,
-      "turnoverCr": 0.0,
+      "turnoverCr": 9460.8,
       "advCount": 1,
       "decCount": 25,
       "stockCount": 26,
@@ -448,7 +448,7 @@
       "name": "Nifty IT",
       "code": "IT",
       "change": -0.77,
-      "turnoverCr": 0.0,
+      "turnoverCr": 3186.48,
       "advCount": 8,
       "decCount": 17,
       "stockCount": 25,
@@ -646,7 +646,7 @@
       "name": "Nifty Auto",
       "code": "AUTO",
       "change": -0.25,
-      "turnoverCr": 0.0,
+      "turnoverCr": 4421.91,
       "advCount": 21,
       "decCount": 19,
       "stockCount": 40,
@@ -843,7 +843,7 @@
       "name": "Nifty Energy",
       "code": "ENERGY",
       "change": 0.33,
-      "turnoverCr": 0.0,
+      "turnoverCr": 10300.65,
       "advCount": 9,
       "decCount": 10,
       "stockCount": 19,
@@ -1042,7 +1042,7 @@
       "name": "Nifty Metal",
       "code": "METALS",
       "change": -0.61,
-      "turnoverCr": 0.0,
+      "turnoverCr": 3277.5,
       "advCount": 6,
       "decCount": 14,
       "stockCount": 20,
@@ -1243,7 +1243,7 @@
       "name": "Nifty Pharma",
       "code": "PHARMA",
       "change": 0.94,
-      "turnoverCr": 0.0,
+      "turnoverCr": 4593.6,
       "advCount": 34,
       "decCount": 10,
       "stockCount": 44,
@@ -1444,7 +1444,7 @@
       "name": "Nifty FMCG",
       "code": "FMCG",
       "change": -0.22,
-      "turnoverCr": 0.0,
+      "turnoverCr": 2371.91,
       "advCount": 26,
       "decCount": 18,
       "stockCount": 44,
@@ -1647,7 +1647,7 @@
       "name": "Nifty Realty",
       "code": "REALTY",
       "change": -0.51,
-      "turnoverCr": 0.0,
+      "turnoverCr": 942.31,
       "advCount": 2,
       "decCount": 9,
       "stockCount": 11,
@@ -1849,7 +1849,7 @@
       "name": "Nifty Fin Services",
       "code": "FINSERV",
       "change": -0.08,
-      "turnoverCr": 0.0,
+      "turnoverCr": 11903.68,
       "advCount": 36,
       "decCount": 37,
       "stockCount": 73,
@@ -2054,7 +2054,7 @@
       "name": "Nifty Infra",
       "code": "INFRA",
       "change": 0.18,
-      "turnoverCr": 0.0,
+      "turnoverCr": 13152.09,
       "advCount": 107,
       "decCount": 86,
       "stockCount": 194,
@@ -7816,6 +7816,24 @@
       ]
     },
     {
+      "symbol": "IFCI",
+      "name": "IFCI Ltd.",
+      "sector": "finserv",
+      "price": 55.82,
+      "change": 0.45,
+      "volume": "9.1M",
+      "vol_raw": 9054248,
+      "high": 56.54,
+      "low": 55.6,
+      "high52": 107.5,
+      "low52": 46.23,
+      "delivery": "50.0%",
+      "turnover_cr": 50.72,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
       "symbol": "PNBHOUSING",
       "name": "PNB Housing Finance Ltd.",
       "sector": "finserv",
@@ -7832,24 +7850,6 @@
       "universes": [
         "nifty500",
         "fno"
-      ]
-    },
-    {
-      "symbol": "IFCI",
-      "name": "IFCI Ltd.",
-      "sector": "finserv",
-      "price": 55.82,
-      "change": 0.45,
-      "volume": "9.1M",
-      "vol_raw": 9054248,
-      "high": 56.54,
-      "low": 55.6,
-      "high52": 107.5,
-      "low52": 46.23,
-      "delivery": "50.0%",
-      "turnover_cr": 50.72,
-      "universes": [
-        "nifty500"
       ]
     },
     {
