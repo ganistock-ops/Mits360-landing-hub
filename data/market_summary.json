@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T21:03:54.479726+00:00",
+    "generated_at": "2026-12-04T21:23:35.854427+00:00",
     "market_date": "04-Dec-2026",
     "market_date_iso": "2026-12-04",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -10061,24 +10061,6 @@
       ]
     },
     {
-      "symbol": "EIDPARRY",
-      "name": "E.I.D. Parry (India) Ltd.",
-      "sector": "fmcg",
-      "price": 660.1,
-      "change": -0.1,
-      "volume": "214.4K",
-      "vol_raw": 214409,
-      "high": 670.6,
-      "low": 657.1,
-      "high52": 1079.9,
-      "low52": 594.35,
-      "delivery": "50.0%",
-      "turnover_cr": 14.25,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "ICICILIFE",
       "name": "ICICI Life Insurance Ltd.",
       "sector": "finserv",
@@ -10095,6 +10077,24 @@
       "universes": [
         "nifty500",
         "fno"
+      ]
+    },
+    {
+      "symbol": "EIDPARRY",
+      "name": "E.I.D. Parry (India) Ltd.",
+      "sector": "fmcg",
+      "price": 660.1,
+      "change": -0.1,
+      "volume": "214.4K",
+      "vol_raw": 214409,
+      "high": 670.6,
+      "low": 657.1,
+      "high52": 1079.9,
+      "low52": 594.35,
+      "delivery": "50.0%",
+      "turnover_cr": 14.25,
+      "universes": [
+        "nifty500"
       ]
     },
     {
@@ -10530,24 +10530,6 @@
       ]
     },
     {
-      "symbol": "UBL",
-      "name": "United Breweries Ltd.",
-      "sector": "fmcg",
-      "price": 1272.2,
-      "change": 0.05,
-      "volume": "86.5K",
-      "vol_raw": 86491,
-      "high": 1278.7,
-      "low": 1260.9,
-      "high52": 1779.1,
-      "low52": 1128.6,
-      "delivery": "50.0%",
-      "turnover_cr": 11.0,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "JUBLINGREA",
       "name": "Jubilant Ingrevia Ltd.",
       "sector": "infra",
@@ -10559,6 +10541,24 @@
       "low": 600.05,
       "high52": 795.0,
       "low52": 537.3,
+      "delivery": "50.0%",
+      "turnover_cr": 11.0,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "UBL",
+      "name": "United Breweries Ltd.",
+      "sector": "fmcg",
+      "price": 1272.2,
+      "change": 0.05,
+      "volume": "86.5K",
+      "vol_raw": 86491,
+      "high": 1278.7,
+      "low": 1260.9,
+      "high52": 1779.1,
+      "low52": 1128.6,
       "delivery": "50.0%",
       "turnover_cr": 11.0,
       "universes": [
@@ -11322,24 +11322,6 @@
       ]
     },
     {
-      "symbol": "KSB",
-      "name": "KSB Ltd.",
-      "sector": "infra",
-      "price": 650.95,
-      "change": 1.09,
-      "volume": "75.5K",
-      "vol_raw": 75504,
-      "high": 652.8,
-      "low": 640.25,
-      "high52": 1028.3,
-      "low52": 626.0,
-      "delivery": "50.0%",
-      "turnover_cr": 4.88,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "AIIL",
       "name": "Authum Investment & Infrastructure Ltd.",
       "sector": "finserv",
@@ -11351,6 +11333,24 @@
       "low": 543.8,
       "high52": 683.0,
       "low52": 400.0,
+      "delivery": "50.0%",
+      "turnover_cr": 4.88,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "KSB",
+      "name": "KSB Ltd.",
+      "sector": "infra",
+      "price": 650.95,
+      "change": 1.09,
+      "volume": "75.5K",
+      "vol_raw": 75504,
+      "high": 652.8,
+      "low": 640.25,
+      "high52": 1028.3,
+      "low52": 626.0,
       "delivery": "50.0%",
       "turnover_cr": 4.88,
       "universes": [
