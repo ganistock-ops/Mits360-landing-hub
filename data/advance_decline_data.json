@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T23:11:51.182261+00:00",
+    "generated_at": "2026-12-08T23:40:39.405026+00:00",
     "market_date": "08-Dec-2026",
     "market_date_iso": "2026-12-08",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -4953,6 +4953,24 @@
       ]
     },
     {
+      "symbol": "CPPLUS",
+      "name": "Aditya Infotech Ltd.",
+      "sector": "infra",
+      "price": 4524.6,
+      "change": 7.08,
+      "volume": "418.8K",
+      "vol_raw": 418838,
+      "high": 4550.0,
+      "low": 4225.6,
+      "high52": 4620.0,
+      "low52": 1348.3,
+      "delivery": "50.0%",
+      "turnover_cr": 186.39,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
       "symbol": "NYKAA",
       "name": "FSN E-Commerce Ventures Ltd.",
       "sector": "infra",
@@ -4969,24 +4987,6 @@
       "universes": [
         "nifty500",
         "fno"
-      ]
-    },
-    {
-      "symbol": "CPPLUS",
-      "name": "Aditya Infotech Ltd.",
-      "sector": "infra",
-      "price": 4524.6,
-      "change": 7.08,
-      "volume": "418.8K",
-      "vol_raw": 418838,
-      "high": 4550.0,
-      "low": 4225.6,
-      "high52": 4620.0,
-      "low52": 1348.3,
-      "delivery": "50.0%",
-      "turnover_cr": 186.39,
-      "universes": [
-        "nifty500"
       ]
     },
     {
@@ -10231,24 +10231,6 @@
       ]
     },
     {
-      "symbol": "MINDACORP",
-      "name": "Minda Corporation Ltd.",
-      "sector": "auto",
-      "price": 702.35,
-      "change": 0.43,
-      "volume": "215.7K",
-      "vol_raw": 215708,
-      "high": 713.85,
-      "low": 700.65,
-      "high52": 769.0,
-      "low52": 468.5,
-      "delivery": "50.0%",
-      "turnover_cr": 15.21,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "INDIAMART",
       "name": "Indiamart Intermesh Ltd.",
       "sector": "infra",
@@ -10260,6 +10242,24 @@
       "low": 1534.0,
       "high52": 2345.5,
       "low52": 1465.4,
+      "delivery": "50.0%",
+      "turnover_cr": 15.21,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "MINDACORP",
+      "name": "Minda Corporation Ltd.",
+      "sector": "auto",
+      "price": 702.35,
+      "change": 0.43,
+      "volume": "215.7K",
+      "vol_raw": 215708,
+      "high": 713.85,
+      "low": 700.65,
+      "high52": 769.0,
+      "low52": 468.5,
       "delivery": "50.0%",
       "turnover_cr": 15.21,
       "universes": [
@@ -10447,24 +10447,6 @@
       ]
     },
     {
-      "symbol": "FSL",
-      "name": "Firstsource Solutions Ltd.",
-      "sector": "infra",
-      "price": 293.9,
-      "change": -1.09,
-      "volume": "455.7K",
-      "vol_raw": 455723,
-      "high": 299.9,
-      "low": 292.9,
-      "high52": 358.0,
-      "low52": 202.0,
-      "delivery": "50.0%",
-      "turnover_cr": 13.46,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "INDIACEM",
       "name": "India Cements Ltd.",
       "sector": "infra",
@@ -10476,6 +10458,24 @@
       "low": 288.0,
       "high52": 485.8,
       "low52": 286.5,
+      "delivery": "50.0%",
+      "turnover_cr": 13.46,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "FSL",
+      "name": "Firstsource Solutions Ltd.",
+      "sector": "infra",
+      "price": 293.9,
+      "change": -1.09,
+      "volume": "455.7K",
+      "vol_raw": 455723,
+      "high": 299.9,
+      "low": 292.9,
+      "high52": 358.0,
+      "low52": 202.0,
       "delivery": "50.0%",
       "turnover_cr": 13.46,
       "universes": [
@@ -10699,24 +10699,6 @@
       ]
     },
     {
-      "symbol": "JINDALSAW",
-      "name": "Jindal Saw Ltd.",
-      "sector": "infra",
-      "price": 235.61,
-      "change": -0.12,
-      "volume": "467.9K",
-      "vol_raw": 467930,
-      "high": 239.84,
-      "low": 234.15,
-      "high52": 320.0,
-      "low52": 153.0,
-      "delivery": "50.0%",
-      "turnover_cr": 11.07,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "CHOLAHLDNG",
       "name": "Cholamandalam Financial Holdings Ltd.",
       "sector": "finserv",
@@ -10728,6 +10710,24 @@
       "low": 1398.0,
       "high52": 1978.9,
       "low52": 1236.7,
+      "delivery": "50.0%",
+      "turnover_cr": 11.07,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "JINDALSAW",
+      "name": "Jindal Saw Ltd.",
+      "sector": "infra",
+      "price": 235.61,
+      "change": -0.12,
+      "volume": "467.9K",
+      "vol_raw": 467930,
+      "high": 239.84,
+      "low": 234.15,
+      "high52": 320.0,
+      "low52": 153.0,
       "delivery": "50.0%",
       "turnover_cr": 11.07,
       "universes": [
