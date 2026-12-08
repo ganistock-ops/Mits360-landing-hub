@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T11:53:24.208164+00:00",
+    "generated_at": "2026-12-08T23:11:51.304518+00:00",
     "market_date": "08-Dec-2026",
     "index_name": "NIFTY 50",
     "current_price": 25935.35,
@@ -10,9 +10,9 @@
     "low": 25873.95,
     "points_change": 14.15,
     "change_pct": 0.05,
-    "pe": null,
-    "pb": null,
-    "div_yield": null,
+    "pe": 21.13,
+    "pb": 3.18,
+    "div_yield": 1.32,
     "status": "FINALIZED"
   },
   "returns_matrix": [

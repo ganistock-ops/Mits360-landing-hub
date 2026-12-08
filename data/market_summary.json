@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T11:53:24.104118+00:00",
+    "generated_at": "2026-12-08T23:11:51.182261+00:00",
     "market_date": "08-Dec-2026",
     "market_date_iso": "2026-12-08",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -15,24 +15,24 @@
       "isVix": false
     },
     {
-      "symbol": "NIFTY BANK",
-      "price": "64,155.65",
-      "change": "-0.17%",
-      "isPositive": false,
-      "isVix": false
-    },
-    {
-      "symbol": "SENSEX",
-      "price": "84,539.02",
-      "change": "+0.07%",
-      "isPositive": true,
-      "isVix": false
-    },
-    {
       "symbol": "NIFTY AUTO",
       "price": "28,404.80",
       "change": "+1.02%",
       "isPositive": true,
+      "isVix": false
+    },
+    {
+      "symbol": "SENSEX",
+      "price": "84,478.13",
+      "change": "+0.81%",
+      "isPositive": true,
+      "isVix": false
+    },
+    {
+      "symbol": "NIFTY BANK",
+      "price": "64,155.65",
+      "change": "-0.17%",
+      "isPositive": false,
       "isVix": false
     },
     {
@@ -55,13 +55,6 @@
       "change": "+2.03%",
       "isPositive": true,
       "isVix": false
-    },
-    {
-      "symbol": "INDIA VIX",
-      "price": "14.43",
-      "change": "-3.54%",
-      "isPositive": false,
-      "isVix": true
     }
   ],
   "market_breadth": {
@@ -242,7 +235,7 @@
       "name": "Nifty Bank",
       "code": "BANKING",
       "change": -0.17,
-      "turnoverCr": 0.0,
+      "turnoverCr": 10831.45,
       "advCount": 10,
       "decCount": 15,
       "stockCount": 26,
@@ -449,7 +442,7 @@
       "name": "Nifty IT",
       "code": "IT",
       "change": 0.62,
-      "turnoverCr": 0.0,
+      "turnoverCr": 7568.13,
       "advCount": 15,
       "decCount": 10,
       "stockCount": 25,
@@ -649,7 +642,7 @@
       "name": "Nifty Auto",
       "code": "AUTO",
       "change": 1.02,
-      "turnoverCr": 0.0,
+      "turnoverCr": 6745.92,
       "advCount": 29,
       "decCount": 11,
       "stockCount": 40,
@@ -849,7 +842,7 @@
       "name": "Nifty Energy",
       "code": "ENERGY",
       "change": 0.11,
-      "turnoverCr": 0.0,
+      "turnoverCr": 29639.01,
       "advCount": 9,
       "decCount": 10,
       "stockCount": 19,
@@ -1052,7 +1045,7 @@
       "name": "Nifty Metal",
       "code": "METALS",
       "change": 0.18,
-      "turnoverCr": 0.0,
+      "turnoverCr": 3562.72,
       "advCount": 10,
       "decCount": 10,
       "stockCount": 20,
@@ -1259,7 +1252,7 @@
       "name": "Nifty Pharma",
       "code": "PHARMA",
       "change": -0.11,
-      "turnoverCr": 0.0,
+      "turnoverCr": 4557.58,
       "advCount": 24,
       "decCount": 19,
       "stockCount": 44,
@@ -1458,7 +1451,7 @@
       "name": "Nifty FMCG",
       "code": "FMCG",
       "change": 0.11,
-      "turnoverCr": 0.0,
+      "turnoverCr": 2478.41,
       "advCount": 21,
       "decCount": 22,
       "stockCount": 44,
@@ -1662,7 +1655,7 @@
       "name": "Nifty Realty",
       "code": "REALTY",
       "change": 2.03,
-      "turnoverCr": 0.0,
+      "turnoverCr": 1128.03,
       "advCount": 8,
       "decCount": 3,
       "stockCount": 11,
@@ -1863,7 +1856,7 @@
       "name": "Nifty Fin Services",
       "code": "FINSERV",
       "change": -0.1,
-      "turnoverCr": 0.0,
+      "turnoverCr": 13746.52,
       "advCount": 37,
       "decCount": 36,
       "stockCount": 73,
@@ -2060,7 +2053,7 @@
       "name": "Nifty Infra",
       "code": "INFRA",
       "change": -0.2,
-      "turnoverCr": 0.0,
+      "turnoverCr": 35517.86,
       "advCount": 112,
       "decCount": 81,
       "stockCount": 195,
@@ -4960,24 +4953,6 @@
       ]
     },
     {
-      "symbol": "CPPLUS",
-      "name": "Aditya Infotech Ltd.",
-      "sector": "infra",
-      "price": 4524.6,
-      "change": 7.08,
-      "volume": "418.8K",
-      "vol_raw": 418838,
-      "high": 4550.0,
-      "low": 4225.6,
-      "high52": 4620.0,
-      "low52": 1348.3,
-      "delivery": "50.0%",
-      "turnover_cr": 186.39,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "NYKAA",
       "name": "FSN E-Commerce Ventures Ltd.",
       "sector": "infra",
@@ -4994,6 +4969,24 @@
       "universes": [
         "nifty500",
         "fno"
+      ]
+    },
+    {
+      "symbol": "CPPLUS",
+      "name": "Aditya Infotech Ltd.",
+      "sector": "infra",
+      "price": 4524.6,
+      "change": 7.08,
+      "volume": "418.8K",
+      "vol_raw": 418838,
+      "high": 4550.0,
+      "low": 4225.6,
+      "high52": 4620.0,
+      "low52": 1348.3,
+      "delivery": "50.0%",
+      "turnover_cr": 186.39,
+      "universes": [
+        "nifty500"
       ]
     },
     {
@@ -10238,24 +10231,6 @@
       ]
     },
     {
-      "symbol": "INDIAMART",
-      "name": "Indiamart Intermesh Ltd.",
-      "sector": "infra",
-      "price": 1544.9,
-      "change": 1.29,
-      "volume": "98.3K",
-      "vol_raw": 98279,
-      "high": 1574.2,
-      "low": 1534.0,
-      "high52": 2345.5,
-      "low52": 1465.4,
-      "delivery": "50.0%",
-      "turnover_cr": 15.21,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "MINDACORP",
       "name": "Minda Corporation Ltd.",
       "sector": "auto",
@@ -10267,6 +10242,24 @@
       "low": 700.65,
       "high52": 769.0,
       "low52": 468.5,
+      "delivery": "50.0%",
+      "turnover_cr": 15.21,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "INDIAMART",
+      "name": "Indiamart Intermesh Ltd.",
+      "sector": "infra",
+      "price": 1544.9,
+      "change": 1.29,
+      "volume": "98.3K",
+      "vol_raw": 98279,
+      "high": 1574.2,
+      "low": 1534.0,
+      "high52": 2345.5,
+      "low52": 1465.4,
       "delivery": "50.0%",
       "turnover_cr": 15.21,
       "universes": [
@@ -10454,24 +10447,6 @@
       ]
     },
     {
-      "symbol": "INDIACEM",
-      "name": "India Cements Ltd.",
-      "sector": "infra",
-      "price": 289.2,
-      "change": -1.77,
-      "volume": "462.8K",
-      "vol_raw": 462839,
-      "high": 297.15,
-      "low": 288.0,
-      "high52": 485.8,
-      "low52": 286.5,
-      "delivery": "50.0%",
-      "turnover_cr": 13.46,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "FSL",
       "name": "Firstsource Solutions Ltd.",
       "sector": "infra",
@@ -10483,6 +10458,24 @@
       "low": 292.9,
       "high52": 358.0,
       "low52": 202.0,
+      "delivery": "50.0%",
+      "turnover_cr": 13.46,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "INDIACEM",
+      "name": "India Cements Ltd.",
+      "sector": "infra",
+      "price": 289.2,
+      "change": -1.77,
+      "volume": "462.8K",
+      "vol_raw": 462839,
+      "high": 297.15,
+      "low": 288.0,
+      "high52": 485.8,
+      "low52": 286.5,
       "delivery": "50.0%",
       "turnover_cr": 13.46,
       "universes": [
@@ -10706,24 +10699,6 @@
       ]
     },
     {
-      "symbol": "CHOLAHLDNG",
-      "name": "Cholamandalam Financial Holdings Ltd.",
-      "sector": "finserv",
-      "price": 1421.5,
-      "change": 1.42,
-      "volume": "78.2K",
-      "vol_raw": 78247,
-      "high": 1425.0,
-      "low": 1398.0,
-      "high52": 1978.9,
-      "low52": 1236.7,
-      "delivery": "50.0%",
-      "turnover_cr": 11.07,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "JINDALSAW",
       "name": "Jindal Saw Ltd.",
       "sector": "infra",
@@ -10735,6 +10710,24 @@
       "low": 234.15,
       "high52": 320.0,
       "low52": 153.0,
+      "delivery": "50.0%",
+      "turnover_cr": 11.07,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "CHOLAHLDNG",
+      "name": "Cholamandalam Financial Holdings Ltd.",
+      "sector": "finserv",
+      "price": 1421.5,
+      "change": 1.42,
+      "volume": "78.2K",
+      "vol_raw": 78247,
+      "high": 1425.0,
+      "low": 1398.0,
+      "high52": 1978.9,
+      "low52": 1236.7,
       "delivery": "50.0%",
       "turnover_cr": 11.07,
       "universes": [
