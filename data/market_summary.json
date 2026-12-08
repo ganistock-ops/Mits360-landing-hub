@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T02:25:08.607576+00:00",
+    "generated_at": "2026-12-08T02:48:42.976183+00:00",
     "market_date": "07-Dec-2026",
     "market_date_iso": "2026-12-07",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -8120,24 +8120,6 @@
       ]
     },
     {
-      "symbol": "IFCI",
-      "name": "IFCI Ltd.",
-      "sector": "finserv",
-      "price": 54.23,
-      "change": -1.74,
-      "volume": "7.3M",
-      "vol_raw": 7278582,
-      "high": 55.49,
-      "low": 54.02,
-      "high52": 107.5,
-      "low52": 46.23,
-      "delivery": "50.0%",
-      "turnover_cr": 39.65,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "KIRLOSENG",
       "name": "Kirloskar Oil Eng Ltd.",
       "sector": "infra",
@@ -8149,6 +8131,24 @@
       "low": 1703.3,
       "high52": 2720.0,
       "low52": 1058.5,
+      "delivery": "50.0%",
+      "turnover_cr": 39.65,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "IFCI",
+      "name": "IFCI Ltd.",
+      "sector": "finserv",
+      "price": 54.23,
+      "change": -1.74,
+      "volume": "7.3M",
+      "vol_raw": 7278582,
+      "high": 55.49,
+      "low": 54.02,
+      "high52": 107.5,
+      "low52": 46.23,
       "delivery": "50.0%",
       "turnover_cr": 39.65,
       "universes": [
@@ -8466,6 +8466,25 @@
       ]
     },
     {
+      "symbol": "OIL",
+      "name": "Oil India Ltd.",
+      "sector": "infra",
+      "price": 433.65,
+      "change": 1.87,
+      "volume": "757.5K",
+      "vol_raw": 757472,
+      "high": 437.9,
+      "low": 426.8,
+      "high52": 531.0,
+      "low52": 395.6,
+      "delivery": "50.0%",
+      "turnover_cr": 32.87,
+      "universes": [
+        "nifty500",
+        "fno"
+      ]
+    },
+    {
       "symbol": "SIEMENS",
       "name": "Siemens Ltd.",
       "sector": "infra",
@@ -8481,25 +8500,6 @@
       "turnover_cr": 32.87,
       "universes": [
         "nifty100",
-        "nifty500",
-        "fno"
-      ]
-    },
-    {
-      "symbol": "OIL",
-      "name": "Oil India Ltd.",
-      "sector": "infra",
-      "price": 433.65,
-      "change": 1.87,
-      "volume": "757.5K",
-      "vol_raw": 757472,
-      "high": 437.9,
-      "low": 426.8,
-      "high52": 531.0,
-      "low52": 395.6,
-      "delivery": "50.0%",
-      "turnover_cr": 32.87,
-      "universes": [
         "nifty500",
         "fno"
       ]
@@ -9685,24 +9685,6 @@
       ]
     },
     {
-      "symbol": "GMDCLTD",
-      "name": "Gujarat Mineral Development Corporation Ltd.",
-      "sector": "metals",
-      "price": 447.55,
-      "change": -1.17,
-      "volume": "386.2K",
-      "vol_raw": 386228,
-      "high": 456.95,
-      "low": 446.8,
-      "high52": 771.9,
-      "low52": 394.55,
-      "delivery": "50.0%",
-      "turnover_cr": 17.35,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "AFCONS",
       "name": "Afcons Infrastructure Ltd.",
       "sector": "infra",
@@ -9714,6 +9696,24 @@
       "low": 217.3,
       "high52": 415.4,
       "low52": 203.6,
+      "delivery": "50.0%",
+      "turnover_cr": 17.35,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "GMDCLTD",
+      "name": "Gujarat Mineral Development Corporation Ltd.",
+      "sector": "metals",
+      "price": 447.55,
+      "change": -1.17,
+      "volume": "386.2K",
+      "vol_raw": 386228,
+      "high": 456.95,
+      "low": 446.8,
+      "high52": 771.9,
+      "low52": 394.55,
       "delivery": "50.0%",
       "turnover_cr": 17.35,
       "universes": [
@@ -9757,24 +9757,6 @@
       ]
     },
     {
-      "symbol": "AARTIIND",
-      "name": "Aarti Industries Ltd.",
-      "sector": "infra",
-      "price": 447.85,
-      "change": -0.28,
-      "volume": "370.8K",
-      "vol_raw": 370810,
-      "high": 451.65,
-      "low": 443.3,
-      "high52": 551.75,
-      "low52": 338.05,
-      "delivery": "50.0%",
-      "turnover_cr": 16.56,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "ARE&M",
       "name": "Amara Raja Energy & Mobility Ltd.",
       "sector": "auto",
@@ -9786,6 +9768,24 @@
       "low": 714.2,
       "high52": 1017.3,
       "low52": 670.0,
+      "delivery": "50.0%",
+      "turnover_cr": 16.56,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "AARTIIND",
+      "name": "Aarti Industries Ltd.",
+      "sector": "infra",
+      "price": 447.85,
+      "change": -0.28,
+      "volume": "370.8K",
+      "vol_raw": 370810,
+      "high": 451.65,
+      "low": 443.3,
+      "high52": 551.75,
+      "low52": 338.05,
       "delivery": "50.0%",
       "turnover_cr": 16.56,
       "universes": [
@@ -10207,24 +10207,6 @@
       ]
     },
     {
-      "symbol": "BERGEPAINT",
-      "name": "Berger Paints India Ltd.",
-      "sector": "fmcg",
-      "price": 465.0,
-      "change": -2.21,
-      "volume": "266.7K",
-      "vol_raw": 266690,
-      "high": 475.0,
-      "low": 464.05,
-      "high52": 570.5,
-      "low52": 391.1,
-      "delivery": "50.0%",
-      "turnover_cr": 12.42,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "BLS",
       "name": "BLS International Services Ltd.",
       "sector": "infra",
@@ -10236,6 +10218,24 @@
       "low": 227.92,
       "high52": 340.4,
       "low52": 203.15,
+      "delivery": "50.0%",
+      "turnover_cr": 12.42,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "BERGEPAINT",
+      "name": "Berger Paints India Ltd.",
+      "sector": "fmcg",
+      "price": 465.0,
+      "change": -2.21,
+      "volume": "266.7K",
+      "vol_raw": 266690,
+      "high": 475.0,
+      "low": 464.05,
+      "high52": 570.5,
+      "low52": 391.1,
       "delivery": "50.0%",
       "turnover_cr": 12.42,
       "universes": [
@@ -10261,24 +10261,6 @@
       ]
     },
     {
-      "symbol": "TORNTPOWER",
-      "name": "Torrent Power Ltd.",
-      "sector": "energy",
-      "price": 1171.3,
-      "change": 0.42,
-      "volume": "103.7K",
-      "vol_raw": 103701,
-      "high": 1174.3,
-      "low": 1160.8,
-      "high52": 1824.1,
-      "low52": 1147.5,
-      "delivery": "50.0%",
-      "turnover_cr": 12.12,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "EMAMILTD",
       "name": "Emami Ltd.",
       "sector": "fmcg",
@@ -10290,6 +10272,24 @@
       "low": 411.85,
       "high52": 550.9,
       "low52": 357.0,
+      "delivery": "50.0%",
+      "turnover_cr": 12.12,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "TORNTPOWER",
+      "name": "Torrent Power Ltd.",
+      "sector": "energy",
+      "price": 1171.3,
+      "change": 0.42,
+      "volume": "103.7K",
+      "vol_raw": 103701,
+      "high": 1174.3,
+      "low": 1160.8,
+      "high52": 1824.1,
+      "low52": 1147.5,
       "delivery": "50.0%",
       "turnover_cr": 12.12,
       "universes": [
@@ -10513,24 +10513,6 @@
       ]
     },
     {
-      "symbol": "NCC",
-      "name": "NCC Ltd.",
-      "sector": "infra",
-      "price": 123.86,
-      "change": -0.45,
-      "volume": "886.7K",
-      "vol_raw": 886701,
-      "high": 124.99,
-      "low": 123.5,
-      "high52": 175.38,
-      "low52": 113.5,
-      "delivery": "50.0%",
-      "turnover_cr": 11.01,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "ATGL",
       "name": "Adani Total Gas Ltd.",
       "sector": "infra",
@@ -10542,6 +10524,24 @@
       "low": 544.7,
       "high52": 859.85,
       "low52": 462.8,
+      "delivery": "50.0%",
+      "turnover_cr": 11.01,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "NCC",
+      "name": "NCC Ltd.",
+      "sector": "infra",
+      "price": 123.86,
+      "change": -0.45,
+      "volume": "886.7K",
+      "vol_raw": 886701,
+      "high": 124.99,
+      "low": 123.5,
+      "high52": 175.38,
+      "low52": 113.5,
       "delivery": "50.0%",
       "turnover_cr": 11.01,
       "universes": [
@@ -11395,24 +11395,6 @@
       ]
     },
     {
-      "symbol": "CLEANMAX",
-      "name": "Clean Max Enviro Energy Solutions Ltd.",
-      "sector": "energy",
-      "price": 1289.3,
-      "change": -0.11,
-      "volume": "30.7K",
-      "vol_raw": 30662,
-      "high": 1310.4,
-      "low": 1278.2,
-      "high52": NaN,
-      "low52": NaN,
-      "delivery": "50.0%",
-      "turnover_cr": 3.95,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "ELGIEQUIP",
       "name": "Elgi Equipments Ltd.",
       "sector": "infra",
@@ -11424,6 +11406,24 @@
       "low": 560.0,
       "high52": 653.4,
       "low52": 408.25,
+      "delivery": "50.0%",
+      "turnover_cr": 3.95,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "CLEANMAX",
+      "name": "Clean Max Enviro Energy Solutions Ltd.",
+      "sector": "energy",
+      "price": 1289.3,
+      "change": -0.11,
+      "volume": "30.7K",
+      "vol_raw": 30662,
+      "high": 1310.4,
+      "low": 1278.2,
+      "high52": NaN,
+      "low52": NaN,
       "delivery": "50.0%",
       "turnover_cr": 3.95,
       "universes": [
