@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T05:24:37.002477+00:00",
+    "generated_at": "2026-12-11T06:01:54.823701+00:00",
     "market_date": "10-Dec-2026",
     "index_name": "BANK NIFTY",
     "current_price": 63869.55,
@@ -85,17 +85,17 @@
       "name": "5 DMA",
       "type": "SMA",
       "period": 5,
-      "value": 63952.17,
-      "distance": -82.62,
-      "percent": -0.13,
+      "value": 63956.29,
+      "distance": -86.74,
+      "percent": -0.14,
       "status": "Bearish"
     },
     {
       "name": "10 DMA",
       "type": "SMA",
       "period": 10,
-      "value": 63937.45,
-      "distance": -67.9,
+      "value": 63939.51,
+      "distance": -69.96,
       "percent": -0.11,
       "status": "Bearish"
     },
@@ -103,8 +103,8 @@
       "name": "20 DMA",
       "type": "SMA",
       "period": 20,
-      "value": 63530.62,
-      "distance": 338.93,
+      "value": 63531.65,
+      "distance": 337.9,
       "percent": 0.53,
       "status": "Bullish"
     },
@@ -112,8 +112,8 @@
       "name": "50 DMA",
       "type": "SMA",
       "period": 50,
-      "value": 59000.42,
-      "distance": 4869.13,
+      "value": 59000.83,
+      "distance": 4868.72,
       "percent": 8.25,
       "status": "Bullish"
     },
@@ -121,8 +121,8 @@
       "name": "100 DMA",
       "type": "SMA",
       "period": 100,
-      "value": 58007.52,
-      "distance": 5862.03,
+      "value": 58007.73,
+      "distance": 5861.82,
       "percent": 10.11,
       "status": "Bullish"
     },
@@ -130,8 +130,8 @@
       "name": "200 DMA",
       "type": "SMA",
       "period": 200,
-      "value": 57009.37,
-      "distance": 6860.18,
+      "value": 57009.47,
+      "distance": 6860.08,
       "percent": 12.03,
       "status": "Bullish"
     },
@@ -139,17 +139,17 @@
       "name": "5 EMA",
       "type": "EMA",
       "period": 5,
-      "value": 63842.54,
-      "distance": 27.01,
-      "percent": 0.04,
+      "value": 63849.4,
+      "distance": 20.15,
+      "percent": 0.03,
       "status": "Bullish"
     },
     {
       "name": "10 EMA",
       "type": "EMA",
       "period": 10,
-      "value": 63765.42,
-      "distance": 104.13,
+      "value": 63769.17,
+      "distance": 100.38,
       "percent": 0.16,
       "status": "Bullish"
     },
@@ -157,8 +157,8 @@
       "name": "20 EMA",
       "type": "EMA",
       "period": 20,
-      "value": 62904.63,
-      "distance": 964.92,
+      "value": 62906.59,
+      "distance": 962.96,
       "percent": 1.53,
       "status": "Bullish"
     },
@@ -166,17 +166,17 @@
       "name": "50 EMA",
       "type": "EMA",
       "period": 50,
-      "value": 60467.88,
-      "distance": 3401.67,
-      "percent": 5.63,
+      "value": 60468.69,
+      "distance": 3400.86,
+      "percent": 5.62,
       "status": "Bullish"
     },
     {
       "name": "100 EMA",
       "type": "EMA",
       "period": 100,
-      "value": 58855.5,
-      "distance": 5014.05,
+      "value": 58855.91,
+      "distance": 5013.64,
       "percent": 8.52,
       "status": "Bullish"
     },
@@ -184,8 +184,8 @@
       "name": "200 EMA",
       "type": "EMA",
       "period": 200,
-      "value": 57788.41,
-      "distance": 6081.14,
+      "value": 57788.62,
+      "distance": 6080.93,
       "percent": 10.52,
       "status": "Bullish"
     }
