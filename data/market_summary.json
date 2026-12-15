@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T10:13:06.728532+00:00",
+    "generated_at": "2026-12-15T10:36:04.475075+00:00",
     "market_date": "14-Dec-2026",
     "market_date_iso": "2026-12-14",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -23,7 +23,7 @@
     },
     {
       "symbol": "SENSEX",
-      "price": "84,490.10",
+      "price": "84,489.31",
       "change": "-0.13%",
       "isPositive": false,
       "isVix": false
@@ -4489,6 +4489,26 @@
       ]
     },
     {
+      "symbol": "ADANIGREEN",
+      "name": "Adani Green Energy Ltd.",
+      "sector": "energy",
+      "price": 1145.6,
+      "change": -1.07,
+      "volume": "1.7M",
+      "vol_raw": 1718664,
+      "high": 1169.7,
+      "low": 1135.2,
+      "high52": 1631.5,
+      "low52": 765.0,
+      "delivery": "50.0%",
+      "turnover_cr": 197.33,
+      "universes": [
+        "nifty100",
+        "nifty500",
+        "fno"
+      ]
+    },
+    {
       "symbol": "TRENT",
       "name": "Trent Ltd.",
       "sector": "infra",
@@ -4504,26 +4524,6 @@
       "turnover_cr": 197.33,
       "universes": [
         "nifty50",
-        "nifty100",
-        "nifty500",
-        "fno"
-      ]
-    },
-    {
-      "symbol": "ADANIGREEN",
-      "name": "Adani Green Energy Ltd.",
-      "sector": "energy",
-      "price": 1145.6,
-      "change": -1.07,
-      "volume": "1.7M",
-      "vol_raw": 1718664,
-      "high": 1169.7,
-      "low": 1135.2,
-      "high52": 1631.5,
-      "low52": 765.0,
-      "delivery": "50.0%",
-      "turnover_cr": 197.33,
-      "universes": [
         "nifty100",
         "nifty500",
         "fno"
