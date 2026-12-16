@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T12:09:52.072377+00:00",
+    "generated_at": "2026-12-16T20:50:18.998074+00:00",
     "market_date": "16-Dec-2026",
     "market_date_iso": "2026-12-16",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -23,8 +23,8 @@
     },
     {
       "symbol": "SENSEX",
-      "price": "83,528.36",
-      "change": "-1.27%",
+      "price": "84,459.91",
+      "change": "-0.17%",
       "isPositive": false,
       "isVix": false
     },
@@ -10478,24 +10478,6 @@
       ]
     },
     {
-      "symbol": "IKS",
-      "name": "Inventurus Knowledge Solutions Ltd.",
-      "sector": "it",
-      "price": 1552.9,
-      "change": -0.5,
-      "volume": "67.4K",
-      "vol_raw": 67359,
-      "high": 1566.4,
-      "low": 1545.2,
-      "high52": 1970.0,
-      "low52": 1262.0,
-      "delivery": "50.0%",
-      "turnover_cr": 10.46,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "NSLNISP",
       "name": "NMDC Steel Ltd.",
       "sector": "metals",
@@ -10507,6 +10489,24 @@
       "low": 35.3,
       "high52": 53.75,
       "low52": 33.01,
+      "delivery": "50.0%",
+      "turnover_cr": 10.46,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "IKS",
+      "name": "Inventurus Knowledge Solutions Ltd.",
+      "sector": "it",
+      "price": 1552.9,
+      "change": -0.5,
+      "volume": "67.4K",
+      "vol_raw": 67359,
+      "high": 1566.4,
+      "low": 1545.2,
+      "high52": 1970.0,
+      "low52": 1262.0,
       "delivery": "50.0%",
       "turnover_cr": 10.46,
       "universes": [
@@ -10532,24 +10532,6 @@
       ]
     },
     {
-      "symbol": "JUBLINGREA",
-      "name": "Jubilant Ingrevia Ltd.",
-      "sector": "infra",
-      "price": 563.6,
-      "change": -0.34,
-      "volume": "183.7K",
-      "vol_raw": 183704,
-      "high": 573.2,
-      "low": 561.15,
-      "high52": 795.0,
-      "low52": 537.3,
-      "delivery": "50.0%",
-      "turnover_cr": 10.38,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "TATAINVEST",
       "name": "Tata Investment Corporation Ltd.",
       "sector": "finserv",
@@ -10561,6 +10543,24 @@
       "low": 595.1,
       "high52": 762.25,
       "low52": 538.85,
+      "delivery": "50.0%",
+      "turnover_cr": 10.38,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "JUBLINGREA",
+      "name": "Jubilant Ingrevia Ltd.",
+      "sector": "infra",
+      "price": 563.6,
+      "change": -0.34,
+      "volume": "183.7K",
+      "vol_raw": 183704,
+      "high": 573.2,
+      "low": 561.15,
+      "high52": 795.0,
+      "low52": 537.3,
       "delivery": "50.0%",
       "turnover_cr": 10.38,
       "universes": [
