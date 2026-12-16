@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T20:50:18.998074+00:00",
+    "generated_at": "2026-12-16T21:17:28.825168+00:00",
     "market_date": "16-Dec-2026",
     "market_date_iso": "2026-12-16",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -10478,24 +10478,6 @@
       ]
     },
     {
-      "symbol": "NSLNISP",
-      "name": "NMDC Steel Ltd.",
-      "sector": "metals",
-      "price": 35.42,
-      "change": -1.23,
-      "volume": "2.9M",
-      "vol_raw": 2939593,
-      "high": 36.01,
-      "low": 35.3,
-      "high52": 53.75,
-      "low52": 33.01,
-      "delivery": "50.0%",
-      "turnover_cr": 10.46,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "IKS",
       "name": "Inventurus Knowledge Solutions Ltd.",
       "sector": "it",
@@ -10507,6 +10489,24 @@
       "low": 1545.2,
       "high52": 1970.0,
       "low52": 1262.0,
+      "delivery": "50.0%",
+      "turnover_cr": 10.46,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "NSLNISP",
+      "name": "NMDC Steel Ltd.",
+      "sector": "metals",
+      "price": 35.42,
+      "change": -1.23,
+      "volume": "2.9M",
+      "vol_raw": 2939593,
+      "high": 36.01,
+      "low": 35.3,
+      "high52": 53.75,
+      "low52": 33.01,
       "delivery": "50.0%",
       "turnover_cr": 10.46,
       "universes": [
@@ -10532,24 +10532,6 @@
       ]
     },
     {
-      "symbol": "TATAINVEST",
-      "name": "Tata Investment Corporation Ltd.",
-      "sector": "finserv",
-      "price": 596.55,
-      "change": -1.08,
-      "volume": "173.2K",
-      "vol_raw": 173229,
-      "high": 605.75,
-      "low": 595.1,
-      "high52": 762.25,
-      "low52": 538.85,
-      "delivery": "50.0%",
-      "turnover_cr": 10.38,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "JUBLINGREA",
       "name": "Jubilant Ingrevia Ltd.",
       "sector": "infra",
@@ -10561,6 +10543,24 @@
       "low": 561.15,
       "high52": 795.0,
       "low52": 537.3,
+      "delivery": "50.0%",
+      "turnover_cr": 10.38,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "TATAINVEST",
+      "name": "Tata Investment Corporation Ltd.",
+      "sector": "finserv",
+      "price": 596.55,
+      "change": -1.08,
+      "volume": "173.2K",
+      "vol_raw": 173229,
+      "high": 605.75,
+      "low": 595.1,
+      "high52": 762.25,
+      "low52": 538.85,
       "delivery": "50.0%",
       "turnover_cr": 10.38,
       "universes": [
