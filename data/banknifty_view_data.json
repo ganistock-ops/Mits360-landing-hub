@@ -1,52 +1,52 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T06:21:31.130382+00:00",
-    "market_date": "15-Dec-2026",
+    "generated_at": "2026-12-16T12:09:52.325943+00:00",
+    "market_date": "16-Dec-2026",
     "index_name": "BANK NIFTY",
-    "current_price": 64081.75,
-    "prev_close": 64391.65,
-    "open": 64519.7,
-    "high": 64843.45,
-    "low": 63950.05,
-    "points_change": -309.9,
-    "change_pct": -0.48,
-    "pe": 14.16,
-    "pb": 1.93,
-    "div_yield": 0.98,
+    "current_price": 63250.95,
+    "prev_close": 64081.75,
+    "open": 63753.0,
+    "high": 64008.95,
+    "low": 63070.8,
+    "points_change": -830.8,
+    "change_pct": -1.3,
+    "pe": 13.98,
+    "pb": 1.9,
+    "div_yield": 0.99,
     "status": "FINALIZED"
   },
   "returns_matrix": [
     {
       "period": "1 Week",
-      "old_price": 64155.65,
-      "return_pct": -0.12,
-      "period_high": 64843.45,
-      "period_low": 63250.25,
-      "high_date": "15-Dec-2026",
+      "old_price": 64295.95,
+      "return_pct": -1.63,
+      "period_high": 64682.6,
+      "period_low": 63070.8,
+      "high_date": "14-Dec-2026",
       "low_date": "16-Dec-2026"
     },
     {
       "period": "2 Weeks",
-      "old_price": 64168.05,
-      "return_pct": -0.13,
-      "period_high": 64843.45,
+      "old_price": 63785.55,
+      "return_pct": -0.84,
+      "period_high": 64708.75,
       "period_low": 62616.0,
-      "high_date": "15-Dec-2026",
+      "high_date": "08-Dec-2026",
       "low_date": "04-Dec-2026"
     },
     {
       "period": "1 Month",
-      "old_price": 61034.1,
-      "return_pct": 4.99,
+      "old_price": 61575.9,
+      "return_pct": 2.72,
       "period_high": 65193.4,
-      "period_low": 60780.55,
+      "period_low": 61213.2,
       "high_date": "23-Nov-2026",
-      "low_date": "13-Nov-2026"
+      "low_date": "16-Nov-2026"
     },
     {
       "period": "3 Months",
-      "old_price": 55794.75,
-      "return_pct": 14.85,
+      "old_price": 56292.45,
+      "return_pct": 12.36,
       "period_high": 65193.4,
       "period_low": 53626.15,
       "high_date": "23-Nov-2026",
@@ -54,8 +54,8 @@
     },
     {
       "period": "6 Months",
-      "old_price": 57198.8,
-      "return_pct": 12.03,
+      "old_price": 57297.15,
+      "return_pct": 10.39,
       "period_high": 65193.4,
       "period_low": 53626.15,
       "high_date": "23-Nov-2026",
@@ -63,8 +63,8 @@
     },
     {
       "period": "1 Year",
-      "old_price": 59461.8,
-      "return_pct": 7.77,
+      "old_price": 59034.6,
+      "return_pct": 7.14,
       "period_high": 65193.4,
       "period_low": 49954.85,
       "high_date": "23-Nov-2026",
@@ -72,12 +72,21 @@
     },
     {
       "period": "2 Years",
-      "old_price": 53583.8,
-      "return_pct": 19.59,
+      "old_price": 53581.35,
+      "return_pct": 18.05,
       "period_high": 65193.4,
       "period_low": 47702.9,
       "high_date": "23-Nov-2026",
       "low_date": "11-Mar-2025"
+    },
+    {
+      "period": "5 Years",
+      "old_price": 36548.65,
+      "return_pct": 73.06,
+      "period_high": 65193.4,
+      "period_low": 32155.35,
+      "high_date": "23-Nov-2026",
+      "low_date": "08-Mar-2022"
     }
   ],
   "moving_averages": [
@@ -85,140 +94,140 @@
       "name": "5 DMA",
       "type": "SMA",
       "period": 5,
-      "value": 64066.21,
-      "distance": 15.54,
-      "percent": 0.02,
-      "status": "Bullish"
+      "value": 64072.2,
+      "distance": -821.25,
+      "percent": -1.28,
+      "status": "Bearish"
     },
     {
       "name": "10 DMA",
       "type": "SMA",
       "period": 10,
-      "value": 64044.27,
-      "distance": 37.48,
-      "percent": 0.06,
-      "status": "Bullish"
+      "value": 63996.22,
+      "distance": -745.27,
+      "percent": -1.16,
+      "status": "Bearish"
     },
     {
       "name": "20 DMA",
       "type": "SMA",
       "period": 20,
-      "value": 63789.25,
-      "distance": 292.5,
-      "percent": 0.46,
-      "status": "Bullish"
+      "value": 63689.62,
+      "distance": -438.67,
+      "percent": -0.69,
+      "status": "Bearish"
     },
     {
       "name": "50 DMA",
       "type": "SMA",
       "period": 50,
-      "value": 59399.18,
-      "distance": 4682.57,
-      "percent": 7.88,
+      "value": 59202.87,
+      "distance": 4048.08,
+      "percent": 6.84,
       "status": "Bullish"
     },
     {
       "name": "100 DMA",
       "type": "SMA",
       "period": 100,
-      "value": 58148.12,
-      "distance": 5933.63,
-      "percent": 10.2,
+      "value": 58076.73,
+      "distance": 5174.22,
+      "percent": 8.91,
       "status": "Bullish"
     },
     {
       "name": "200 DMA",
       "type": "SMA",
       "period": 200,
-      "value": 57044.92,
-      "distance": 7036.83,
-      "percent": 12.34,
+      "value": 57029.45,
+      "distance": 6221.5,
+      "percent": 10.91,
       "status": "Bullish"
     },
     {
       "name": "5 EMA",
       "type": "EMA",
       "period": 5,
-      "value": 63949.11,
-      "distance": 132.64,
-      "percent": 0.21,
-      "status": "Bullish"
+      "value": 63929.13,
+      "distance": -678.18,
+      "percent": -1.06,
+      "status": "Bearish"
     },
     {
       "name": "10 EMA",
       "type": "EMA",
       "period": 10,
-      "value": 63920.48,
-      "distance": 161.27,
-      "percent": 0.25,
-      "status": "Bullish"
+      "value": 63877.26,
+      "distance": -626.31,
+      "percent": -0.98,
+      "status": "Bearish"
     },
     {
       "name": "20 EMA",
       "type": "EMA",
       "period": 20,
-      "value": 63168.84,
-      "distance": 912.91,
-      "percent": 1.45,
+      "value": 63061.68,
+      "distance": 189.27,
+      "percent": 0.3,
       "status": "Bullish"
     },
     {
       "name": "50 EMA",
       "type": "EMA",
       "period": 50,
-      "value": 60773.91,
-      "distance": 3307.84,
-      "percent": 5.44,
+      "value": 60632.71,
+      "distance": 2618.24,
+      "percent": 4.32,
       "status": "Bullish"
     },
     {
       "name": "100 EMA",
       "type": "EMA",
       "period": 100,
-      "value": 59076.0,
-      "distance": 5005.75,
-      "percent": 8.47,
+      "value": 58971.49,
+      "distance": 4279.46,
+      "percent": 7.26,
       "status": "Bullish"
     },
     {
       "name": "200 EMA",
       "type": "EMA",
       "period": 200,
-      "value": 57921.21,
-      "distance": 6160.54,
-      "percent": 10.64,
+      "value": 57857.52,
+      "distance": 5393.43,
+      "percent": 9.32,
       "status": "Bullish"
     }
   ],
   "pivots": {
     "standard": {
-      "pivot": 64291.75,
-      "r1": 64633.45,
-      "s1": 63740.05,
-      "r2": 65185.15,
-      "s2": 63398.35,
-      "r3": 65526.85,
-      "s3": 62846.65
+      "pivot": 63443.57,
+      "r1": 63816.33,
+      "s1": 62878.18,
+      "r2": 64381.72,
+      "s2": 62505.42,
+      "r3": 64754.48,
+      "s3": 61940.03
     },
     "fibonacci": {
-      "pivot": 64291.75,
-      "r1": 64633.03,
-      "s1": 63950.47,
-      "r2": 64843.87,
-      "s2": 63739.63,
-      "r3": 65185.15,
-      "s3": 63398.35
+      "pivot": 63443.57,
+      "r1": 63801.94,
+      "s1": 63085.19,
+      "r2": 64023.34,
+      "s2": 62863.79,
+      "r3": 64381.72,
+      "s3": 62505.42
     },
     "camarilla": {
-      "pivot": 64291.75,
-      "r1": 64163.64,
-      "s1": 63999.86,
-      "r2": 64245.54,
-      "s2": 63917.96,
-      "r3": 64327.43,
-      "s3": 63836.07,
-      "r4": 64573.12,
-      "s4": 63590.38
+      "pivot": 63443.57,
+      "r1": 63336.95,
+      "s1": 63164.95,
+      "r2": 63422.94,
+      "s2": 63078.96,
+      "r3": 63508.94,
+      "s3": 62992.96,
+      "r4": 63766.93,
+      "s4": 62734.97
     }
   }
 }
