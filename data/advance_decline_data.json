@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T12:13:32.937340+00:00",
+    "generated_at": "2026-12-18T17:27:22.472619+00:00",
     "market_date": "18-Dec-2026",
     "market_date_iso": "2026-12-18",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -6601,24 +6601,6 @@
       ]
     },
     {
-      "symbol": "CMPDI",
-      "name": "Central Mine Planning & Design Institute Ltd.",
-      "sector": "infra",
-      "price": 222.72,
-      "change": 2.08,
-      "volume": "5.3M",
-      "vol_raw": 5272635,
-      "high": 227.7,
-      "low": 215.94,
-      "high52": NaN,
-      "low52": NaN,
-      "delivery": "50.0%",
-      "turnover_cr": 117.71,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "HDFCAMC",
       "name": "HDFC Asset Management Company Ltd.",
       "sector": "finserv",
@@ -6636,6 +6618,24 @@
         "nifty100",
         "nifty500",
         "fno"
+      ]
+    },
+    {
+      "symbol": "CMPDI",
+      "name": "Central Mine Planning & Design Institute Ltd.",
+      "sector": "infra",
+      "price": 222.72,
+      "change": 2.08,
+      "volume": "5.3M",
+      "vol_raw": 5272635,
+      "high": 227.7,
+      "low": 215.94,
+      "high52": NaN,
+      "low52": NaN,
+      "delivery": "50.0%",
+      "turnover_cr": 117.71,
+      "universes": [
+        "nifty500"
       ]
     },
     {
@@ -10160,24 +10160,6 @@
       ]
     },
     {
-      "symbol": "GRAVITA",
-      "name": "Gravita India Ltd.",
-      "sector": "metals",
-      "price": 1387.0,
-      "change": -1.74,
-      "volume": "132.6K",
-      "vol_raw": 132551,
-      "high": 1425.0,
-      "low": 1380.0,
-      "high52": 1913.6,
-      "low52": 1266.9,
-      "delivery": "50.0%",
-      "turnover_cr": 18.43,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "IRB",
       "name": "IRB Infrastructure Developers Ltd.",
       "sector": "infra",
@@ -10189,6 +10171,24 @@
       "low": 15.7,
       "high52": 23.95,
       "low52": 15.64,
+      "delivery": "50.0%",
+      "turnover_cr": 18.43,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "GRAVITA",
+      "name": "Gravita India Ltd.",
+      "sector": "metals",
+      "price": 1387.0,
+      "change": -1.74,
+      "volume": "132.6K",
+      "vol_raw": 132551,
+      "high": 1425.0,
+      "low": 1380.0,
+      "high52": 1913.6,
+      "low52": 1266.9,
       "delivery": "50.0%",
       "turnover_cr": 18.43,
       "universes": [
@@ -10232,24 +10232,6 @@
       ]
     },
     {
-      "symbol": "ABSLAMC",
-      "name": "Aditya Birla Sun Life AMC Ltd.",
-      "sector": "finserv",
-      "price": 894.15,
-      "change": 2.62,
-      "volume": "204.0K",
-      "vol_raw": 203968,
-      "high": 898.8,
-      "low": 867.0,
-      "high52": 1224.9,
-      "low52": 725.95,
-      "delivery": "50.0%",
-      "turnover_cr": 18.13,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "THANGAMAYL",
       "name": "Thangamayil Jewellery Ltd.",
       "sector": "fmcg",
@@ -10261,6 +10243,24 @@
       "low": 3487.8,
       "high52": 7430.0,
       "low52": 3112.3,
+      "delivery": "50.0%",
+      "turnover_cr": 18.13,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "ABSLAMC",
+      "name": "Aditya Birla Sun Life AMC Ltd.",
+      "sector": "finserv",
+      "price": 894.15,
+      "change": 2.62,
+      "volume": "204.0K",
+      "vol_raw": 203968,
+      "high": 898.8,
+      "low": 867.0,
+      "high52": 1224.9,
+      "low52": 725.95,
       "delivery": "50.0%",
       "turnover_cr": 18.13,
       "universes": [
@@ -10448,24 +10448,6 @@
       ]
     },
     {
-      "symbol": "NCC",
-      "name": "NCC Ltd.",
-      "sector": "infra",
-      "price": 116.28,
-      "change": -1.19,
-      "volume": "1.4M",
-      "vol_raw": 1406890,
-      "high": 119.0,
-      "low": 115.51,
-      "high52": 171.77,
-      "low52": 113.5,
-      "delivery": "50.0%",
-      "turnover_cr": 16.38,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "CANFINHOME",
       "name": "Can Fin Homes Ltd.",
       "sector": "finserv",
@@ -10477,6 +10459,24 @@
       "low": 738.9,
       "high52": 971.5,
       "low52": 693.0,
+      "delivery": "50.0%",
+      "turnover_cr": 16.38,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "NCC",
+      "name": "NCC Ltd.",
+      "sector": "infra",
+      "price": 116.28,
+      "change": -1.19,
+      "volume": "1.4M",
+      "vol_raw": 1406890,
+      "high": 119.0,
+      "low": 115.51,
+      "high52": 171.77,
+      "low52": 113.5,
       "delivery": "50.0%",
       "turnover_cr": 16.38,
       "universes": [
@@ -10682,24 +10682,6 @@
       ]
     },
     {
-      "symbol": "AEGISVOPAK",
-      "name": "Aegis Vopak Terminals Ltd.",
-      "sector": "infra",
-      "price": 312.35,
-      "change": 0.14,
-      "volume": "435.4K",
-      "vol_raw": 435447,
-      "high": 314.5,
-      "low": 309.8,
-      "high52": 320.95,
-      "low52": 158.0,
-      "delivery": "50.0%",
-      "turnover_cr": 13.6,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "CLEANMAX",
       "name": "Clean Max Enviro Energy Solutions Ltd.",
       "sector": "energy",
@@ -10711,6 +10693,24 @@
       "low": 1265.2,
       "high52": NaN,
       "low52": NaN,
+      "delivery": "50.0%",
+      "turnover_cr": 13.6,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "AEGISVOPAK",
+      "name": "Aegis Vopak Terminals Ltd.",
+      "sector": "infra",
+      "price": 312.35,
+      "change": 0.14,
+      "volume": "435.4K",
+      "vol_raw": 435447,
+      "high": 314.5,
+      "low": 309.8,
+      "high52": 320.95,
+      "low52": 158.0,
       "delivery": "50.0%",
       "turnover_cr": 13.6,
       "universes": [
