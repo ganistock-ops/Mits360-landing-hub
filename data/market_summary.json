@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T20:51:41.073152+00:00",
+    "generated_at": "2026-12-21T21:12:49.860230+00:00",
     "market_date": "21-Dec-2026",
     "market_date_iso": "2026-12-21",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -10765,24 +10765,6 @@
       ]
     },
     {
-      "symbol": "CRISIL",
-      "name": "CRISIL Ltd.",
-      "sector": "finserv",
-      "price": 3959.4,
-      "change": -1.22,
-      "volume": "25.0K",
-      "vol_raw": 25015,
-      "high": 4008.0,
-      "low": 3931.0,
-      "high52": 4872.7,
-      "low52": 3686.0,
-      "delivery": "50.0%",
-      "turnover_cr": 9.91,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "HEXT",
       "name": "Hexaware Technologies Ltd.",
       "sector": "it",
@@ -10794,6 +10776,24 @@
       "low": 487.2,
       "high52": 805.0,
       "low52": 400.2,
+      "delivery": "50.0%",
+      "turnover_cr": 9.91,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "CRISIL",
+      "name": "CRISIL Ltd.",
+      "sector": "finserv",
+      "price": 3959.4,
+      "change": -1.22,
+      "volume": "25.0K",
+      "vol_raw": 25015,
+      "high": 4008.0,
+      "low": 3931.0,
+      "high52": 4872.7,
+      "low52": 3686.0,
       "delivery": "50.0%",
       "turnover_cr": 9.91,
       "universes": [
@@ -10981,24 +10981,6 @@
       ]
     },
     {
-      "symbol": "IRB",
-      "name": "IRB Infrastructure Developers Ltd.",
-      "sector": "infra",
-      "price": 15.89,
-      "change": -1.49,
-      "volume": "5.1M",
-      "vol_raw": 5130981,
-      "high": 16.05,
-      "low": 15.76,
-      "high52": 23.95,
-      "low52": 15.64,
-      "delivery": "50.0%",
-      "turnover_cr": 8.14,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "EIHOTEL",
       "name": "EIH Ltd.",
       "sector": "infra",
@@ -11010,6 +10992,24 @@
       "low": 355.25,
       "high52": 393.3,
       "low52": 271.15,
+      "delivery": "50.0%",
+      "turnover_cr": 8.14,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "IRB",
+      "name": "IRB Infrastructure Developers Ltd.",
+      "sector": "infra",
+      "price": 15.89,
+      "change": -1.49,
+      "volume": "5.1M",
+      "vol_raw": 5130981,
+      "high": 16.05,
+      "low": 15.76,
+      "high52": 23.95,
+      "low52": 15.64,
       "delivery": "50.0%",
       "turnover_cr": 8.14,
       "universes": [
