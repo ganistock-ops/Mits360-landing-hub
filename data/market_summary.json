@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T12:50:57.794925+00:00",
+    "generated_at": "2026-12-24T18:23:00.394003+00:00",
     "market_date": "24-Dec-2026",
     "market_date_iso": "2026-12-24",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -8264,24 +8264,6 @@
       ]
     },
     {
-      "symbol": "AIAENG",
-      "name": "AIA Engineering Ltd.",
-      "sector": "infra",
-      "price": 3117.5,
-      "change": -0.42,
-      "volume": "87.9K",
-      "vol_raw": 87885,
-      "high": 3173.2,
-      "low": 3110.1,
-      "high52": 5180.0,
-      "low52": 3082.0,
-      "delivery": "50.0%",
-      "turnover_cr": 27.53,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "ANANDRATHI",
       "name": "Anand Rathi Wealth Ltd.",
       "sector": "finserv",
@@ -8298,6 +8280,24 @@
       "universes": [
         "nifty500",
         "fno"
+      ]
+    },
+    {
+      "symbol": "AIAENG",
+      "name": "AIA Engineering Ltd.",
+      "sector": "infra",
+      "price": 3117.5,
+      "change": -0.42,
+      "volume": "87.9K",
+      "vol_raw": 87885,
+      "high": 3173.2,
+      "low": 3110.1,
+      "high52": 5180.0,
+      "low52": 3082.0,
+      "delivery": "50.0%",
+      "turnover_cr": 27.53,
+      "universes": [
+        "nifty500"
       ]
     },
     {
@@ -8554,24 +8554,6 @@
       ]
     },
     {
-      "symbol": "VISL",
-      "name": "Vedanta Iron and Steel Ltd.",
-      "sector": "metals",
-      "price": 20.72,
-      "change": -2.17,
-      "volume": "11.8M",
-      "vol_raw": 11760459,
-      "high": 21.18,
-      "low": 20.56,
-      "high52": NaN,
-      "low52": NaN,
-      "delivery": "50.0%",
-      "turnover_cr": 24.47,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "ZENSARTECH",
       "name": "Zensar Technolgies Ltd.",
       "sector": "it",
@@ -8583,6 +8565,24 @@
       "low": 545.65,
       "high52": 752.5,
       "low52": 416.15,
+      "delivery": "50.0%",
+      "turnover_cr": 24.47,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "VISL",
+      "name": "Vedanta Iron and Steel Ltd.",
+      "sector": "metals",
+      "price": 20.72,
+      "change": -2.17,
+      "volume": "11.8M",
+      "vol_raw": 11760459,
+      "high": 21.18,
+      "low": 20.56,
+      "high52": NaN,
+      "low52": NaN,
       "delivery": "50.0%",
       "turnover_cr": 24.47,
       "universes": [
@@ -10017,24 +10017,6 @@
       ]
     },
     {
-      "symbol": "RPOWER",
-      "name": "Reliance Power Ltd.",
-      "sector": "energy",
-      "price": 15.28,
-      "change": -1.1,
-      "volume": "8.0M",
-      "vol_raw": 7976392,
-      "high": 15.6,
-      "low": 15.25,
-      "high52": 39.39,
-      "low52": 15.11,
-      "delivery": "50.0%",
-      "turnover_cr": 12.23,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "IRCON",
       "name": "IRCON International Ltd.",
       "sector": "infra",
@@ -10046,6 +10028,24 @@
       "low": 105.65,
       "high52": 186.44,
       "low52": 95.76,
+      "delivery": "50.0%",
+      "turnover_cr": 12.23,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "RPOWER",
+      "name": "Reliance Power Ltd.",
+      "sector": "energy",
+      "price": 15.28,
+      "change": -1.1,
+      "volume": "8.0M",
+      "vol_raw": 7976392,
+      "high": 15.6,
+      "low": 15.25,
+      "high52": 39.39,
+      "low52": 15.11,
       "delivery": "50.0%",
       "turnover_cr": 12.23,
       "universes": [
@@ -11061,24 +11061,6 @@
       ]
     },
     {
-      "symbol": "NAVA",
-      "name": "Nava Ltd.",
-      "sector": "energy",
-      "price": 522.8,
-      "change": 1.99,
-      "volume": "98.3K",
-      "vol_raw": 98276,
-      "high": 525.0,
-      "low": 508.7,
-      "high52": 739.4,
-      "low52": 456.0,
-      "delivery": "50.0%",
-      "turnover_cr": 5.08,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "IGL",
       "name": "Indraprastha Gas Ltd.",
       "sector": "infra",
@@ -11090,6 +11072,24 @@
       "low": 145.25,
       "high52": 199.2,
       "low52": 125.63,
+      "delivery": "50.0%",
+      "turnover_cr": 5.08,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "NAVA",
+      "name": "Nava Ltd.",
+      "sector": "energy",
+      "price": 522.8,
+      "change": 1.99,
+      "volume": "98.3K",
+      "vol_raw": 98276,
+      "high": 525.0,
+      "low": 508.7,
+      "high52": 739.4,
+      "low52": 456.0,
       "delivery": "50.0%",
       "turnover_cr": 5.08,
       "universes": [
