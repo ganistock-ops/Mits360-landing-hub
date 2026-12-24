@@ -1,106 +1,116 @@
 <!-- ==========================================================================
-     MITS 360 Market Intelligence - Standalone Home Landing Page Widget
-     Theme: Institutional Obsidian & Quantitative Telemetry
-     Usage: Embed directly into WordPress Elementor HTML Widget (Full Width)
+     MITS 360° – Corporate Financial Intelligence & Market Research Homepage
+     Target: home_landing_widget.html (WordPress / Elementor HTML Widget)
+     Isolation: Scoped strictly under #mits360-home-root (no global CSS)
+     Palette: Deep Navy Blue (#09162B, #0D203F, #10284E)
+              Soft Blue Glow & Accents (#3B82F6, #60A5FA, #DBEAFE)
+              Clean / Warm White (#FFFFFF, #F8FAFC, #F2F7FD)
+              Subtle Muted Teal (#0F766E, #14B8A6)
      ========================================================================== -->
 
-<!-- Google Fonts Preconnect & Loading -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
-/* Defensive Host Page Resets to Prevent Horizontal Scroll on Full-Bleed Breakout */
-html, body {
+/* Page-Scoped Astra & Elementor Full-Bleed Ancestor Breakout (Homepage Only) */
+html:has(#mits360-home-root),
+body:has(#mits360-home-root) {
   overflow-x: hidden !important;
-  background: #080B10 !important;
+  overflow-x: clip !important;
 }
 
-/* ==========================================================================
-   SCOPED MITS 360 HOME LANDING PAGE STYLING
-   All styles strictly isolated under #mits360-home-root to prevent any
-   conflicts with WordPress themes, Elementor, Divi, or Gutenberg styles.
-   ========================================================================== */
+body:has(#mits360-home-root) .site-content > .ast-container,
+body:has(#mits360-home-root) #primary,
+body:has(#mits360-home-root) #main,
+body:has(#mits360-home-root) .ast-article-single,
+body:has(#mits360-home-root) .entry-content,
+body:has(#mits360-home-root) .elementor-section,
+body:has(#mits360-home-root) .elementor-section > .elementor-container,
+body:has(#mits360-home-root) .elementor-column,
+body:has(#mits360-home-root) .elementor-widget-wrap,
+body:has(#mits360-home-root) .e-con,
+body:has(#mits360-home-root) .e-con > .e-con-inner,
+body:has(#mits360-home-root) .elementor-widget-html,
+body:has(#mits360-home-root) .elementor-widget-html > .elementor-widget-container {
+  max-width: 100% !important;
+  width: 100% !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  overflow: visible !important;
+}
+
+body:has(#mits360-home-root) .site-content,
+body:has(#mits360-home-root) .ast-article-single,
+body:has(#mits360-home-root) .entry-content,
+body:has(#mits360-home-root) .elementor-widget-html {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  background: transparent !important;
+}
 
 #mits360-home-root {
-  /* Core Color Palette */
-  --m360-bg-void: #070a0f;
-  --m360-bg-core: #080B10;
-  --m360-bg-surface: #121824;
-  --m360-bg-surface-elevated: #182234;
-  --m360-bg-card: rgba(18, 24, 36, 0.75);
-  --m360-bg-card-hover: rgba(24, 34, 52, 0.9);
+  --m-navy-deep: #09162B;
+  --m-navy-mid: #0E2344;
+  --m-navy-rich: #132F59;
+  --m-navy-card: #0B1B36;
 
-  /* Borders & Dividers */
-  --m360-border-subtle: #1e293b;
-  --m360-border-medium: rgba(56, 189, 248, 0.22);
-  --m360-border-glow: rgba(0, 240, 255, 0.45);
-  --m360-border-green: rgba(0, 230, 118, 0.4);
+  --m-white: #FFFFFF;
+  --m-white-warm: #F8FAFC;
+  --m-blue-mist: #F1F6FD;
+  --m-blue-pale: #E8F1FC;
 
-  /* Accents & Signals */
-  --m360-cyan: #00f0ff;
-  --m360-cyan-glow: rgba(0, 240, 255, 0.2);
-  --m360-cyan-dark: rgba(0, 240, 255, 0.08);
+  --m-blue: #2563EB;
+  --m-blue-soft: #60A5FA;
+  --m-blue-ice: #93C5FD;
+  --m-blue-glow: rgba(59, 130, 246, 0.18);
+  --m-blue-rim: rgba(96, 165, 250, 0.30);
 
-  --m360-green: #00e676;
-  --m360-green-glow: rgba(0, 230, 118, 0.2);
-  --m360-green-dark: rgba(0, 230, 118, 0.1);
+  --m-teal: #0F766E;
+  --m-teal-light: #14B8A6;
+  --m-teal-hairline: rgba(20, 184, 166, 0.34);
 
-  --m360-amber: #f59e0b;
-  --m360-amber-glow: rgba(245, 158, 11, 0.2);
-  --m360-amber-dark: rgba(245, 158, 11, 0.1);
+  --m-text-ivory: #F8FAFC;
+  --m-text-warm: #E2E8F0;
+  --m-text-slate-light: #CBD5E1;
+  --m-text-navy: #0B1D3A;
+  --m-text-slate-dark: #334155;
+  --m-text-muted-dark: #475569;
 
-  --m360-purple: #a855f7;
-  --m360-purple-glow: rgba(168, 85, 247, 0.2);
-  --m360-purple-dark: rgba(168, 85, 247, 0.1);
+  --m-rule-dark: rgba(148, 163, 184, 0.18);
+  --m-rule-strong-dark: rgba(96, 165, 250, 0.24);
+  --m-rule-light: rgba(15, 35, 68, 0.10);
+  --m-rule-strong-light: rgba(15, 35, 68, 0.18);
 
-  /* Typography */
-  --m360-text-primary: #f8fafc;
-  --m360-text-secondary: #94a3b8;
-  --m360-text-muted: #64748b;
-  --m360-text-dim: #475569;
+  --m-font-display: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --m-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --m-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
-  --m360-font-display: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --m360-font-mono: 'JetBrains Mono', monospace;
-  --m360-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-
-  /* Host Container Reset & Full Viewport Width Breakout */
   all: initial;
   display: block;
   width: 100vw !important;
+  max-width: 100vw !important;
   position: relative !important;
   left: 50% !important;
   right: 50% !important;
   margin-left: -50vw !important;
   margin-right: -50vw !important;
   box-sizing: border-box !important;
-  background: #080B10 !important;
-  color: var(--m360-text-primary);
-  font-family: var(--m360-font-body);
-  font-size: 15px;
-  line-height: 1.6;
-  background-image: 
-    radial-gradient(circle at 15% 5%, rgba(0, 240, 255, 0.07) 0%, transparent 40%),
-    radial-gradient(circle at 85% 25%, rgba(0, 230, 118, 0.05) 0%, transparent 45%),
-    radial-gradient(circle at 50% 80%, rgba(56, 189, 248, 0.04) 0%, transparent 50%),
-    linear-gradient(180deg, #080B10 0%, #06080c 100%) !important;
-  padding: 24px 0 60px 0;
-  border: none !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
   overflow-x: hidden;
+  overflow-x: clip !important;
+  background-color: var(--m-navy-deep);
+  color: var(--m-text-ivory);
+  font-family: var(--m-font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-/* Inner Centered Container to Keep Content Neatly Readable */
-#mits360-home-root .home-inner-container {
-  width: 100%;
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 0 24px;
-  box-sizing: border-box;
-}
-
-/* Universal Box-Sizing and WordPress Resets */
 #mits360-home-root *,
 #mits360-home-root *::before,
 #mits360-home-root *::after {
@@ -109,1203 +119,1732 @@ html, body {
   padding: 0;
 }
 
-#mits360-home-root p,
 #mits360-home-root h1,
 #mits360-home-root h2,
 #mits360-home-root h3,
-#mits360-home-root h4,
-#mits360-home-root ul,
-#mits360-home-root li,
-#mits360-home-root button,
+#mits360-home-root p,
 #mits360-home-root a {
   font-family: inherit;
   color: inherit;
-  border: none;
-  background: none;
-  list-style: none;
   text-decoration: none;
 }
 
-#mits360-home-root a {
-  cursor: pointer;
-  display: inline-flex;
+#mits360-home-root img {
+  display: block;
+  max-width: 100%;
 }
 
-#mits360-home-root .font-mono {
-  font-family: var(--m360-font-mono) !important;
-}
-
-/* ==========================================================================
-   1. Hero Section
-   ========================================================================== */
-#mits360-home-root .hero-section {
-  display: grid;
-  grid-template-columns: 1.25fr 0.95fr;
-  gap: 40px;
-  align-items: center;
-  padding: 36px 0 60px 0;
-  border-bottom: 1px solid var(--m360-border-subtle);
-  position: relative;
-}
-
-#mits360-home-root .hero-content {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 20px;
-}
-
-#mits360-home-root .hero-badge-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: rgba(0, 240, 255, 0.08);
-  border: 1px solid rgba(0, 240, 255, 0.3);
-  font-family: var(--m360-font-mono);
-  font-size: 11px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: var(--m360-cyan);
-  box-shadow: 0 0 15px rgba(0, 240, 255, 0.12);
-}
-
-#mits360-home-root .pulse-radar-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: var(--m360-green);
-  box-shadow: 0 0 10px var(--m360-green);
-  animation: m360-dot-pulse 2s infinite ease-in-out;
-}
-
-@keyframes m360-dot-pulse {
-  0%, 100% { transform: scale(0.85); opacity: 0.8; }
-  50% { transform: scale(1.2); opacity: 1; filter: drop-shadow(0 0 6px var(--m360-green)); }
-}
-
-#mits360-home-root .hero-headline {
-  font-family: var(--m360-font-display);
-  font-size: 46px;
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -1px;
-  color: #ffffff;
-}
-
-#mits360-home-root .hero-headline .gradient-accent {
-  background: linear-gradient(135deg, #00f0ff 0%, #00e676 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  display: inline-block;
-}
-
-#mits360-home-root .hero-subheadline {
-  font-size: 16px;
-  line-height: 1.65;
-  color: var(--m360-text-secondary);
-  max-width: 580px;
-}
-
-#mits360-home-root .hero-cta-group {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin-top: 8px;
-}
-
-#mits360-home-root .btn-primary-action {
-  background: linear-gradient(135deg, rgba(0, 240, 255, 0.2) 0%, rgba(0, 230, 118, 0.25) 100%);
-  border: 1px solid rgba(0, 240, 255, 0.5);
-  color: #ffffff;
-  padding: 13px 26px;
-  border-radius: 10px;
-  font-family: var(--m360-font-display);
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 0.3px;
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 4px 20px rgba(0, 240, 255, 0.2);
-}
-
-#mits360-home-root .btn-primary-action:hover {
-  background: linear-gradient(135deg, rgba(0, 240, 255, 0.35) 0%, rgba(0, 230, 118, 0.4) 100%);
-  border-color: var(--m360-cyan);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 30px rgba(0, 240, 255, 0.35);
-}
-
-#mits360-home-root .btn-primary-action .action-arrow {
-  transition: transform 0.2s ease;
-  width: 16px;
-  height: 16px;
-}
-
-#mits360-home-root .btn-primary-action:hover .action-arrow {
-  transform: translateX(4px);
-}
-
-#mits360-home-root .hero-meta-tag {
-  font-family: var(--m360-font-mono);
-  font-size: 12px;
-  color: var(--m360-text-muted);
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 12px;
-  background: rgba(18, 24, 36, 0.6);
-  border: 1px solid var(--m360-border-subtle);
-  border-radius: 8px;
-}
-
-/* Hero Right: Refactored Compact High-Impact MAPP Admission CTA Card */
-#mits360-home-root .hero-mapp-cta-card {
-  background: rgba(16, 20, 31, 0.85);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(0, 242, 254, 0.2);
-  border-radius: 16px;
-  padding: 22px;
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6), inset 0 0 15px rgba(0, 242, 254, 0.03);
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  position: relative;
-  overflow: hidden;
-}
-
-#mits360-home-root .hero-mapp-cta-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 15%;
-  right: 15%;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, rgba(0, 242, 254, 0.8), rgba(0, 230, 118, 0.8), transparent);
-}
-
-#mits360-home-root .mapp-card-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-bottom: 10px;
-  border-bottom: 1px solid var(--m360-border-subtle);
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-#mits360-home-root .mapp-zero-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  background: rgba(0, 230, 118, 0.12);
-  color: var(--m360-green);
-  border: 1px solid rgba(0, 230, 118, 0.35);
-  box-shadow: 0 0 12px rgba(0, 230, 118, 0.18);
-  border-radius: 999px;
-  padding: 4px 11px;
-  font-family: var(--m360-font-mono);
-  font-size: 10.5px;
-  font-weight: 700;
-  letter-spacing: 0.8px;
-  text-transform: uppercase;
-}
-
-#mits360-home-root .mapp-batch-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-family: var(--m360-font-mono);
-  font-size: 10.5px;
-  font-weight: 700;
-  color: var(--m360-green);
-  background: rgba(0, 230, 118, 0.08);
-  border: 1px solid rgba(0, 230, 118, 0.25);
-  padding: 3px 9px;
-  border-radius: 999px;
-  letter-spacing: 0.5px;
-}
-
-#mits360-home-root .mapp-batch-tag .pulse-radar-dot {
-  width: 6px;
-  height: 6px;
-}
-
-#mits360-home-root .mapp-card-body-block {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-#mits360-home-root .mapp-headline-gold-box {
-  background: linear-gradient(135deg, rgba(255, 193, 7, 0.08), rgba(245, 158, 11, 0.03));
-  border: 1px solid rgba(255, 193, 7, 0.5);
-  box-shadow: 0 0 20px rgba(245, 158, 11, 0.22), inset 0 0 15px rgba(255, 193, 7, 0.05);
-  border-radius: 12px;
-  padding: 10px 14px;
-  margin: 2px 0 4px 0;
-  position: relative;
-  overflow: hidden;
-}
-
-#mits360-home-root .mapp-headline-gold-box::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 20%;
-  right: 20%;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.8), transparent);
-}
-
-#mits360-home-root .mapp-hero-headline {
-  font-family: var(--m360-font-display);
-  font-size: 19px;
-  font-weight: 800;
-  line-height: 1.25;
-  color: #fffdfa;
-  background: linear-gradient(135deg, #ffffff 40%, #fbd38d 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  letter-spacing: -0.3px;
-  margin: 0;
-}
-
-#mits360-home-root .mapp-sub-identity {
-  font-family: var(--m360-font-mono);
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--m360-cyan);
-  letter-spacing: 0.3px;
-}
-
-#mits360-home-root .mapp-core-hook {
-  font-size: 12.5px;
-  color: var(--m360-text-secondary);
-  line-height: 1.48;
-}
-
-#mits360-home-root .mapp-micro-strip {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-#mits360-home-root .mapp-micro-item {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 5px 9px;
-  background: rgba(11, 15, 23, 0.6);
-  border: 1px solid rgba(255, 255, 255, 0.06);
-  border-radius: 6px;
-  font-size: 11.5px;
-  font-weight: 500;
-  color: #e2e8f0;
-}
-
-#mits360-home-root .mapp-micro-item .micro-icon {
-  font-size: 12px;
-  line-height: 1;
-  flex-shrink: 0;
-}
-
-#mits360-home-root .mapp-card-action {
-  margin-top: 2px;
-}
-
-#mits360-home-root .mapp-pill-btn {
+/* Band Architecture (Deep Navy Blue <-> Clean/Soft Blue-White Transitions) */
+#mits360-home-root .m-band {
   width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 11px 20px;
-  border-radius: 999px;
-  background: linear-gradient(135deg, #00c853 0%, #00b4d8 100%);
-  color: #ffffff !important;
-  font-family: var(--m360-font-display);
-  font-size: 14px;
-  font-weight: 800;
-  letter-spacing: 0.3px;
-  text-decoration: none;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  box-shadow: 0 4px 18px rgba(0, 200, 83, 0.3), 0 0 12px rgba(0, 180, 216, 0.2);
-  transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
-  box-sizing: border-box;
-  text-align: center;
-}
-
-#mits360-home-root .mapp-pill-btn:hover {
-  background: linear-gradient(135deg, #00e676 0%, #00f0ff 100%);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 26px rgba(0, 230, 118, 0.45), 0 0 20px rgba(0, 240, 255, 0.35);
-  border-color: rgba(255, 255, 255, 0.6);
-}
-
-#mits360-home-root .mapp-card-footnote {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  font-family: var(--m360-font-mono);
-  font-size: 10.5px;
-  color: var(--m360-text-muted);
-}
-
-/* ==========================================================================
-   2. Core Platform Features (The 4 Pillars)
-   ========================================================================== */
-#mits360-home-root .section-container {
-  padding: 56px 0;
-  border-bottom: 1px solid var(--m360-border-subtle);
-}
-
-#mits360-home-root .section-header-block {
-  text-align: center;
-  max-width: 700px;
-  margin: 0 auto 44px auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-}
-
-#mits360-home-root .section-tag-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-family: var(--m360-font-mono);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  color: var(--m360-cyan);
-  background: var(--m360-cyan-dark);
-  border: 1px solid rgba(0, 240, 255, 0.25);
-  padding: 4px 12px;
-  border-radius: 20px;
-}
-
-#mits360-home-root .section-heading {
-  font-family: var(--m360-font-display);
-  font-size: 32px;
-  font-weight: 800;
-  letter-spacing: -0.5px;
-  color: #ffffff;
-}
-
-#mits360-home-root .section-subtext {
-  font-size: 14px;
-  color: var(--m360-text-secondary);
-  line-height: 1.6;
-}
-
-#mits360-home-root .pillars-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 22px;
-}
-
-#mits360-home-root .pillar-card {
-  background: var(--m360-bg-surface);
-  border: 1px solid var(--m360-border-subtle);
-  border-radius: 14px;
-  padding: 26px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
+  border-bottom: 1px solid var(--m-rule-light);
+}
+
+#mits360-home-root .m-band--hero {
   overflow: hidden;
+  border-bottom: 1px solid var(--m-rule-strong-dark);
+  background:
+    radial-gradient(ellipse 62% 56% at 78% 36%, rgba(59, 130, 246, 0.20) 0%, transparent 70%),
+    radial-gradient(ellipse 46% 48% at 14% 88%, rgba(20, 184, 166, 0.10) 0%, transparent 65%),
+    linear-gradient(155deg, #081326 0%, #0D203F 54%, #122B54 100%);
+  color: var(--m-text-ivory);
 }
 
-#mits360-home-root .pillar-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(56, 189, 248, 0.35);
-  background: var(--m360-bg-surface-elevated);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(0, 240, 255, 0.08);
+#mits360-home-root .m-band--secondary {
+  background:
+    radial-gradient(ellipse 55% 40% at 88% 14%, rgba(59, 130, 246, 0.06) 0%, transparent 70%),
+    linear-gradient(180deg, #FFFFFF 0%, #F2F7FD 100%);
+  color: var(--m-text-navy);
 }
 
-#mits360-home-root .pillar-card-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+#mits360-home-root .m-band--primary {
+  overflow: hidden;
+  border-bottom: 1px solid var(--m-rule-strong-dark);
+  background:
+    radial-gradient(ellipse 68% 48% at 50% 24%, rgba(59, 130, 246, 0.17) 0%, transparent 68%),
+    linear-gradient(180deg, #09172E 0%, #0E2346 54%, #091830 100%);
+  color: var(--m-text-ivory);
 }
 
-#mits360-home-root .pillar-icon-box {
-  width: 44px;
-  height: 44px;
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(11, 14, 20, 0.8);
-  border: 1px solid var(--m360-border-subtle);
-  color: var(--m360-cyan);
+#mits360-home-root .m-band--philosophy {
+  background:
+    radial-gradient(ellipse 50% 45% at 12% 18%, rgba(59, 130, 246, 0.06) 0%, transparent 70%),
+    linear-gradient(180deg, #F8FBFF 0%, #EBF3FC 100%);
+  color: var(--m-text-navy);
 }
 
-#mits360-home-root .pillar-status-pill {
-  font-family: var(--m360-font-mono);
-  font-size: 10px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  padding: 3px 9px;
-  border-radius: 4px;
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
+#mits360-home-root .m-band--foundation {
+  background: linear-gradient(180deg, #FFFFFF 0%, #EEF4FC 100%);
+  border-bottom: none;
+  color: var(--m-text-ivory);
 }
 
-#mits360-home-root .status-live {
-  background: var(--m360-green-dark);
-  color: var(--m360-green);
-  border: 1px solid var(--m360-border-green);
-}
-
-#mits360-home-root .status-ecosystem {
-  background: var(--m360-cyan-dark);
-  color: var(--m360-cyan);
-  border: 1px solid rgba(0, 240, 255, 0.35);
-}
-
-#mits360-home-root .status-utilities {
-  background: var(--m360-amber-dark);
-  color: var(--m360-amber);
-  border: 1px solid rgba(245, 158, 11, 0.35);
-}
-
-#mits360-home-root .status-resources {
-  background: var(--m360-purple-dark);
-  color: var(--m360-purple);
-  border: 1px solid rgba(168, 85, 247, 0.35);
-}
-
-#mits360-home-root .pillar-title {
-  font-family: var(--m360-font-display);
-  font-size: 20px;
-  font-weight: 700;
-  color: #ffffff;
-  letter-spacing: -0.2px;
-}
-
-#mits360-home-root .pillar-desc {
-  font-size: 13.5px;
-  color: var(--m360-text-secondary);
-  line-height: 1.6;
-}
-
-#mits360-home-root .pillar-features-list {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-top: 4px;
-  padding-top: 14px;
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
-}
-
-#mits360-home-root .pillar-feature-item {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 12.5px;
-  color: var(--m360-text-secondary);
-  font-family: var(--m360-font-mono);
-}
-
-#mits360-home-root .feature-bullet {
-  color: var(--m360-cyan);
-  font-size: 12px;
-  line-height: 1;
-}
-
-/* ==========================================================================
-   3. Platform Ecosystem Overview Cards
-   ========================================================================== */
-#mits360-home-root .ecosystem-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-}
-
-#mits360-home-root .eco-card {
-  background: rgba(18, 24, 36, 0.7);
-  border: 1px solid var(--m360-border-subtle);
-  border-radius: 12px;
-  padding: 22px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 16px;
-  transition: all 0.22s ease;
+#mits360-home-root .m-container {
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 76px 40px;
   position: relative;
 }
 
-#mits360-home-root .eco-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(0, 240, 255, 0.3);
-  background: rgba(24, 34, 52, 0.85);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+#mits360-home-root .m-container--hero {
+  padding: 60px 40px 84px;
+  z-index: 2;
 }
 
-#mits360-home-root .eco-card-top {
+#mits360-home-root .m-container--ecosystem {
+  padding: 52px 40px 56px;
+}
+
+#mits360-home-root .m-container--foundation {
+  padding: 76px 40px 132px;
+}
+
+/* Shared Section Headers */
+#mits360-home-root .m-index-row {
   display: flex;
-  flex-direction: column;
-  gap: 10px;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
 }
 
-#mits360-home-root .eco-icon-wrap {
+#mits360-home-root .m-index-code {
+  font-family: var(--m-font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--m-teal);
+}
+
+#mits360-home-root .m-band--primary .m-index-code,
+#mits360-home-root .m-band--foundation .m-index-code {
+  color: var(--m-blue-ice);
+}
+
+#mits360-home-root .m-index-rule {
+  width: 36px;
+  height: 1px;
+  background-color: rgba(37, 99, 235, 0.35);
+}
+
+#mits360-home-root .m-band--primary .m-index-rule,
+#mits360-home-root .m-band--foundation .m-index-rule {
+  background-color: var(--m-blue-rim);
+}
+
+#mits360-home-root .m-index-label {
+  font-family: var(--m-font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--m-text-muted-dark);
+}
+
+#mits360-home-root .m-band--primary .m-index-label,
+#mits360-home-root .m-band--foundation .m-index-label {
+  color: var(--m-text-slate-light);
+}
+
+#mits360-home-root .m-h2 {
+  font-family: var(--m-font-display);
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 600;
+  line-height: 1.16;
+  letter-spacing: -0.022em;
+  color: var(--m-text-navy);
+}
+
+#mits360-home-root .m-band--primary .m-h2,
+#mits360-home-root .m-band--foundation .m-h2 {
+  color: var(--m-white);
+}
+
+#mits360-home-root .m-body {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--m-text-slate-dark);
+}
+
+#mits360-home-root .m-band--primary .m-body,
+#mits360-home-root .m-band--foundation .m-body {
+  color: var(--m-text-slate-light);
+}
+
+/* ==========================================================================
+   SECTION 01: HERO – HUMAN + BRAND IDENTITY HYBRID
+   ========================================================================== */
+#mits360-home-root .m-hero-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(147, 197, 253, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(147, 197, 253, 0.04) 1px, transparent 1px);
+  background-size: 76px 76px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0) 92%);
+  -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0) 92%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+#mits360-home-root .m-hero-masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding-bottom: 22px;
+  margin-bottom: 42px;
+  border-bottom: 1px solid var(--m-rule-dark);
+  position: relative;
+}
+
+#mits360-home-root .m-hero-masthead::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 180px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--m-blue-soft) 0%, var(--m-teal-light) 100%);
+  box-shadow: 0 0 14px rgba(96, 165, 250, 0.45);
+}
+
+/* Prominent Typographic MITS 360° Brand Treatment */
+#mits360-home-root .m-brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+}
+
+#mits360-home-root .m-brand-orbital {
   width: 38px;
   height: 38px;
-  border-radius: 8px;
-  background: rgba(11, 14, 20, 0.8);
-  border: 1px solid var(--m360-border-subtle);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--m360-cyan);
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 10px rgba(96, 165, 250, 0.25));
 }
 
-#mits360-home-root .eco-card-title {
-  font-family: var(--m360-font-display);
-  font-size: 17px;
-  font-weight: 700;
-  color: #ffffff;
-}
-
-#mits360-home-root .eco-card-body {
-  font-size: 13px;
-  color: var(--m360-text-secondary);
-  line-height: 1.55;
-}
-
-#mits360-home-root .eco-card-action {
-  padding-top: 12px;
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
-}
-
-#mits360-home-root .eco-link-btn {
-  font-family: var(--m360-font-mono);
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--m360-cyan);
+#mits360-home-root .m-brand-wordmark {
   display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  transition: gap 0.2s ease, color 0.2s ease;
+  align-items: baseline;
+  gap: 8px;
+  font-family: var(--m-font-display);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.11em;
+  color: var(--m-white);
 }
 
-#mits360-home-root .eco-link-btn:hover {
-  color: #ffffff;
-  gap: 9px;
+#mits360-home-root .m-brand-wordmark-num {
+  color: var(--m-blue-ice);
+  font-weight: 600;
+  letter-spacing: 0.04em;
 }
 
-#mits360-home-root .eco-status-tag {
-  font-family: var(--m360-font-mono);
+#mits360-home-root .m-brand-subline {
+  display: block;
+  margin-top: 5px;
+  font-family: var(--m-font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #93C5FD;
+  opacity: 0.78;
+}
+
+#mits360-home-root .m-hero-eyebrow {
+  font-family: var(--m-font-mono);
   font-size: 11px;
-  color: var(--m360-text-muted);
-  display: inline-flex;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--m-text-slate-light);
+}
+
+#mits360-home-root .m-hero-eyebrow span {
+  color: var(--m-blue-soft);
+  margin: 0 8px;
+}
+
+/* Hybrid Editorial + Realistic Photography Composition */
+#mits360-home-root .m-hero-hybrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  gap: 48px;
   align-items: center;
-  gap: 5px;
+}
+
+#mits360-home-root .m-hero-h1 {
+  font-family: var(--m-font-display);
+  font-size: clamp(36px, 4.3vw, 56px);
+  font-weight: 700;
+  line-height: 1.07;
+  letter-spacing: -0.03em;
+  color: var(--m-white);
+}
+
+#mits360-home-root .m-hero-h1-sub {
+  display: block;
+  margin-top: 10px;
+  color: #DBEAFE;
+  font-weight: 500;
+}
+
+#mits360-home-root .m-hero-copy {
+  margin-top: 28px;
+  padding-left: 20px;
+  border-left: 2px solid var(--m-blue-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 54ch;
+}
+
+#mits360-home-root .m-hero-copy-lead {
+  font-size: 17px;
+  line-height: 1.66;
+  color: var(--m-white-warm);
+}
+
+#mits360-home-root .m-hero-copy-sub {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: var(--m-text-slate-light);
+}
+
+#mits360-home-root .m-hero-disciplines {
+  margin-top: 34px;
+  padding-top: 22px;
+  border-top: 1px solid var(--m-rule-dark);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+#mits360-home-root .m-disc-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--m-white-warm);
+}
+
+#mits360-home-root .m-disc-idx {
+  font-family: var(--m-font-mono);
+  font-size: 10.5px;
+  color: var(--m-blue-ice);
+  letter-spacing: 0.1em;
+}
+
+/* Right Column: Human Photo + Integrated Conceptual Chart Overlay */
+#mits360-home-root .m-hero-media {
+  position: relative;
+}
+
+#mits360-home-root .m-hero-photo-wrap {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--m-blue-rim);
+  background-color: var(--m-navy-card);
+  aspect-ratio: 16 / 10.5;
+  box-shadow: 0 20px 50px rgba(4, 12, 28, 0.55), 0 0 38px rgba(59, 130, 246, 0.18);
+}
+
+#mits360-home-root .m-hero-photo {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 22%;
+  filter: contrast(1.03) saturate(0.95);
+}
+
+#mits360-home-root .m-hero-photo-scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(9, 22, 43, 0.06) 0%, rgba(9, 22, 43, 0.62) 100%),
+    linear-gradient(90deg, rgba(9, 22, 43, 0.36) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+#mits360-home-root .m-hero-photo-cap {
+  position: absolute;
+  right: 16px;
+  top: 14px;
+  font-family: var(--m-font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--m-white);
+  background-color: rgba(9, 22, 43, 0.78);
+  border: 1px solid var(--m-blue-rim);
+  padding: 5px 10px;
+}
+
+/* Integrated Conceptual Curve Panel anchored cleanly below photo edge */
+#mits360-home-root .m-hero-chart-strip {
+  margin-top: 14px;
+  background: linear-gradient(135deg, rgba(13, 32, 63, 0.94) 0%, rgba(16, 40, 78, 0.94) 100%);
+  border: 1px solid var(--m-blue-rim);
+  border-left: 2px solid var(--m-blue-soft);
+  box-shadow: 0 12px 30px rgba(4, 12, 28, 0.35), 0 0 24px rgba(59, 130, 246, 0.10);
+  padding: 14px 18px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 180px;
+  gap: 18px;
+  align-items: center;
+}
+
+#mits360-home-root .m-chart-strip-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+#mits360-home-root .m-chart-strip-k {
+  font-family: var(--m-font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--m-blue-ice);
+}
+
+#mits360-home-root .m-chart-strip-v {
+  font-size: 13px;
+  color: var(--m-text-slate-light);
+  line-height: 1.45;
 }
 
 /* ==========================================================================
-   4. Footer Call-To-Action Banner
+   SECTION 02: RATIONALE + MARKET INTELLIGENCE CHART VISUALS
    ========================================================================== */
-#mits360-home-root .footer-cta-banner {
-  margin-top: 50px;
-  background: linear-gradient(135deg, rgba(18, 24, 36, 0.95) 0%, rgba(11, 14, 20, 0.98) 100%);
-  border: 1px solid var(--m360-border-medium);
-  border-radius: 16px;
-  padding: 44px 36px;
+#mits360-home-root .m-purpose-head {
+  max-width: 680px;
+  margin-bottom: 44px;
+}
+
+#mits360-home-root .m-editorial-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--m-rule-strong);
+  margin-bottom: 48px;
+}
+
+#mits360-home-root .m-split-col {
+  padding-top: 30px;
+}
+
+#mits360-home-root .m-split-col--left {
+  padding-right: 48px;
+}
+
+#mits360-home-root .m-split-col--right {
+  padding-left: 48px;
+  border-left: 1px solid var(--m-rule);
+}
+
+#mits360-home-root .m-col-kicker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--m-font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--m-text-muted-dark);
+  margin-bottom: 12px;
+}
+
+#mits360-home-root .m-col-kicker--teal {
+  color: var(--m-teal);
+}
+
+#mits360-home-root .m-col-title {
+  font-family: var(--m-font-display);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--m-text-navy);
+  margin-bottom: 12px;
+}
+
+#mits360-home-root .m-purpose-head {
+  max-width: 680px;
+  margin-bottom: 36px;
+}
+
+#mits360-home-root .m-editorial-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--m-rule-strong-light);
+  margin-bottom: 40px;
+}
+
+#mits360-home-root .m-split-col {
+  padding-top: 28px;
+}
+
+#mits360-home-root .m-split-col--left {
+  padding-right: 48px;
+}
+
+#mits360-home-root .m-split-col--right {
+  padding-left: 48px;
+  border-left: 1px solid var(--m-rule-light);
+}
+
+/* Conceptual Market Intelligence Visual Gallery */
+#mits360-home-root .m-mi-visuals {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+#mits360-home-root .m-chart-frame {
+  background: linear-gradient(155deg, #0A1A34 0%, #10284E 100%);
+  border: 1px solid rgba(59, 130, 246, 0.24);
+  box-shadow: 0 18px 42px rgba(10, 25, 49, 0.14), 0 0 28px rgba(59, 130, 246, 0.10);
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+#mits360-home-root .m-chart-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--m-rule-dark);
+}
+
+#mits360-home-root .m-chart-title {
+  font-family: var(--m-font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--m-white);
+}
+
+#mits360-home-root .m-chart-tag {
+  font-family: var(--m-font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--m-blue-ice);
+}
+
+#mits360-home-root .m-chart-foot {
+  font-size: 13px;
+  color: var(--m-text-slate-light);
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   SECTION 03: ECOSYSTEM VISUAL BANNER + CUSTOM INFOGRAPHIC
+   ========================================================================== */
+#mits360-home-root .m-arch-head {
+  max-width: 680px;
+  margin-bottom: 20px;
+}
+
+#mits360-home-root .m-eco-infographic {
+  background: linear-gradient(180deg, rgba(13, 32, 63, 0.88) 0%, rgba(9, 22, 43, 0.96) 100%);
+  border: 1px solid var(--m-blue-rim);
+  box-shadow: 0 24px 60px rgba(4, 12, 28, 0.45), 0 0 42px rgba(59, 130, 246, 0.16);
+  padding: 20px 24px 24px;
+}
+
+#mits360-home-root .m-eco-banner-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 21 / 7.5;
+  overflow: hidden;
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  background-color: #08152B;
+  margin-bottom: 12px;
+  box-shadow: 0 0 32px rgba(59, 130, 246, 0.14);
+}
+
+#mits360-home-root .m-eco-banner-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 48%;
+  filter: contrast(1.04) brightness(0.96);
+}
+
+#mits360-home-root .m-eco-banner-scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(8, 21, 43, 0.12) 0%, rgba(8, 21, 43, 0.72) 100%),
+    linear-gradient(90deg, rgba(8, 21, 43, 0.48) 0%, transparent 35%, rgba(8, 21, 43, 0.38) 100%);
+  pointer-events: none;
+}
+
+#mits360-home-root .m-eco-banner-meta {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+#mits360-home-root .m-eco-banner-label {
+  font-family: var(--m-font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--m-white);
+  background-color: rgba(8, 21, 43, 0.76);
+  border: 1px solid var(--m-blue-rim);
+  padding: 5px 12px;
+}
+
+#mits360-home-root .m-eco-banner-flow {
+  font-family: var(--m-font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--m-blue-ice);
+  text-transform: uppercase;
+}
+
+#mits360-home-root .m-eco-diagram-desktop {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1080 / 134;
+  margin: 0 0 12px 0;
+}
+
+#mits360-home-root .m-eco-bridge-line {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--m-blue-ice);
+  border-top: 1px solid var(--m-rule-dark);
+  padding-top: 14px;
+  margin-bottom: 16px;
+  opacity: 0.92;
+}
+
+#mits360-home-root .m-arch-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  padding-top: 2px;
+}
+
+#mits360-home-root .m-arch-stage {
+  padding: 4px 30px 4px 0;
+  border-right: 1px solid var(--m-rule-dark);
+}
+
+#mits360-home-root .m-arch-stage:not(:first-child) {
+  padding-left: 30px;
+}
+
+#mits360-home-root .m-arch-stage:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+#mits360-home-root .m-stage-kicker {
+  display: block;
+  font-family: var(--m-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: var(--m-blue-ice);
+  margin-bottom: 8px;
+}
+
+#mits360-home-root .m-stage-title {
+  font-family: var(--m-font-display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--m-white);
+  margin-bottom: 10px;
+}
+
+/* ==========================================================================
+   SECTION 04: SYSTEMATIC MARKET PHILOSOPHY – VISUAL STORYTELLING
+   ========================================================================== */
+#mits360-home-root .m-phil-head {
+  margin-bottom: 36px;
+}
+
+#mits360-home-root .m-phil-story {
+  border-top: 1px solid var(--m-rule-strong-light);
+}
+
+#mits360-home-root .m-phil-row {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1.15fr) 260px;
+  gap: 32px;
+  align-items: center;
+  padding: 28px 20px;
+  border-bottom: 1px solid var(--m-rule-light);
+  border-left: 2px solid transparent;
+  transition: background-color 0.25s ease, border-left-color 0.25s ease;
+}
+
+#mits360-home-root .m-phil-row:hover {
+  background-color: rgba(255, 255, 255, 0.78);
+  border-left-color: var(--m-blue);
+}
+
+#mits360-home-root .m-phil-badge {
   display: flex;
   flex-direction: column;
   align-items: center;
-  text-align: center;
-  gap: 20px;
+  gap: 10px;
+}
+
+#mits360-home-root .m-phil-num {
+  font-family: var(--m-font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--m-blue);
+}
+
+#mits360-home-root .m-phil-icon {
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(37, 99, 235, 0.22);
+  background-color: var(--m-white);
+  box-shadow: 0 6px 18px rgba(10, 25, 49, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--m-teal);
+}
+
+#mits360-home-root .m-phil-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#mits360-home-root .m-phil-title {
+  font-family: var(--m-font-display);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.28;
+  letter-spacing: -0.015em;
+  color: var(--m-text-navy);
+}
+
+#mits360-home-root .m-phil-desc {
+  font-size: 15.5px;
+  line-height: 1.66;
+  color: var(--m-text-slate-dark);
+  max-width: 54ch;
+}
+
+#mits360-home-root .m-phil-motif {
+  background: linear-gradient(155deg, #0A1A34 0%, #10284E 100%);
+  border: 1px solid rgba(59, 130, 246, 0.24);
+  box-shadow: 0 10px 24px rgba(10, 25, 49, 0.10);
+  padding: 12px 14px;
+}
+
+/* ==========================================================================
+   SECTION 05: WEALTH FOUNDATION – HUMAN LEARNING EXPERIENCE
+   ========================================================================== */
+#mits360-home-root .m-foundation-panel {
   position: relative;
-  overflow: hidden;
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  background:
+    radial-gradient(ellipse 55% 60% at 88% 20%, rgba(59, 130, 246, 0.16) 0%, transparent 70%),
+    linear-gradient(135deg, #091830 0%, #0F284E 54%, #0D354E 100%);
+  border: 1px solid var(--m-blue-rim);
+  border-top: 2px solid var(--m-blue-soft);
+  box-shadow: 0 24px 60px rgba(10, 25, 49, 0.18), 0 0 40px rgba(59, 130, 246, 0.15);
+  padding: 46px 48px;
 }
 
-#mits360-home-root .footer-cta-banner::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 30%;
-  right: 30%;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--m360-cyan), transparent);
+#mits360-home-root .m-foundation-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  gap: 48px;
+  align-items: center;
 }
 
-#mits360-home-root .footer-badge {
-  font-family: var(--m360-font-mono);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.2px;
-  color: var(--m360-green);
-  background: var(--m360-green-dark);
-  border: 1px solid var(--m360-border-green);
-  padding: 4px 12px;
-  border-radius: 20px;
+#mits360-home-root .m-foundation-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 }
 
-#mits360-home-root .footer-cta-heading {
-  font-family: var(--m360-font-display);
-  font-size: 32px;
-  font-weight: 800;
-  color: #ffffff;
-  letter-spacing: -0.5px;
-  max-width: 720px;
-  line-height: 1.25;
-}
-
-#mits360-home-root .footer-cta-subtext {
-  font-size: 14.5px;
-  color: var(--m360-text-secondary);
-  max-width: 620px;
-  line-height: 1.6;
-}
-
-#mits360-home-root .footer-btn-wrap {
+#mits360-home-root .m-foundation-h2-sub {
+  display: block;
+  color: #DBEAFE;
+  font-weight: 500;
   margin-top: 6px;
 }
 
-#mits360-home-root .footer-system-stamp {
-  margin-top: 14px;
-  padding-top: 18px;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
+#mits360-home-root .m-foundation-cta {
+  display: inline-flex;
   align-items: center;
-  font-family: var(--m360-font-mono);
-  font-size: 11px;
-  color: var(--m360-text-muted);
+  justify-content: center;
+  gap: 12px;
+  width: fit-content;
+  margin-top: 8px;
+  padding: 15px 26px;
+  background: linear-gradient(135deg, #0F766E 0%, #0D9488 100%);
+  border: 1px solid rgba(147, 197, 253, 0.45);
+  box-shadow: 0 8px 24px rgba(15, 118, 110, 0.30);
+  color: var(--m-white);
+  font-family: var(--m-font-display);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
 }
 
-#mits360-home-root .stamp-brand {
-  color: var(--m360-cyan);
-  font-weight: 700;
+#mits360-home-root .m-foundation-cta:hover,
+#mits360-home-root .m-foundation-cta:focus-visible {
+  background: linear-gradient(135deg, #1D4ED8 0%, #0F766E 100%);
+  box-shadow: 0 10px 28px rgba(59, 130, 246, 0.32);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+#mits360-home-root .m-foundation-cta svg {
+  transition: transform 0.25s ease;
+}
+
+#mits360-home-root .m-foundation-cta:hover svg {
+  transform: translateX(3px);
+}
+
+#mits360-home-root .m-foundation-media {
+  position: relative;
+  border: 1px solid var(--m-blue-rim);
+  background-color: var(--m-navy-deep);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  box-shadow: 0 16px 40px rgba(4, 12, 28, 0.45), 0 0 28px rgba(59, 130, 246, 0.14);
+}
+
+#mits360-home-root .m-foundation-photo {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 20%;
+  filter: contrast(1.02) saturate(0.95);
+}
+
+#mits360-home-root .m-foundation-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(9, 22, 43, 0.04) 52%, rgba(9, 22, 43, 0.56) 100%);
+  pointer-events: none;
 }
 
 /* ==========================================================================
-   5. Responsive Breakpoints & Mobile Optimization
+   STICKY CTA – FREE PRICE ACTION MASTERCLASS
    ========================================================================== */
-
-/* Tablet (Max 1024px) */
-@media (max-width: 1024px) {
-  #mits360-home-root .hero-section {
-    grid-template-columns: 1fr;
-    gap: 32px;
-  }
-  #mits360-home-root .ecosystem-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+#mits360-home-root .m-sticky-cta {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: 228px;
+  z-index: 9990;
+  background: linear-gradient(155deg, rgba(9, 22, 43, 0.96) 0%, rgba(14, 35, 68, 0.96) 100%);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--m-blue-rim);
+  border-top: 2px solid var(--m-blue-soft);
+  box-shadow: 0 18px 44px rgba(4, 12, 28, 0.50), 0 0 30px rgba(59, 130, 246, 0.22);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
-/* Mobile & Small Screens (Max 768px) */
-@media (max-width: 768px) {
-  #mits360-home-root {
-    padding: 16px 0 40px 0 !important;
-    border-radius: 0 !important;
+#mits360-home-root .m-sticky-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+#mits360-home-root .m-sticky-brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+#mits360-home-root .m-sticky-toggle {
+  background: none;
+  border: none;
+  color: var(--m-text-slate-light);
+  font-family: var(--m-font-mono);
+  font-size: 14px;
+  line-height: 1;
+  padding: 2px 4px;
+  cursor: pointer;
+  opacity: 0.72;
+  flex-shrink: 0;
+}
+
+#mits360-home-root .m-sticky-toggle:hover {
+  opacity: 1;
+  color: var(--m-white);
+}
+
+#mits360-home-root .m-sticky-cta.is-minimized {
+  width: auto;
+  padding: 8px 12px;
+  gap: 0;
+}
+
+#mits360-home-root .m-sticky-cta.is-minimized .m-sticky-head,
+#mits360-home-root .m-sticky-cta.is-minimized .m-sticky-desc {
+  display: none;
+}
+
+#mits360-home-root .m-sticky-cta.is-minimized .m-sticky-btn {
+  margin-top: 0;
+  padding: 8px 14px;
+}
+
+#mits360-home-root .m-sticky-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--m-teal-light);
+  box-shadow: 0 0 8px rgba(20, 184, 166, 0.65);
+  flex-shrink: 0;
+}
+
+#mits360-home-root .m-sticky-title {
+  font-family: var(--m-font-display);
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--m-white);
+}
+
+#mits360-home-root .m-sticky-desc {
+  font-size: 12.5px;
+  line-height: 1.48;
+  color: var(--m-text-slate-light);
+}
+
+#mits360-home-root .m-sticky-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 2px;
+  padding: 10px 14px;
+  background: linear-gradient(135deg, #0F766E 0%, #1D4ED8 100%);
+  border: 1px solid rgba(147, 197, 253, 0.45);
+  box-shadow: 0 6px 18px rgba(15, 118, 110, 0.28);
+  color: var(--m-white);
+  font-family: var(--m-font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+#mits360-home-root .m-sticky-btn:hover,
+#mits360-home-root .m-sticky-btn:focus-visible {
+  background: linear-gradient(135deg, #2563EB 0%, #0F766E 100%);
+  box-shadow: 0 8px 24px rgba(59, 130, 246, 0.36);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (Tablet & Mobile)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  #mits360-home-root .m-container,
+  #mits360-home-root .m-container--hero,
+  #mits360-home-root .m-container--ecosystem,
+  #mits360-home-root .m-container--foundation {
+    padding: 60px 28px;
   }
 
-  #mits360-home-root .home-inner-container {
-    padding: 0 16px;
+  #mits360-home-root .m-container--foundation {
+    padding-bottom: 112px;
   }
 
-  #mits360-home-root .hero-section {
-    padding: 20px 0 40px 0;
-    gap: 24px;
-  }
-
-  #mits360-home-root .hero-headline {
-    font-size: 30px;
-    line-height: 1.2;
-    letter-spacing: -0.5px;
-  }
-
-  #mits360-home-root .hero-subheadline {
-    font-size: 14px;
-  }
-
-  #mits360-home-root .hero-cta-group {
-    flex-direction: column;
-    align-items: stretch;
-    width: 100%;
-  }
-
-  #mits360-home-root .btn-primary-action {
-    justify-content: center;
-    width: 100%;
-  }
-
-  #mits360-home-root .hero-meta-tag {
-    justify-content: center;
-    width: 100%;
-  }
-
-  #mits360-home-root .pillars-grid {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-
-  #mits360-home-root .pillar-card {
-    padding: 18px;
-  }
-
-  #mits360-home-root .ecosystem-grid {
-    grid-template-columns: 1fr;
+  #mits360-home-root .m-sticky-cta {
+    left: 14px;
+    right: 14px;
+    bottom: max(12px, env(safe-area-inset-bottom, 0px));
+    width: auto;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 11px 16px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
     gap: 14px;
   }
 
-  #mits360-home-root .section-heading {
-    font-size: 24px;
+  #mits360-home-root .m-sticky-toggle,
+  #mits360-home-root .m-sticky-desc {
+    display: none;
   }
 
-  #mits360-home-root .footer-cta-banner {
-    padding: 28px 18px;
-    margin-top: 36px;
+  #mits360-home-root .m-sticky-btn {
+    width: auto;
+    flex-shrink: 0;
+    margin-top: 0;
+    min-height: 40px;
+    padding: 10px 18px;
+    white-space: nowrap;
   }
 
-  #mits360-home-root .footer-cta-heading {
-    font-size: 22px;
+  #mits360-home-root .m-hero-hybrid {
+    grid-template-columns: 1fr;
+    gap: 36px;
   }
 
-  #mits360-home-root .footer-system-stamp {
-    flex-direction: column;
-    gap: 8px;
-    text-align: center;
+  #mits360-home-root .m-split-col--left {
+    padding-right: 28px;
+  }
+
+  #mits360-home-root .m-split-col--right {
+    padding-left: 28px;
+  }
+
+  #mits360-home-root .m-phil-row {
+    grid-template-columns: 64px minmax(0, 1fr) 210px;
+    gap: 22px;
+    padding: 24px 14px;
+  }
+
+  #mits360-home-root .m-foundation-panel {
+    padding: 36px;
+  }
+
+  #mits360-home-root .m-foundation-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
   }
 }
 
-/* Extra Small Phones (Max 480px) */
+@media (max-width: 820px) {
+  #mits360-home-root .m-container,
+  #mits360-home-root .m-container--hero,
+  #mits360-home-root .m-container--ecosystem,
+  #mits360-home-root .m-container--foundation {
+    padding: 50px 22px;
+  }
+
+  #mits360-home-root .m-container--foundation {
+    padding-bottom: 108px;
+  }
+
+  #mits360-home-root .m-hero-masthead {
+    margin-bottom: 30px;
+  }
+
+  #mits360-home-root .m-hero-chart-strip {
+    grid-template-columns: 1fr;
+  }
+
+  #mits360-home-root .m-editorial-split,
+  #mits360-home-root .m-mi-visuals {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  #mits360-home-root .m-split-col {
+    padding: 24px 0 0 0;
+    border-left: none;
+  }
+
+  #mits360-home-root .m-split-col--right {
+    border-top: 1px solid var(--m-rule-light);
+  }
+
+  #mits360-home-root .m-eco-infographic {
+    padding: 20px;
+  }
+
+  #mits360-home-root .m-eco-banner-wrap {
+    aspect-ratio: 16 / 8.5;
+  }
+
+  #mits360-home-root .m-eco-diagram-desktop {
+    display: none;
+  }
+
+  #mits360-home-root .m-arch-grid {
+    grid-template-columns: 1fr;
+    border-top: none;
+    border-left: 1px solid var(--m-blue-rim);
+    padding-top: 0;
+    padding-left: 20px;
+    gap: 24px;
+  }
+
+  #mits360-home-root .m-arch-stage,
+  #mits360-home-root .m-arch-stage:not(:first-child) {
+    padding: 0;
+    border-right: none;
+  }
+
+  #mits360-home-root .m-phil-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 24px 12px;
+  }
+
+  #mits360-home-root .m-phil-badge {
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+
+  #mits360-home-root .m-phil-motif {
+    max-width: 280px;
+  }
+
+  #mits360-home-root .m-foundation-panel {
+    padding: 28px 20px;
+  }
+
+  #mits360-home-root .m-foundation-cta {
+    width: 100%;
+  }
+}
+
 @media (max-width: 480px) {
-  #mits360-home-root .hero-headline {
-    font-size: 26px;
+  #mits360-home-root .m-container,
+  #mits360-home-root .m-container--hero,
+  #mits360-home-root .m-container--ecosystem,
+  #mits360-home-root .m-container--foundation {
+    padding: 42px 20px;
   }
-  #mits360-home-root .mapp-headline-gold-box {
-    padding: 8px 12px;
+
+  #mits360-home-root .m-eco-banner-wrap {
+    aspect-ratio: 16 / 9.5;
   }
-  #mits360-home-root .mapp-hero-headline {
-    font-size: 17px;
+
+  #mits360-home-root .m-brand-wordmark {
+    font-size: 23px;
+  }
+
+  #mits360-home-root .m-hero-copy {
+    padding-left: 16px;
+  }
+
+  #mits360-home-root .m-hero-copy-lead {
+    font-size: 16px;
+  }
+
+  #mits360-home-root .m-chart-frame {
+    padding: 18px 16px;
+  }
+
+  #mits360-home-root .m-container--foundation {
+    padding-bottom: 104px;
+  }
+
+  #mits360-home-root .m-sticky-cta {
+    left: 10px;
+    right: 10px;
+    bottom: max(10px, env(safe-area-inset-bottom, 0px));
+    padding: 10px 12px;
+    gap: 10px;
+  }
+
+  #mits360-home-root .m-sticky-title {
+    font-size: 11px;
+    letter-spacing: 0.04em;
+  }
+
+  #mits360-home-root .m-sticky-btn {
+    font-size: 11px;
+    padding: 9px 14px;
+    min-height: 38px;
   }
 }
 </style>
 
-<!-- Home Landing Root Container (Full Bleed Viewport Breakout) -->
 <div id="mits360-home-root">
-  <div class="home-inner-container">
 
-  <!-- ======================================================================
-       1. Hero Section: Overview & Institutional Action
-       ====================================================================== -->
-  <header class="hero-section">
-    <div class="hero-content">
-      <div class="hero-badge-pill">
-        <span class="pulse-radar-dot" aria-hidden="true"></span>
-        <span>MITS 360 Platform Overview</span>
-      </div>
+  <!-- ========================================================================
+       SECTION 01 – HERO SECTION: HUMAN + BRAND IDENTITY
+       ======================================================================== -->
+  <section class="m-band m-band--hero" aria-label="MITS 360 Corporate Identity">
+    <div class="m-hero-grid-bg" aria-hidden="true"></div>
+    <div class="m-container m-container--hero">
 
-      <h1 class="hero-headline">
-        Structure. Data.<br>
-        <span class="gradient-accent">Quantitative Edge.</span>
-      </h1>
-
-      <p class="hero-subheadline">
-        An all-in-one ecosystem providing end-of-day market analytics, pattern scanners, institutional calculators, and educational resources.
-      </p>
-
-      <div class="hero-cta-group">
-        <a href="/nifty-view/" class="btn-primary-action" id="m360HeroPrimaryBtn">
-          <span>Explore Market Terminal</span>
-          <svg class="action-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="5" y1="12" x2="19" y2="12"></line>
-            <polyline points="12 5 19 12 12 19"></polyline>
+      <!-- Typographic MITS 360° Brand Treatment & Domain Identity -->
+      <div class="m-hero-masthead">
+        <div class="m-brand-lockup">
+          <svg class="m-brand-orbital" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <circle cx="20" cy="20" r="17.5" stroke="rgba(147,197,253,0.28)" stroke-width="1"/>
+            <path d="M20 2.5A17.5 17.5 0 1 1 4.2 27.6" stroke="#60A5FA" stroke-width="1.75" stroke-linecap="round"/>
+            <circle cx="20" cy="20" r="3.5" fill="#FFFFFF"/>
+            <line x1="20" y1="7" x2="20" y2="12" stroke="rgba(147,197,253,0.55)" stroke-width="1.2"/>
+            <line x1="28" y1="20" x2="33" y2="20" stroke="#14B8A6" stroke-width="1.2"/>
           </svg>
-        </a>
-
-        <div class="hero-meta-tag">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: var(--m360-green);">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-          </svg>
-          <span>Daily Automated EOD • Indian Equities</span>
+          <div>
+            <span class="m-brand-wordmark">MITS <span class="m-brand-wordmark-num">360&deg;</span></span>
+            <span class="m-brand-subline">Market Intelligence &bull; Systematic Research</span>
+          </div>
         </div>
-      </div>
-    </div>
 
-    <!-- Hero Right: Refactored Compact High-Impact MAPP Admission CTA Card -->
-    <div class="hero-mapp-cta-card" aria-label="MAPP Program Foundation Admission">
-      <div class="mapp-card-header">
-        <span class="mapp-zero-badge">ZERO-FEE INITIATIVE</span>
-        <span class="mapp-batch-tag">
-          <span class="pulse-radar-dot" aria-hidden="true"></span>
-          BATCH ADMISSION OPEN
-        </span>
-      </div>
-
-      <div class="mapp-card-body-block">
-        <div class="mapp-headline-gold-box">
-          <h2 class="mapp-hero-headline">India's First 40-Hour Pure Zero-Fee Live Market Program</h2>
-        </div>
-        <div class="mapp-sub-identity">MAPP &mdash; Market Analysis &amp; Price Action Program</div>
-        <p class="mapp-core-hook">
-          A rigorous 4-week live market training program engineered for serious learners. 100% Foundation-sponsored, zero tuition fees.
-        </p>
-      </div>
-
-      <div class="mapp-micro-strip">
-        <div class="mapp-micro-item">
-          <span class="micro-icon" aria-hidden="true">⚡</span>
-          <span>4-Week Live Intensive (40 Hours)</span>
-        </div>
-        <div class="mapp-micro-item">
-          <span class="micro-icon" aria-hidden="true">📊</span>
-          <span>Zero to Advanced: Technical Analysis, SMC, Swing &amp; Intraday</span>
-        </div>
-        <div class="mapp-micro-item">
-          <span class="micro-icon" aria-hidden="true">🎓</span>
-          <span>Zero Tuition Fees &bull; Foundation Backed</span>
+        <div class="m-hero-eyebrow">
+          INDIAN EQUITIES<span>|</span>QUANTITATIVE MARKET RESEARCH
         </div>
       </div>
 
-      <div class="mapp-card-action">
-        <a href="https://foundation.mits360.co.in/" target="_blank" rel="noopener noreferrer" class="mapp-pill-btn" id="m360MappHeroCtaBtn">
-          <span>Apply for MAPP Admission &rarr;</span>
-        </a>
-      </div>
+      <!-- Hybrid Editorial + Human Analyst Photography -->
+      <div class="m-hero-hybrid">
+        <div>
+          <h1 class="m-hero-h1">
+            Structured Market Intelligence.
+            <span class="m-hero-h1-sub">Built for Disciplined Market Participation.</span>
+          </h1>
 
-      <div class="mapp-card-footnote">
-        <span>Direct Screening Form &bull; foundation.mits360.co.in</span>
-      </div>
-    </div>
-  </header>
+          <div class="m-hero-copy">
+            <p class="m-hero-copy-lead">
+              MITS 360&deg; is an integrated market intelligence, systematic screening, and trading research ecosystem for Indian equities.
+            </p>
+            <p class="m-hero-copy-sub">
+              It brings together broader market context, quantitative discovery, and structured analytical frameworks to support disciplined market participation.
+            </p>
+          </div>
 
-  <!-- ======================================================================
-       2. Core Platform Features (The 4 Pillars)
-       ====================================================================== -->
-  <section class="section-container" aria-label="Core Platform Features">
-    <div class="section-header-block">
-      <div class="section-tag-badge">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
-          <polyline points="2 17 12 22 22 17"></polyline>
-          <polyline points="2 12 12 17 22 12"></polyline>
-        </svg>
-        <span>Methodology &amp; Infrastructure</span>
-      </div>
-      <h2 class="section-heading">The 4 Pillars of MITS 360</h2>
-      <p class="section-subtext">
-        Four integrated modules engineered to eliminate cognitive noise and replace emotional bias with systematic, rule-based execution.
-      </p>
-    </div>
+          <div class="m-hero-disciplines" aria-label="Core Disciplines">
+            <div class="m-disc-item">
+              <span class="m-disc-idx">01</span>
+              <span>Market Intelligence</span>
+            </div>
+            <div class="m-disc-item">
+              <span class="m-disc-idx">02</span>
+              <span>Systematic Screening</span>
+            </div>
+            <div class="m-disc-item">
+              <span class="m-disc-idx">03</span>
+              <span>Trading Research</span>
+            </div>
+          </div>
+        </div>
 
-    <div class="pillars-grid">
-      <!-- Feature 1: EOD Market Analytics & Intelligence -->
-      <article class="pillar-card">
-        <div class="pillar-card-header">
-          <div class="pillar-icon-box" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="18" y1="20" x2="18" y2="10"></line>
-              <line x1="12" y1="20" x2="12" y2="4"></line>
-              <line x1="6" y1="20" x2="6" y2="14"></line>
+        <div class="m-hero-media">
+          <div class="m-hero-photo-wrap">
+            <img
+              class="m-hero-photo"
+              src="https://cdn.jsdelivr.net/gh/ganistock-ops/Mits360-landing-hub@main/assets/images/hero-analyst-research.jpg"
+              data-raw-src="https://raw.githubusercontent.com/ganistock-ops/Mits360-landing-hub/main/assets/images/hero-analyst-research.jpg"
+              data-local-src="assets/images/hero-analyst-research.jpg"
+              alt="Indian equity market research analyst reviewing financial structure charts and quantitative displays"
+            >
+            <div class="m-hero-photo-scrim" aria-hidden="true"></div>
+            <span class="m-hero-photo-cap">Equity Research Desk</span>
+          </div>
+
+          <div class="m-hero-chart-strip" aria-hidden="true">
+            <div class="m-chart-strip-meta">
+              <span class="m-chart-strip-k">Conceptual Structure</span>
+              <span class="m-chart-strip-v">Macro breadth context aligned with quantitative equity discovery</span>
+            </div>
+            <svg viewBox="0 0 180 42" width="100%" height="42" fill="none">
+              <line x1="2" y1="32" x2="178" y2="32" stroke="rgba(147,197,253,0.18)" stroke-dasharray="3 3"/>
+              <path d="M 4 36 C 32 34, 52 24, 78 25 C 108 26, 134 10, 176 7" stroke="#60A5FA" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M 4 38 C 36 37, 68 31, 102 29 C 132 27, 154 20, 176 18" stroke="rgba(20,184,166,0.55)" stroke-width="1.2"/>
+              <circle cx="176" cy="7" r="2.5" fill="#FFFFFF"/>
             </svg>
           </div>
-          <span class="pillar-status-pill status-live">
-            <span class="pulse-radar-dot" style="width:6px;height:6px;"></span>
-            LIVE
-          </span>
         </div>
+      </div>
 
-        <h3 class="pillar-title">EOD Market Analytics &amp; Intelligence</h3>
-        <p class="pillar-desc">
-          End-of-Day market breadth overview, leading sector dynamics, performance tracking, and automated data updates.
-        </p>
-
-        <ul class="pillar-features-list">
-          <li class="pillar-feature-item">
-            <span class="feature-bullet">&gt;</span>
-            <span>Advance/Decline institutional participation ratio</span>
-          </li>
-          <li class="pillar-feature-item">
-            <span class="feature-bullet">&gt;</span>
-            <span>Sector rotation &amp; relative strength heatmap</span>
-          </li>
-          <li class="pillar-feature-item">
-            <span class="feature-bullet">&gt;</span>
-            <span>Automated NSE bhavcopy ingest at 16:00 IST</span>
-          </li>
-        </ul>
-      </article>
-
-      <!-- Feature 2: Advanced Market Scanners -->
-      <article class="pillar-card">
-        <div class="pillar-card-header">
-          <div class="pillar-icon-box" aria-hidden="true" style="color: var(--m360-cyan);">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"></circle>
-              <line x1="22" y1="12" x2="18" y2="12"></line>
-              <line x1="6" y1="12" x2="2" y2="12"></line>
-              <line x1="12" y1="6" x2="12" y2="2"></line>
-              <line x1="12" y1="22" x2="12" y2="18"></line>
-            </svg>
-          </div>
-          <span class="pillar-status-pill status-ecosystem">IN ECOSYSTEM</span>
-        </div>
-
-        <h3 class="pillar-title">Advanced Market Scanners</h3>
-        <p class="pillar-desc">
-          Rule-based stock filtering for high-probability setups, including Volatility Contraction Patterns (VCP), Alpha movers, and institutional Supply/Demand structures (Rally-Base-Rally / Drop-Base-Rally).
-        </p>
-
-        <ul class="pillar-features-list">
-          <li class="pillar-feature-item">
-            <span class="feature-bullet">&gt;</span>
-            <span>Volatility Contraction Pattern (VCP) detection</span>
-          </li>
-          <li class="pillar-feature-item">
-            <span class="feature-bullet">&gt;</span>
-            <span>Supply / Demand order block identification</span>
-          </li>
-          <li class="pillar-feature-item">
-            <span class="feature-bullet">&gt;</span>
-            <span>Alpha momentum &amp; compression breakouts</span>
-          </li>
-        </ul>
-      </article>
-
-      <!-- Feature 3: Professional Trading Calculators -->
-      <article class="pillar-card">
-        <div class="pillar-card-header">
-          <div class="pillar-icon-box" aria-hidden="true" style="color: var(--m360-amber);">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="4" y="2" width="16" height="20" rx="2"></rect>
-              <line x1="8" y1="6" x2="16" y2="6"></line>
-              <line x1="16" y1="14" x2="16" y2="18"></line>
-              <path d="M16 10h.01"></path>
-              <path d="M12 10h.01"></path>
-              <path d="M8 10h.01"></path>
-              <path d="M12 14h.01"></path>
-              <path d="M8 14h.01"></path>
-              <path d="M12 18h.01"></path>
-              <path d="M8 18h.01"></path>
-            </svg>
-          </div>
-          <span class="pillar-status-pill status-utilities">UTILITIES</span>
-        </div>
-
-        <h3 class="pillar-title">Professional Trading Calculators</h3>
-        <p class="pillar-desc">
-          Mathematical tools for capital protection, precise position sizing, risk-to-reward ratio analysis, and portfolio allocation.
-        </p>
-
-        <ul class="pillar-features-list">
-          <li class="pillar-feature-item">
-            <span class="feature-bullet">&gt;</span>
-            <span>Fixed-fractional capital risk sizing</span>
-          </li>
-          <li class="pillar-feature-item">
-            <span class="feature-bullet">&gt;</span>
-            <span>Asymmetric risk-to-reward (R:R) profiling</span>
-          </li>
-          <li class="pillar-feature-item">
-            <span class="feature-bullet">&gt;</span>
-            <span>Maximum portfolio drawdown defense bounds</span>
-          </li>
-        </ul>
-      </article>
-
-      <!-- Feature 4: Learning Hub & Digital Resources -->
-      <article class="pillar-card">
-        <div class="pillar-card-header">
-          <div class="pillar-icon-box" aria-hidden="true" style="color: var(--m360-purple);">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
-              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
-            </svg>
-          </div>
-          <span class="pillar-status-pill status-resources">RESOURCES</span>
-        </div>
-
-        <h3 class="pillar-title">Learning Hub &amp; Digital Resources</h3>
-        <p class="pillar-desc">
-          Structured trading guides, beginner-to-advanced playbooks, and educational digital assets to build rule-based trading discipline.
-        </p>
-
-        <ul class="pillar-features-list">
-          <li class="pillar-feature-item">
-            <span class="feature-bullet">&gt;</span>
-            <span>Quantitative playbook blueprints</span>
-          </li>
-          <li class="pillar-feature-item">
-            <span class="feature-bullet">&gt;</span>
-            <span>Institutional market structure teardowns</span>
-          </li>
-          <li class="pillar-feature-item">
-            <span class="feature-bullet">&gt;</span>
-            <span>Risk psychology and execution discipline</span>
-          </li>
-        </ul>
-      </article>
     </div>
   </section>
 
-  <!-- ======================================================================
-       3. Platform Ecosystem Overview Cards
-       ====================================================================== -->
-  <section class="section-container" style="border-bottom: none;" aria-label="Ecosystem Overview Cards">
-    <div class="section-header-block">
-      <div class="section-tag-badge">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="3" y="3" width="7" height="7"></rect>
-          <rect x="14" y="3" width="7" height="7"></rect>
-          <rect x="14" y="14" width="7" height="7"></rect>
-          <rect x="3" y="14" width="7" height="7"></rect>
-        </svg>
-        <span>Navigation Matrix</span>
+  <!-- ========================================================================
+       SECTION 02 – WHY THIS ECOSYSTEM EXISTS + MARKET INTELLIGENCE VISUALS
+       ======================================================================== -->
+  <section class="m-band m-band--secondary" aria-label="Why This Ecosystem Exists">
+    <div class="m-container">
+      <div class="m-purpose-head">
+        <div class="m-index-row">
+          <span class="m-index-code">01</span>
+          <span class="m-index-rule" aria-hidden="true"></span>
+          <span class="m-index-label">Ecosystem Rationale</span>
+        </div>
+        <h2 class="m-h2">Replacing Fragmentation With Cohesive Structure.</h2>
       </div>
-      <h2 class="section-heading">Platform Ecosystem</h2>
-      <p class="section-subtext">
-        Direct pathways to analytical intelligence, setup scanners, quantitative risk utilities, and comprehensive knowledge assets.
-      </p>
-    </div>
 
-    <div class="ecosystem-grid">
-      <!-- Card 1: Market Intelligence -->
-      <div class="eco-card">
-        <div class="eco-card-top">
-          <div class="eco-icon-wrap" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
-            </svg>
-          </div>
-          <h3 class="eco-card-title">Market Intelligence</h3>
-          <p class="eco-card-body">
-            Overview of EOD market breadth, sector dynamics, and stock-level telemetry to evaluate institutional trend health.
+      <div class="m-editorial-split">
+        <div class="m-split-col m-split-col--left">
+          <span class="m-col-kicker">The Structural Gap</span>
+          <h3 class="m-col-title">Information Without Market Context</h3>
+          <p class="m-body">
+            Market participants rarely lack data. Decisions deteriorate under fragmented tools, disconnected indicators, speculative commentary, and signals interpreted in isolation from broader market participation.
           </p>
         </div>
-        <div class="eco-card-action">
-          <a href="/nifty-view/" class="eco-link-btn" title="Open Market Intelligence Terminal">
-            <span>Open Terminal</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-          </a>
+
+        <div class="m-split-col m-split-col--right">
+          <span class="m-col-kicker m-col-kicker--teal">The MITS 360&deg; Approach</span>
+          <h3 class="m-col-title">One Cohesive Research Workflow</h3>
+          <p class="m-body">
+            MITS 360&deg; integrates market breadth, systematic screening, and structured execution perspectives inside one framework—grounding every equity decision in verifiable market structure.
+          </p>
         </div>
       </div>
 
-      <!-- Card 2: Scanner Suite -->
-      <div class="eco-card">
-        <div class="eco-card-top">
-          <div class="eco-icon-wrap" aria-hidden="true" style="color: var(--m360-cyan);">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-            </svg>
+      <!-- Market Intelligence Conceptual Chart Visuals (Non-Live Illustrations) -->
+      <div class="m-mi-visuals" aria-hidden="true">
+        <!-- Visual 1: Market Breadth & Sector Dispersion -->
+        <div class="m-chart-frame">
+          <div class="m-chart-head">
+            <span class="m-chart-title">Market Breadth &amp; Sector Dispersion</span>
+            <span class="m-chart-tag">Conceptual Model</span>
           </div>
-          <h3 class="eco-card-title">Scanner Suite</h3>
-          <p class="eco-card-body">
-            Advanced scanner concepts for structural setups, contraction screening, and institutional alpha detection.
-          </p>
-        </div>
-        <div class="eco-card-action">
-          <span class="eco-status-tag">
-            <span class="pulse-radar-dot" style="width:5px;height:5px;background:var(--m360-cyan);box-shadow:none;"></span>
-            In Ecosystem
-          </span>
-        </div>
-      </div>
+          <svg viewBox="0 0 460 140" width="100%" height="auto" fill="none">
+            <line x1="20" y1="115" x2="440" y2="115" stroke="rgba(147,197,253,0.18)" stroke-width="1"/>
+            <!-- Advancing vs Declining Participation Bars -->
+            <rect x="20" y="18" width="276" height="12" fill="#3B82F6"/>
+            <rect x="302" y="18" width="138" height="12" fill="rgba(148,163,184,0.26)"/>
+            <text x="20" y="12" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="8.5" letter-spacing="1">BROAD PARTICIPATION REGIME</text>
 
-      <!-- Card 3: Calculator Tools -->
-      <div class="eco-card">
-        <div class="eco-card-top">
-          <div class="eco-icon-wrap" aria-hidden="true" style="color: var(--m360-amber);">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="9"></circle>
-              <line x1="9" y1="9" x2="15" y2="15"></line>
-              <circle cx="9.5" cy="14.5" r="1.5" fill="currentColor"></circle>
-              <circle cx="14.5" cy="9.5" r="1.5" fill="currentColor"></circle>
-            </svg>
-          </div>
-          <h3 class="eco-card-title">Calculator Tools</h3>
-          <p class="eco-card-body">
-            Practical risk management and sizing calculators to systematically manage drawdown and capital exposure.
-          </p>
-        </div>
-        <div class="eco-card-action">
-          <span class="eco-status-tag">
-            <span class="pulse-radar-dot" style="width:5px;height:5px;background:var(--m360-amber);box-shadow:none;"></span>
-            Utilities Suite
-          </span>
-        </div>
-      </div>
+            <!-- Sector Relative Dispersion Columns -->
+            <rect x="24" y="64" width="38" height="51" fill="rgba(96,165,250,0.58)"/>
+            <rect x="82" y="50" width="38" height="65" fill="#60A5FA" fill-opacity="0.88"/>
+            <rect x="140" y="74" width="38" height="41" fill="rgba(20,184,166,0.68)"/>
+            <rect x="198" y="88" width="38" height="27" fill="rgba(148,163,184,0.32)"/>
+            <rect x="256" y="58" width="38" height="57" fill="rgba(96,165,250,0.62)"/>
+            <rect x="314" y="96" width="38" height="19" fill="rgba(148,163,184,0.24)"/>
+            <rect x="372" y="68" width="38" height="47" fill="rgba(20,184,166,0.58)"/>
 
-      <!-- Card 4: Trader's Knowledge Vault -->
-      <div class="eco-card">
-        <div class="eco-card-top">
-          <div class="eco-icon-wrap" aria-hidden="true" style="color: var(--m360-purple);">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="4" width="18" height="16" rx="2"></rect>
-              <line x1="7" y1="8" x2="17" y2="8"></line>
-              <line x1="7" y1="12" x2="17" y2="12"></line>
-              <line x1="7" y1="16" x2="13" y2="16"></line>
-            </svg>
-          </div>
-          <h3 class="eco-card-title">Trader's Knowledge Vault</h3>
-          <p class="eco-card-body">
-            Digital handbooks, systematic execution playbooks, and guided trading resources to cultivate institutional edge.
-          </p>
+            <line x1="20" y1="80" x2="440" y2="80" stroke="rgba(226,232,240,0.20)" stroke-dasharray="4 4"/>
+            <text x="24" y="131" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8">SEC A</text>
+            <text x="82" y="131" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8">SEC B</text>
+            <text x="140" y="131" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8">SEC C</text>
+            <text x="198" y="131" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8">SEC D</text>
+            <text x="256" y="131" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8">SEC E</text>
+            <text x="314" y="131" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8">SEC F</text>
+            <text x="372" y="131" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8">SEC G</text>
+          </svg>
+          <p class="m-chart-foot">Conceptual representation of constituent advance/decline balance and cross-sector participation alignment.</p>
         </div>
-        <div class="eco-card-action">
-          <span class="eco-status-tag">
-            <span class="pulse-radar-dot" style="width:5px;height:5px;background:var(--m360-purple);box-shadow:none;"></span>
-            Resources Hub
-          </span>
+
+        <!-- Visual 2: Conceptual Equity Curve & Regime Band -->
+        <div class="m-chart-frame">
+          <div class="m-chart-head">
+            <span class="m-chart-title">Conceptual Equity Curve &amp; Structural Baseline</span>
+            <span class="m-chart-tag">Conceptual Model</span>
+          </div>
+          <svg viewBox="0 0 460 140" width="100%" height="auto" fill="none">
+            <defs>
+              <linearGradient id="mEqShade" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.28"/>
+                <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <line x1="20" y1="30" x2="440" y2="30" stroke="rgba(147,197,253,0.10)"/>
+            <line x1="20" y1="72" x2="440" y2="72" stroke="rgba(147,197,253,0.10)"/>
+            <line x1="20" y1="115" x2="440" y2="115" stroke="rgba(147,197,253,0.20)"/>
+
+            <!-- Moving Regime Corridor -->
+            <path d="M 24 102 C 110 98, 175 86, 245 78 C 315 70, 380 56, 436 46" stroke="rgba(255,255,255,0.38)" stroke-width="1.2" stroke-dasharray="4 4"/>
+            <!-- Conceptual Equity Trajectory -->
+            <path d="M 24 106 L 78 92 L 116 98 L 172 74 L 214 82 L 268 54 L 312 62 L 372 34 L 436 22" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 24 106 L 78 92 L 116 98 L 172 74 L 214 82 L 268 54 L 312 62 L 372 34 L 436 22 L 436 115 L 24 115 Z" fill="url(#mEqShade)"/>
+
+            <circle cx="268" cy="54" r="3.5" fill="#FFFFFF"/>
+            <circle cx="436" cy="22" r="3.5" fill="#14B8A6"/>
+            <text x="24" y="131" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8" letter-spacing="0.8">REGIME CONTEXT</text>
+            <text x="234" y="131" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="8" letter-spacing="0.8">STRUCTURAL CONTINUATION</text>
+          </svg>
+          <p class="m-chart-foot">Conceptual framework tracking structural trend alignment against its rolling regime baseline.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ======================================================================
-       4. Footer Call-To-Action Banner
-       ====================================================================== -->
-  <footer class="footer-cta-banner">
-    <div class="footer-badge">INSTITUTIONAL MARKET PHILOSOPHY</div>
+  <!-- ========================================================================
+       SECTION 03 – ECOSYSTEM VISUAL BANNER + ARCHITECTURE INFOGRAPHIC
+       ======================================================================== -->
+  <section class="m-band m-band--primary" aria-label="The Integrated Ecosystem Architecture">
+    <div class="m-container m-container--ecosystem">
+      <div class="m-arch-head">
+        <div class="m-index-row">
+          <span class="m-index-code">02</span>
+          <span class="m-index-rule" aria-hidden="true"></span>
+          <span class="m-index-label">System Design</span>
+        </div>
+        <h2 class="m-h2">Three Connected Analytical Disciplines.</h2>
+      </div>
 
-    <h2 class="footer-cta-heading">
-      Built for Discarding Market Noise and Focusing on Structure.
-    </h2>
+      <div class="m-eco-infographic">
+        <!-- Wide Market Intelligence Research Visual Banner -->
+        <div class="m-eco-banner-wrap">
+          <img
+            class="m-eco-banner-img"
+            src="https://cdn.jsdelivr.net/gh/ganistock-ops/Mits360-landing-hub@main/assets/images/ecosystem-research-banner.jpg"
+            data-raw-src="https://raw.githubusercontent.com/ganistock-ops/Mits360-landing-hub/main/assets/images/ecosystem-research-banner.jpg"
+            data-local-src="assets/images/ecosystem-research-banner.jpg"
+            alt="Three glass financial research displays visualizing equity curves, sector dispersion, and market breadth in a midnight navy studio"
+          >
+          <div class="m-eco-banner-scrim" aria-hidden="true"></div>
+          <div class="m-eco-banner-meta" aria-hidden="true">
+            <span class="m-eco-banner-label">Integrated Quantitative Environment</span>
+            <span class="m-eco-banner-flow">Market Intelligence &rarr; MITS Smart Scanner &rarr; MITS Trade Edge</span>
+          </div>
+        </div>
 
-    <p class="footer-cta-subtext">
-      Trade what you see, not what you think. Replace speculative impulse with mathematical risk limits and end-of-day statistical breadth.
+        <!-- Custom Quantitative Pipeline Infographic (Desktop Wide SVG) -->
+        <svg class="m-eco-diagram-desktop" viewBox="0 0 1080 134" fill="none" role="img" aria-label="Ecosystem pipeline connecting Market Intelligence to MITS Smart Scanner to MITS Trade Edge">
+          <!-- Horizon Conduit Line -->
+          <line x1="175" y1="67" x2="905" y2="67" stroke="rgba(96,165,250,0.42)" stroke-width="1.6"/>
+
+          <!-- Stage 01 Module: Market Intelligence (Macro Lens) -->
+          <rect x="8" y="4" width="308" height="126" fill="#08152B" stroke="rgba(96,165,250,0.28)" stroke-width="1"/>
+          <rect x="8" y="4" width="308" height="3" fill="#3B82F6"/>
+          <text x="26" y="30" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.4">STAGE 01 // MACRO CONTEXT</text>
+          <text x="26" y="54" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="18" font-weight="600">Market Intelligence</text>
+          <!-- Mini Breadth Bar Visual -->
+          <rect x="26" y="74" width="166" height="8" fill="#60A5FA" fill-opacity="0.88"/>
+          <rect x="196" y="74" width="102" height="8" fill="rgba(226,232,240,0.24)"/>
+          <line x1="26" y1="102" x2="298" y2="102" stroke="rgba(147,197,253,0.14)"/>
+          <text x="26" y="116" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">BREADTH &bull; BENCHMARKS &bull; REGIME</text>
+
+          <!-- Connector Arrow 1 -> 2 -->
+          <circle cx="348" cy="67" r="14" fill="#0D2244" stroke="#60A5FA" stroke-width="1.4"/>
+          <path d="M343 67H353M349 63L353 67L349 71" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+          <!-- Stage 02 Module: MITS Smart Scanner (Universe Filter) -->
+          <rect x="386" y="4" width="308" height="126" fill="#08152B" stroke="rgba(96,165,250,0.44)" stroke-width="1.2"/>
+          <rect x="386" y="4" width="308" height="3" fill="#14B8A6"/>
+          <text x="404" y="30" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.4">STAGE 02 // QUANT DISCOVERY</text>
+          <text x="404" y="54" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="18" font-weight="600">MITS Smart Scanner</text>
+          <!-- Conceptual Filtering Funnel Visual -->
+          <path d="M404 72 H494 L478 86 H420 Z" fill="rgba(59,130,246,0.35)" stroke="#60A5FA" stroke-width="1.1"/>
+          <line x1="510" y1="76" x2="676" y2="76" stroke="rgba(226,232,240,0.30)" stroke-width="1.4"/>
+          <line x1="510" y1="84" x2="634" y2="84" stroke="#14B8A6" stroke-width="1.6"/>
+          <line x1="404" y1="102" x2="676" y2="102" stroke="rgba(147,197,253,0.14)"/>
+          <text x="404" y="116" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">STRUCTURE &bull; MOMENTUM &bull; FILTER</text>
+
+          <!-- Connector Arrow 2 -> 3 -->
+          <circle cx="732" cy="67" r="14" fill="#0D2244" stroke="#60A5FA" stroke-width="1.4"/>
+          <path d="M727 67H737M733 63L737 67L733 71" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+          <!-- Stage 03 Module: MITS Trade Edge (Execution Framework) -->
+          <rect x="764" y="4" width="308" height="126" fill="#08152B" stroke="rgba(96,165,250,0.28)" stroke-width="1"/>
+          <rect x="764" y="4" width="308" height="3" fill="#3B82F6"/>
+          <text x="782" y="30" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.4">STAGE 03 // EXECUTION FRAME</text>
+          <text x="782" y="54" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="18" font-weight="600">MITS Trade Edge</text>
+          <!-- Conceptual Boundary Range Visual -->
+          <line x1="782" y1="71" x2="1054" y2="71" stroke="rgba(96,165,250,0.52)" stroke-dasharray="3 3"/>
+          <path d="M782 86 L856 79 L924 83 L996 70 L1054 66" stroke="#FFFFFF" stroke-width="1.6"/>
+          <line x1="782" y1="102" x2="1054" y2="102" stroke="rgba(147,197,253,0.14)"/>
+          <text x="782" y="116" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">LEVELS &bull; RISK BOUNDS &bull; EXECUTION</text>
+        </svg>
+
+        <p class="m-eco-bridge-line">
+          Each analytical stage builds sequentially on the previous layer&mdash;moving from macro breadth into structured equity screening and defined execution boundaries.
+        </p>
+
+        <div class="m-arch-grid">
+          <div class="m-arch-stage">
+            <span class="m-stage-kicker">01 // MARKET CONTEXT</span>
+            <h3 class="m-stage-title">Market Intelligence</h3>
+            <p class="m-body">
+              Establishes overall market health, participation breadth, and benchmark context before analysing individual stocks.
+            </p>
+          </div>
+
+          <div class="m-arch-stage">
+            <span class="m-stage-kicker">02 // SYSTEMATIC DISCOVERY</span>
+            <h3 class="m-stage-title">MITS Smart Scanner</h3>
+            <p class="m-body">
+              Filters the equity universe through systematic structural and momentum criteria aligned with broader market context.
+            </p>
+          </div>
+
+          <div class="m-arch-stage">
+            <span class="m-stage-kicker">03 // DECISION BOUNDARIES</span>
+            <h3 class="m-stage-title">MITS Trade Edge</h3>
+            <p class="m-body">
+              Provides structured analytical perspectives and decision-support boundaries for disciplined market analysis and execution.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 04 – SYSTEMATIC MARKET PHILOSOPHY (VISUAL STORYTELLING)
+       ======================================================================== -->
+  <section class="m-band m-band--philosophy" aria-label="Systematic Market Philosophy">
+    <div class="m-container">
+      <div class="m-phil-head">
+        <div class="m-index-row">
+          <span class="m-index-code">03</span>
+          <span class="m-index-rule" aria-hidden="true"></span>
+          <span class="m-index-label">Systematic Market Philosophy</span>
+        </div>
+        <h2 class="m-h2">Principles Guiding Quantitative Discipline.</h2>
+      </div>
+
+      <div class="m-phil-story">
+        <!-- Principle 01 -->
+        <div class="m-phil-row">
+          <div class="m-phil-badge">
+            <span class="m-phil-num">01</span>
+            <span class="m-phil-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="3.5"/>
+              </svg>
+            </span>
+          </div>
+          <div class="m-phil-content">
+            <h3 class="m-phil-title">Context Precedes Selection</h3>
+            <p class="m-phil-desc">
+              Individual setups are evaluated within broader index and market breadth regimes.
+            </p>
+          </div>
+          <div class="m-phil-motif" aria-hidden="true">
+            <svg viewBox="0 0 230 52" width="100%" height="auto" fill="none">
+              <rect x="6" y="6" width="218" height="40" stroke="rgba(147,197,253,0.22)" stroke-dasharray="3 3"/>
+              <path d="M 14 36 Q 82 14, 152 24 T 216 14" stroke="#60A5FA" stroke-width="1.7"/>
+              <circle cx="164" cy="22" r="4" fill="#14B8A6"/>
+              <text x="14" y="18" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="7.5">REGIME ENVELOPE</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Principle 02 -->
+        <div class="m-phil-row">
+          <div class="m-phil-badge">
+            <span class="m-phil-num">02</span>
+            <span class="m-phil-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+                <line x1="4" y1="7" x2="20" y2="7"/>
+                <line x1="4" y1="12" x2="15" y2="12"/>
+                <line x1="4" y1="17" x2="18" y2="17"/>
+              </svg>
+            </span>
+          </div>
+          <div class="m-phil-content">
+            <h3 class="m-phil-title">Rules Over Impulse</h3>
+            <p class="m-phil-desc">
+              Repeatable quantitative structure replaces subjective market noise.
+            </p>
+          </div>
+          <div class="m-phil-motif" aria-hidden="true">
+            <svg viewBox="0 0 230 52" width="100%" height="auto" fill="none">
+              <line x1="12" y1="26" x2="218" y2="26" stroke="rgba(147,197,253,0.45)" stroke-dasharray="3 3"/>
+              <path d="M 14 40 L 64 38 L 92 26 L 142 26 L 172 13 L 216 13" stroke="#60A5FA" stroke-width="1.8"/>
+              <circle cx="92" cy="26" r="3" fill="#FFFFFF"/>
+              <circle cx="172" cy="13" r="3" fill="#14B8A6"/>
+              <text x="14" y="16" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="7.5">RULE THRESHOLD</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Principle 03 -->
+        <div class="m-phil-row">
+          <div class="m-phil-badge">
+            <span class="m-phil-num">03</span>
+            <span class="m-phil-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+                <line x1="8" y1="5" x2="8" y2="19"/>
+                <rect x="6" y="8" width="4" height="7" fill="currentColor" fill-opacity="0.25"/>
+                <line x1="16" y1="4" x2="16" y2="18"/>
+                <rect x="14" y="7" width="4" height="6" fill="currentColor" fill-opacity="0.45"/>
+              </svg>
+            </span>
+          </div>
+          <div class="m-phil-content">
+            <h3 class="m-phil-title">Objectivity Through End-of-Day Discipline</h3>
+            <p class="m-phil-desc">
+              Decisions are anchored in verified market behaviour rather than speculative prediction.
+            </p>
+          </div>
+          <div class="m-phil-motif" aria-hidden="true">
+            <svg viewBox="0 0 230 52" width="100%" height="auto" fill="none">
+              <line x1="12" y1="42" x2="218" y2="42" stroke="rgba(147,197,253,0.22)"/>
+              <line x1="42" y1="18" x2="42" y2="38" stroke="#94A3B8"/><rect x="37" y="23" width="10" height="10" fill="rgba(148,163,184,0.38)"/>
+              <line x1="84" y1="15" x2="84" y2="36" stroke="#60A5FA"/><rect x="79" y="19" width="10" height="11" fill="#3B82F6"/>
+              <line x1="126" y1="12" x2="126" y2="34" stroke="#60A5FA"/><rect x="121" y="16" width="10" height="12" fill="#60A5FA" fill-opacity="0.78"/>
+              <line x1="168" y1="9" x2="168" y2="30" stroke="#FFFFFF"/><rect x="163" y="12" width="10" height="12" fill="#14B8A6"/>
+              <text x="14" y="13" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="7.5">VERIFIED EOD CLOSE</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Principle 04 -->
+        <div class="m-phil-row">
+          <div class="m-phil-badge">
+            <span class="m-phil-num">04</span>
+            <span class="m-phil-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+                <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/>
+              </svg>
+            </span>
+          </div>
+          <div class="m-phil-content">
+            <h3 class="m-phil-title">Defined Risk &amp; Invalidation</h3>
+            <p class="m-phil-desc">
+              Every analytical framework begins with understanding where a thesis ceases to remain valid.
+            </p>
+          </div>
+          <div class="m-phil-motif" aria-hidden="true">
+            <svg viewBox="0 0 230 52" width="100%" height="auto" fill="none">
+              <rect x="14" y="8" width="202" height="24" fill="rgba(59,130,246,0.14)"/>
+              <line x1="14" y1="32" x2="216" y2="32" stroke="#60A5FA" stroke-width="1.4" stroke-dasharray="4 3"/>
+              <path d="M 22 29 L 82 22 L 138 25 L 208 11" stroke="#FFFFFF" stroke-width="1.6"/>
+              <text x="16" y="45" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="7.5">INVALIDATION BOUND</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 05 – WEALTH FOUNDATION: HUMAN LEARNING EXPERIENCE
+       ======================================================================== -->
+  <section class="m-band m-band--foundation" aria-label="MITS 360 Wealth Foundation">
+    <div class="m-container m-container--foundation">
+      <div class="m-foundation-panel">
+        <div class="m-foundation-grid">
+
+          <div class="m-foundation-copy">
+            <div class="m-index-row" style="margin-bottom:6px;">
+              <span class="m-index-code">04</span>
+              <span class="m-index-rule" aria-hidden="true"></span>
+              <span class="m-index-label">MITS 360&deg; Wealth Foundation</span>
+            </div>
+
+            <h2 class="m-h2">
+              Structured Market Education.
+              <span class="m-foundation-h2-sub">Without a Training Fee.</span>
+            </h2>
+
+            <p class="m-body">
+              MITS 360&deg; Wealth Foundation is the organisation's educational commitment to making structured, professional-standard market education accessible without charging any training fee.
+            </p>
+
+            <p class="m-body">
+              Rooted in disciplined learning, independent analytical thinking, and responsible market participation, the Foundation exists so serious learners build enduring market competence free of commercial barriers.
+            </p>
+
+            <a href="https://foundation.mits360.co.in/" class="m-foundation-cta">
+              <span>Explore MITS 360&deg; Wealth Foundation</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <div class="m-foundation-media">
+            <img
+              class="m-foundation-photo"
+              src="https://cdn.jsdelivr.net/gh/ganistock-ops/Mits360-landing-hub@main/assets/images/wealth-foundation-session.jpg"
+              data-raw-src="https://raw.githubusercontent.com/ganistock-ops/Mits360-landing-hub/main/assets/images/wealth-foundation-session.jpg"
+              data-local-src="assets/images/wealth-foundation-session.jpg"
+              alt="Financial market educator guiding adult learners with structured financial chart analysis in a learning session"
+            >
+            <div class="m-foundation-scrim" aria-hidden="true"></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating / Mobile Sticky CTA: Free Price Action Masterclass -->
+  <aside class="m-sticky-cta" id="m360StickyCta" aria-label="Free Price Action Masterclass">
+    <div class="m-sticky-head">
+      <div class="m-sticky-brand">
+        <span class="m-sticky-dot" aria-hidden="true"></span>
+        <span class="m-sticky-title">FREE PRICE ACTION MASTERCLASS</span>
+      </div>
+      <button type="button" class="m-sticky-toggle" id="m360StickyToggle" aria-label="Minimize masterclass banner" title="Minimize">&times;</button>
+    </div>
+    <p class="m-sticky-desc">
+      Build a strong foundation in Price Action through structured learning.
     </p>
+    <a href="https://foundation.mits360.co.in/" class="m-sticky-btn">
+      <span>APPLY FOR FREE</span>
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="5" y1="12" x2="19" y2="12"></line>
+        <polyline points="12 5 19 12 12 19"></polyline>
+      </svg>
+    </a>
+  </aside>
 
-    <div class="footer-btn-wrap">
-      <a href="/nifty-view/" class="btn-primary-action" id="m360FooterCtaBtn">
-        <span>Access Market Intelligence</span>
-        <svg class="action-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
-        </svg>
-      </a>
-    </div>
+</div>
 
-    <div class="footer-system-stamp">
-      <div>
-        <span class="stamp-brand">MITS 360</span> &bull; Indian Equities Market Intelligence Ecosystem
-      </div>
-      <div>
-        <span>mits360.co.in</span> &bull; <span>Automated EOD Pipeline</span>
-      </div>
-    </div>
-  </footer>
-  </div><!-- /.home-inner-container -->
-</div><!-- /#mits360-home-root -->
+<script>
+(function () {
+  var root = document.getElementById('mits360-home-root');
+  if (!root) return;
+
+  // Dual-environment image loader: uses local relative assets in local preview,
+  // and jsDelivr CDN -> GitHub Raw fallback when embedded in WordPress.
+  var isLocal = location.protocol === 'file:' ||
+    location.hostname === 'localhost' ||
+    location.hostname === '127.0.0.1';
+
+  var imgs = root.querySelectorAll('img[data-local-src]');
+  for (var i = 0; i < imgs.length; i++) {
+    (function (img) {
+      var localSrc = img.getAttribute('data-local-src');
+      var rawSrc = img.getAttribute('data-raw-src');
+      if (isLocal && localSrc) {
+        img.src = localSrc;
+        return;
+      }
+      img.addEventListener('error', function onImgErr() {
+        var step = img.getAttribute('data-fallback-step') || '0';
+        if (step === '0' && rawSrc) {
+          img.setAttribute('data-fallback-step', '1');
+          img.src = rawSrc;
+        } else if (step === '1' && localSrc) {
+          img.setAttribute('data-fallback-step', '2');
+          img.src = localSrc;
+        } else {
+          img.removeEventListener('error', onImgErr);
+        }
+      });
+    })(imgs[i]);
+  }
+
+  // Optional desktop minimize for Floating CTA so underlying visuals stay unobstructed
+  var sticky = document.getElementById('m360StickyCta');
+  var toggle = document.getElementById('m360StickyToggle');
+  if (sticky && toggle) {
+    toggle.addEventListener('click', function () {
+      sticky.classList.add('is-minimized');
+    });
+  }
+})();
+</script>
