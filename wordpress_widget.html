@@ -10,38 +10,46 @@
 
 <style>
 /* Host page overflow safeguard for WordPress / Elementor */
-html, body {
+html:has(#mits360-terminal-root),
+body:has(#mits360-terminal-root) {
   overflow-x: hidden;
 }
 
+@media (max-width: 639px) {
+  body:has(#mits360-terminal-root) .elementor-widget-html > .elementor-widget-container {
+    padding-left: 4px !important;
+    padding-right: 4px !important;
+  }
+}
+
 #mits360-terminal-root {
-  --m-bg-void: #05080f;
-  --m-bg-surface: #0b111e;
+  --m-bg-void: #060a12;
+  --m-bg-surface: #0b1220;
   --m-bg-card: #0f172a;
-  --m-bg-card-alt: rgba(15, 23, 42, 0.85);
+  --m-bg-card-alt: rgba(15, 23, 42, 0.88);
   --m-bg-elevated: #162238;
 
   --m-border: rgba(148, 163, 184, 0.14);
-  --m-border-strong: rgba(56, 189, 248, 0.28);
+  --m-border-strong: rgba(56, 189, 248, 0.24);
 
-  --m-green: #00e676;
-  --m-green-soft: rgba(0, 230, 118, 0.12);
-  --m-green-border: rgba(0, 230, 118, 0.32);
+  --m-green: #10b981;
+  --m-green-soft: rgba(16, 185, 129, 0.12);
+  --m-green-border: rgba(16, 185, 129, 0.32);
 
-  --m-red: #ff4d6d;
-  --m-red-soft: rgba(255, 77, 109, 0.12);
-  --m-red-border: rgba(255, 77, 109, 0.32);
+  --m-red: #f43f5e;
+  --m-red-soft: rgba(244, 63, 94, 0.12);
+  --m-red-border: rgba(244, 63, 94, 0.32);
 
-  --m-cyan: #00d4ff;
-  --m-cyan-soft: rgba(0, 212, 255, 0.12);
-  --m-cyan-border: rgba(0, 212, 255, 0.32);
+  --m-cyan: #22d3ee;
+  --m-cyan-soft: rgba(34, 211, 238, 0.10);
+  --m-cyan-border: rgba(34, 211, 238, 0.26);
 
   --m-amber: #f59e0b;
   --m-amber-soft: rgba(245, 158, 11, 0.12);
 
   --m-text-1: #f8fafc;
-  --m-text-2: #94a3b8;
-  --m-text-3: #64748b;
+  --m-text-2: #cbd5e1;
+  --m-text-3: #94a3b8;
 
   --m-font-display: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --m-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -53,16 +61,15 @@ html, body {
   max-width: 100%;
   box-sizing: border-box;
   background:
-    radial-gradient(circle at 12% 4%, rgba(0, 212, 255, 0.08) 0%, transparent 38%),
-    radial-gradient(circle at 88% 12%, rgba(0, 230, 118, 0.05) 0%, transparent 40%),
-    linear-gradient(180deg, #05080f 0%, #070b14 100%);
+    radial-gradient(circle at 12% 4%, rgba(34, 211, 238, 0.05) 0%, transparent 40%),
+    linear-gradient(180deg, #060a12 0%, #09101d 100%);
   color: var(--m-text-1);
   font-family: var(--m-font-body);
   font-size: 14px;
   line-height: 1.5;
-  padding: 20px 16px 48px 16px;
+  padding: 16px 16px 40px 16px;
   overflow-x: hidden;
-  border-radius: 14px;
+  border-radius: 12px;
   border: 1px solid var(--m-border);
 }
 
@@ -93,11 +100,11 @@ html, body {
 }
 
 #mits360-terminal-root .m-container {
-  max-width: 1440px;
+  max-width: 1380px;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 18px;
 }
 
 #mits360-terminal-root .font-mono {
@@ -111,35 +118,34 @@ html, body {
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 16px;
-  padding-bottom: 18px;
+  gap: 12px;
+  padding-bottom: 14px;
   border-bottom: 1px solid var(--m-border);
 }
 
 #mits360-terminal-root .m-brand-wrap {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
 }
 
 #mits360-terminal-root .m-brand-mark {
-  width: 44px;
-  height: 44px;
-  border-radius: 11px;
-  background: linear-gradient(135deg, rgba(0, 212, 255, 0.18), rgba(0, 230, 118, 0.12));
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(15, 118, 110, 0.14);
   border: 1px solid var(--m-cyan-border);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  box-shadow: 0 0 20px rgba(0, 212, 255, 0.14);
 }
 
 #mits360-terminal-root .m-brand-title {
   font-family: var(--m-font-display);
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 800;
-  letter-spacing: -0.4px;
+  letter-spacing: -0.3px;
   color: #ffffff;
   display: flex;
   flex-wrap: wrap;
@@ -151,9 +157,9 @@ html, body {
   font-family: var(--m-font-mono);
   font-size: 10px;
   font-weight: 700;
-  letter-spacing: 1px;
+  letter-spacing: 0.9px;
   text-transform: uppercase;
-  padding: 3px 8px;
+  padding: 2px 7px;
   border-radius: 5px;
   background: var(--m-cyan-soft);
   color: var(--m-cyan);
@@ -161,26 +167,26 @@ html, body {
 }
 
 #mits360-terminal-root .m-brand-sub {
-  font-size: 12.5px;
-  color: var(--m-text-2);
+  font-size: 12px;
+  color: var(--m-text-3);
   margin-top: 2px;
 }
 
 #mits360-terminal-root .m-telemetry-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
   align-items: center;
 }
 
 #mits360-terminal-root .m-meta-pill {
   font-family: var(--m-font-mono);
-  font-size: 11.5px;
+  font-size: 11px;
   color: var(--m-text-2);
-  background: rgba(15, 23, 42, 0.9);
+  background: rgba(15, 23, 42, 0.85);
   border: 1px solid var(--m-border);
-  padding: 6px 12px;
-  border-radius: 8px;
+  padding: 5px 10px;
+  border-radius: 7px;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -192,19 +198,96 @@ html, body {
 }
 
 #mits360-terminal-root .m-status-dot {
-  width: 7px;
-  height: 7px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
   background: var(--m-cyan);
-  box-shadow: 0 0 8px var(--m-cyan);
+  flex-shrink: 0;
 }
 
-/* --- Section Quick Nav --- */
+/* --- Compact Market Pulse Summary Strip --- */
+#mits360-terminal-root .m-pulse-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+#mits360-terminal-root .m-pulse-chip {
+  background: rgba(11, 18, 32, 0.9);
+  border: 1px solid var(--m-border);
+  border-radius: 9px;
+  padding: 9px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+#mits360-terminal-root .m-pulse-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+#mits360-terminal-root .m-pulse-lbl {
+  font-family: var(--m-font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--m-text-3);
+}
+
+#mits360-terminal-root .m-pulse-val {
+  font-family: var(--m-font-mono);
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+/* --- Segmented Workspace Navigation --- */
+#mits360-terminal-root .m-nav-shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-bottom: 1px solid var(--m-border);
+  padding-bottom: 10px;
+}
+
+#mits360-terminal-root .m-nav-scroll-wrap {
+  position: relative;
+}
+
+#mits360-terminal-root .m-nav-scroll-wrap::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 28px;
+  background: linear-gradient(90deg, transparent 0%, #070d18 92%);
+  pointer-events: none;
+  display: none;
+}
+
+#mits360-terminal-root .m-nav-hint {
+  display: none;
+  font-family: var(--m-font-mono);
+  font-size: 10px;
+  color: var(--m-text-3);
+  justify-content: flex-end;
+  padding-right: 2px;
+}
+
 #mits360-terminal-root .m-nav-strip {
   display: flex;
-  gap: 8px;
-  overflow-x: auto;
-  padding: 4px 0;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 2px 0;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
@@ -219,26 +302,35 @@ html, body {
   font-size: 11.5px;
   font-weight: 600;
   color: var(--m-text-2);
-  background: rgba(15, 23, 42, 0.75);
+  background: rgba(15, 23, 42, 0.72);
   border: 1px solid var(--m-border);
-  padding: 7px 13px;
+  padding: 8px 13px;
   border-radius: 8px;
   transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
 }
 
-#mits360-terminal-root .m-nav-pill:hover,
+#mits360-terminal-root .m-nav-pill:hover {
+  color: #ffffff;
+  border-color: var(--m-border-strong);
+  background: rgba(22, 34, 56, 0.9);
+}
+
 #mits360-terminal-root .m-nav-pill.active {
   color: #ffffff;
-  background: rgba(0, 212, 255, 0.12);
+  background: rgba(15, 118, 110, 0.24);
   border-color: var(--m-cyan-border);
 }
 
-/* --- Section Headings --- */
+/* --- Segmented Workspace Sections (Only active section shown) --- */
 #mits360-terminal-root .m-section {
-  display: flex;
+  display: none;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
   scroll-margin-top: 20px;
+}
+
+#mits360-terminal-root .m-section.is-active {
+  display: flex;
 }
 
 #mits360-terminal-root .m-section-head {
@@ -467,12 +559,50 @@ html, body {
 
 #mits360-terminal-root .m-index-mini-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  grid-template-columns: 1fr;
   gap: 10px;
 }
 
+@media (min-width: 560px) {
+  #mits360-terminal-root .m-index-mini-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  #mits360-terminal-root .m-index-mini-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Balanced 5-panel Volume Bento Grid (2 top + 3 bottom on desktop, zero orphan slots) */
+#mits360-terminal-root .m-grid-volume {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 640px) {
+  #mits360-terminal-root .m-grid-volume {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  #mits360-terminal-root .m-grid-volume {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  #mits360-terminal-root .m-grid-volume > .m-card:nth-child(1),
+  #mits360-terminal-root .m-grid-volume > .m-card:nth-child(2) {
+    grid-column: span 3;
+  }
+  #mits360-terminal-root .m-grid-volume > .m-card:nth-child(n + 3) {
+    grid-column: span 2;
+  }
+}
+
 #mits360-terminal-root .m-index-mini-card {
-  background: rgba(11, 17, 30, 0.8);
+  background: rgba(11, 17, 30, 0.85);
   border: 1px solid var(--m-border);
   border-radius: 10px;
   padding: 12px 14px;
@@ -481,14 +611,33 @@ html, body {
   gap: 6px;
 }
 
-/* --- Tables (Scrollable on Mobile) --- */
+/* --- Tables (Astra Border Isolation + Mobile Sticky First Column) --- */
+#mits360-terminal-root .m-table-swipe-hint {
+  display: none;
+  font-family: var(--m-font-mono);
+  font-size: 10.5px;
+  color: var(--m-text-3);
+  margin-bottom: 6px;
+  justify-content: flex-end;
+}
+
 #mits360-terminal-root .m-table-wrap {
   width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   border: 1px solid var(--m-border);
   border-radius: 10px;
-  background: rgba(8, 13, 24, 0.75);
+  background: rgba(8, 13, 24, 0.88);
+}
+
+#mits360-terminal-root table.m-table,
+#mits360-terminal-root table.m-table thead,
+#mits360-terminal-root table.m-table tbody,
+#mits360-terminal-root table.m-table tr,
+#mits360-terminal-root table.m-table th,
+#mits360-terminal-root table.m-table td {
+  border: 0 !important;
+  background-image: none !important;
 }
 
 #mits360-terminal-root table.m-table {
@@ -497,6 +646,7 @@ html, body {
   text-align: left;
   font-size: 12.5px;
   white-space: nowrap;
+  background: transparent !important;
 }
 
 #mits360-terminal-root table.m-table th {
@@ -507,23 +657,43 @@ html, body {
   text-transform: uppercase;
   letter-spacing: 0.5px;
   color: var(--m-text-3);
-  background: rgba(15, 23, 42, 0.9);
-  border-bottom: 1px solid var(--m-border);
+  background: #0d1628 !important;
+  border-bottom: 1px solid var(--m-border) !important;
 }
 
 #mits360-terminal-root table.m-table td {
   padding: 9px 12px;
-  border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.09) !important;
   font-family: var(--m-font-mono);
+  font-variant-numeric: tabular-nums;
   color: var(--m-text-1);
+  background: transparent !important;
+}
+
+#mits360-terminal-root table.m-table tbody tr:hover td {
+  background: rgba(22, 34, 56, 0.45) !important;
 }
 
 #mits360-terminal-root table.m-table tr:last-child td {
-  border-bottom: none;
+  border-bottom: 0 !important;
 }
 
 #mits360-terminal-root table.m-table td.m-text-col {
   font-family: var(--m-font-body);
+}
+
+#mits360-terminal-root table.m-table th:first-child,
+#mits360-terminal-root table.m-table td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: #0a1222 !important;
+  box-shadow: 4px 0 10px rgba(0, 0, 0, 0.35);
+}
+
+#mits360-terminal-root table.m-table th:first-child {
+  background: #0d1628 !important;
+  z-index: 3;
 }
 
 /* --- Section 2: Market Breadth Cards --- */
@@ -560,23 +730,38 @@ html, body {
   background: rgba(7, 11, 20, 0.65);
   border: 1px solid rgba(148, 163, 184, 0.1);
   border-radius: 8px;
-  padding: 7px 9px;
+  padding: 7px 8px;
   display: flex;
   flex-direction: column;
   gap: 2px;
+  min-width: 0;
 }
 
 #mits360-terminal-root .m-bstat-lbl {
-  font-size: 10px;
+  font-size: 9.5px;
   color: var(--m-text-3);
   text-transform: uppercase;
-  font-weight: 600;
+  font-weight: 700;
+  letter-spacing: 0.25px;
+  white-space: nowrap;
 }
 
 #mits360-terminal-root .m-bstat-val {
   font-family: var(--m-font-mono);
-  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  font-size: 12.5px;
   font-weight: 700;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px;
+  line-height: 1.3;
+}
+
+#mits360-terminal-root .m-bstat-pct {
+  font-size: 11px;
+  font-weight: 500;
+  opacity: 0.92;
 }
 
 #mits360-terminal-root .m-breadth-foot {
@@ -627,11 +812,27 @@ html, body {
 
 #mits360-terminal-root .m-sub-meta {
   font-family: var(--m-font-mono);
-  font-size: 10.5px;
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
   color: var(--m-text-3);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  line-height: 1.4;
+  white-space: normal;
+  word-break: break-word;
+}
+
+#mits360-terminal-root .m-ma-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 12px;
+  margin-top: 2px;
+}
+
+#mits360-terminal-root .m-ma-item {
+  font-family: var(--m-font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+  color: var(--m-text-2);
+  line-height: 1.4;
 }
 
 #mits360-terminal-root .m-row-right {
@@ -802,9 +1003,13 @@ html, body {
   color: var(--m-text-2);
 }
 
+#mits360-terminal-root #mPerformersGrid {
+  align-items: start;
+}
+
 #mits360-terminal-root .m-footer {
   border-top: 1px solid var(--m-border);
-  padding-top: 16px;
+  padding: 16px 46px 12px 0;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -814,16 +1019,69 @@ html, body {
   color: var(--m-text-3);
 }
 
+@media (max-width: 900px) {
+  #mits360-terminal-root .m-pulse-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  #mits360-terminal-root .m-table-swipe-hint {
+    display: flex;
+  }
+  #mits360-terminal-root .m-nav-scroll-wrap::after {
+    display: block;
+  }
+  #mits360-terminal-root .m-nav-hint {
+    display: flex;
+  }
+  #mits360-terminal-root .m-nav-strip {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-right: 28px;
+  }
+}
+
 @media (max-width: 639px) {
   #mits360-terminal-root {
-    padding: 14px 10px 36px 10px;
+    padding: 12px 10px 68px 10px;
     border-radius: 10px;
   }
+  #mits360-terminal-root .m-container {
+    gap: 14px;
+  }
+  #mits360-terminal-root .m-brand-mark {
+    width: 34px;
+    height: 34px;
+  }
   #mits360-terminal-root .m-brand-title {
-    font-size: 18px;
+    font-size: 17px;
+  }
+  #mits360-terminal-root .m-brand-sub {
+    display: none;
+  }
+  #mits360-terminal-root .m-telemetry-meta {
+    gap: 6px;
+  }
+  #mits360-terminal-root .m-meta-pill {
+    font-size: 10px;
+    padding: 4px 7px;
+  }
+  #mits360-terminal-root .m-pulse-chip {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 9px 10px;
+  }
+  #mits360-terminal-root .m-pulse-val {
+    font-size: 13.5px;
   }
   #mits360-terminal-root .m-idx-price {
     font-size: 21px;
+  }
+  #mits360-terminal-root .m-tech-metrics,
+  #mits360-terminal-root .m-ma-grid {
+    grid-template-columns: 1fr;
   }
 }
 </style>
@@ -862,17 +1120,25 @@ html, body {
       </div>
     </header>
 
-    <!-- Section Navigation -->
-    <nav class="m-nav-strip" aria-label="Dashboard Sections">
-      <button class="m-nav-pill active" data-scroll="sec-overview">Market Overview</button>
-      <button class="m-nav-pill" data-scroll="sec-breadth">Market Breadth</button>
-      <button class="m-nav-pill" data-scroll="sec-performers">Best &amp; Worst</button>
-      <button class="m-nav-pill" data-scroll="sec-52w">52W High / Low</button>
-      <button class="m-nav-pill" data-scroll="sec-range">Recovery &amp; Fall</button>
-      <button class="m-nav-pill" data-scroll="sec-volume">Volume &amp; Turnover</button>
-      <button class="m-nav-pill" data-scroll="sec-rs">Relative Strength &amp; Beta</button>
-      <button class="m-nav-pill" data-scroll="sec-technicals">Technical Overview</button>
-    </nav>
+    <!-- Compact Market Pulse Summary Strip -->
+    <div id="mMarketPulse" class="m-pulse-bar" style="display:none;" aria-label="EOD Market Pulse"></div>
+
+    <!-- Segmented Workspace Navigation -->
+    <div class="m-nav-shell">
+      <div class="m-nav-scroll-wrap">
+        <nav class="m-nav-strip" role="tablist" aria-label="Dashboard Sections">
+          <button class="m-nav-pill active" role="tab" aria-selected="true" data-tab="sec-overview">Market Overview</button>
+          <button class="m-nav-pill" role="tab" aria-selected="false" data-tab="sec-breadth">Market Breadth</button>
+          <button class="m-nav-pill" role="tab" aria-selected="false" data-tab="sec-performers">Best &amp; Worst</button>
+          <button class="m-nav-pill" role="tab" aria-selected="false" data-tab="sec-52w">52W High / Low</button>
+          <button class="m-nav-pill" role="tab" aria-selected="false" data-tab="sec-range">Recovery &amp; Fall</button>
+          <button class="m-nav-pill" role="tab" aria-selected="false" data-tab="sec-volume">Volume &amp; Turnover</button>
+          <button class="m-nav-pill" role="tab" aria-selected="false" data-tab="sec-rs">Relative Strength &amp; Beta</button>
+          <button class="m-nav-pill" role="tab" aria-selected="false" data-tab="sec-technicals">Technical Overview</button>
+        </nav>
+      </div>
+      <div class="m-nav-hint" aria-hidden="true">Swipe tabs &rarr;</div>
+    </div>
 
     <!-- Loading / Error Banner -->
     <div id="mLoadingState" class="m-loading-panel">
@@ -884,10 +1150,10 @@ html, body {
     </div>
 
     <!-- Main Content (revealed when JSON loads) -->
-    <main id="mDashboardMain" style="display:none; flex-direction:column; gap:28px;">
+    <main id="mDashboardMain" style="display:none; flex-direction:column; gap:18px;">
 
       <!-- 1. Market Overview -->
-      <section class="m-section" id="sec-overview">
+      <section class="m-section is-active" id="sec-overview" role="tabpanel">
         <div class="m-section-head">
           <div>
             <h2 class="m-section-title">Market Overview</h2>
@@ -900,26 +1166,29 @@ html, body {
         </div>
         <div class="m-grid-4" id="mBenchmarkHeroGrid"></div>
         <div id="mIndicesCardsWrap" class="m-index-mini-grid"></div>
-        <div id="mIndicesTableWrap" class="m-table-wrap" style="display:none;">
-          <table class="m-table">
-            <thead>
-              <tr>
-                <th>Index</th>
-                <th>EOD Close</th>
-                <th>Change</th>
-                <th>Change %</th>
-                <th>Prev Close</th>
-                <th>Day High</th>
-                <th>Day Low</th>
-              </tr>
-            </thead>
-            <tbody id="mIndicesTableBody"></tbody>
-          </table>
+        <div id="mIndicesTableWrap" style="display:none;">
+          <div class="m-table-swipe-hint" aria-hidden="true">Swipe table horizontally &rarr;</div>
+          <div class="m-table-wrap">
+            <table class="m-table">
+              <thead>
+                <tr>
+                  <th>Index</th>
+                  <th>EOD Close</th>
+                  <th>Change</th>
+                  <th>Change %</th>
+                  <th>Prev Close</th>
+                  <th>Day High</th>
+                  <th>Day Low</th>
+                </tr>
+              </thead>
+              <tbody id="mIndicesTableBody"></tbody>
+            </table>
+          </div>
         </div>
       </section>
 
       <!-- 2. Market Breadth -->
-      <section class="m-section" id="sec-breadth">
+      <section class="m-section" id="sec-breadth" role="tabpanel">
         <div class="m-section-head">
           <div>
             <h2 class="m-section-title">Market Breadth &mdash; Advance / Decline</h2>
@@ -930,7 +1199,7 @@ html, body {
       </section>
 
       <!-- 3. Best & Worst Performing Stocks and Indices -->
-      <section class="m-section" id="sec-performers">
+      <section class="m-section" id="sec-performers" role="tabpanel">
         <div class="m-section-head">
           <div>
             <h2 class="m-section-title">Best &amp; Worst Performers</h2>
@@ -941,7 +1210,7 @@ html, body {
       </section>
 
       <!-- 4. New 52-Week High / Low Intelligence -->
-      <section class="m-section" id="sec-52w">
+      <section class="m-section" id="sec-52w" role="tabpanel">
         <div class="m-section-head">
           <div>
             <h2 class="m-section-title">New 52-Week High / Low Intelligence</h2>
@@ -952,7 +1221,7 @@ html, body {
       </section>
 
       <!-- 5. Recovery From Low / Fall From High -->
-      <section class="m-section" id="sec-range">
+      <section class="m-section" id="sec-range" role="tabpanel">
         <div class="m-section-head">
           <div>
             <h2 class="m-section-title">Recovery From Day Low / Fall From Day High</h2>
@@ -963,18 +1232,18 @@ html, body {
       </section>
 
       <!-- 6. Most Active / Turnover Intelligence -->
-      <section class="m-section" id="sec-volume">
+      <section class="m-section" id="sec-volume" role="tabpanel">
         <div class="m-section-head">
           <div>
             <h2 class="m-section-title">Most Active &amp; Turnover Intelligence</h2>
             <p class="m-section-sub">Liquidity leaders, 20-day volume surges, and 3-day consecutive volume accumulation</p>
           </div>
         </div>
-        <div class="m-grid-3" id="mVolumeGrid"></div>
+        <div class="m-grid-volume" id="mVolumeGrid"></div>
       </section>
 
       <!-- 7. Nifty vs Stocks – Relative Strength & Beta -->
-      <section class="m-section" id="sec-rs">
+      <section class="m-section" id="sec-rs" role="tabpanel">
         <div class="m-section-head">
           <div>
             <h2 class="m-section-title">Nifty 50 Relative Strength &amp; Beta</h2>
@@ -986,7 +1255,7 @@ html, body {
       </section>
 
       <!-- 8. Technical Market Overview -->
-      <section class="m-section" id="sec-technicals">
+      <section class="m-section" id="sec-technicals" role="tabpanel">
         <div class="m-section-head">
           <div>
             <h2 class="m-section-title">Technical Market Overview</h2>
@@ -1056,7 +1325,7 @@ html, body {
     const v = Number(pct) || 0;
     const isPos = invert ? v <= 0 : v >= 0;
     const cls = v === 0 ? 'pill-neutral' : (isPos ? 'pill-bull' : 'pill-bear');
-    const arrow = v > 0 ? '▲' : (v < 0 ? '▼' : '•');
+    const arrow = v > 0 ? '\u25B2' : (v < 0 ? '\u25BC' : '\u2022');
     return `<span class="pill ${cls}">${arrow} ${v > 0 ? '+' : ''}${Number(v).toFixed(2)}%</span>`;
   }
 
@@ -1065,7 +1334,7 @@ html, body {
     if ($('mEodDate')) $('mEodDate').textContent = meta.market_date || '--';
     if ($('mUpdatedAt')) $('mUpdatedAt').textContent = meta.generated_at_ist || (meta.generated_at ? meta.generated_at.slice(0, 16).replace('T', ' ') + ' UTC' : '--');
     if ($('mTrackedCount')) $('mTrackedCount').textContent = meta.tracked_equities ? `${meta.tracked_equities} Equities` : '--';
-    if ($('mFooterSource') && meta.source) $('mFooterSource').textContent = `Source: ${meta.source} • Non-Live EOD Analytics`;
+    if ($('mFooterSource') && meta.source) $('mFooterSource').textContent = `Source: ${meta.source} \u2022 Non-Live EOD Analytics`;
   }
 
   function renderMarketOverview(list) {
@@ -1114,7 +1383,7 @@ html, body {
         </div>
         <div style="display:flex;justify-content:space-between;align-items:baseline;">
           <span class="font-mono" style="font-size:16px;font-weight:700;color:#fff;">${fmtNum(idx.close)}</span>
-          <span class="font-mono" style="font-size:11px;color:var(--m-text-3);">Prev ${fmtNum(idx.prev_close)}</span>
+          <span class="font-mono" style="font-size:11px;color:var(--m-text-3);">Prev: ${fmtNum(idx.prev_close)}</span>
         </div>
         <div class="m-idx-subrow">
           <span>L: ${fmtNum(idx.low)}</span>
@@ -1156,15 +1425,15 @@ html, body {
         <div class="m-breadth-stats">
           <div class="m-bstat">
             <span class="m-bstat-lbl">Advances</span>
-            <span class="m-bstat-val c-bull">${fmtInt(b.adv)} <small style="font-weight:500;">(${b.adv_pct}%)</small></span>
+            <span class="m-bstat-val c-bull"><span>${fmtInt(b.adv)}</span><span class="m-bstat-pct">(${b.adv_pct}%)</span></span>
           </div>
           <div class="m-bstat">
             <span class="m-bstat-lbl">Declines</span>
-            <span class="m-bstat-val c-bear">${fmtInt(b.dec)} <small style="font-weight:500;">(${b.dec_pct}%)</small></span>
+            <span class="m-bstat-val c-bear"><span>${fmtInt(b.dec)}</span><span class="m-bstat-pct">(${b.dec_pct}%)</span></span>
           </div>
           <div class="m-bstat">
             <span class="m-bstat-lbl">Unchanged</span>
-            <span class="m-bstat-val c-cyan">${fmtInt(b.unch)}</span>
+            <span class="m-bstat-val c-cyan"><span>${fmtInt(b.unch)}</span></span>
           </div>
         </div>
         <div class="m-breadth-foot">
@@ -1243,7 +1512,7 @@ html, body {
             ${rows.map((r) => `
               <tr>
                 <td><strong>${esc(r.symbol)}</strong></td>
-                <td>₹${fmtNum(r.close)}</td>
+                <td>\u20B9${fmtNum(r.close)}</td>
                 <td>${deltaPill(r.change_pct)}</td>
                 <td>${extraFn(r)}</td>
               </tr>
@@ -1265,7 +1534,7 @@ html, body {
           <span class="m-sub-meta">${esc(extra || r.name)}</span>
         </div>
         <div class="m-row-right">
-          <span class="m-price">₹${fmtNum(r.close)}</span>
+          <span class="m-price">\u20B9${fmtNum(r.close)}</span>
           ${deltaPill(r.change_pct)}
         </div>
       </div>
@@ -1291,7 +1560,7 @@ html, body {
         rows: perf.best_stocks,
         emptyText: 'No qualifying stocks',
         renderRow: (r) => stockRow(r, r.name),
-        renderModalTable: (rows) => standardStockTable(rows, 'Turnover', (r) => `₹${fmtNum(r.turnover_cr)} Cr`),
+        renderModalTable: (rows) => standardStockTable(rows, 'Turnover', (r) => `\u20B9${fmtNum(r.turnover_cr)} Cr`),
       }),
       buildListCard({
         title: 'Worst Performing Stocks',
@@ -1299,7 +1568,7 @@ html, body {
         rows: perf.worst_stocks,
         emptyText: 'No qualifying stocks',
         renderRow: (r) => stockRow(r, r.name),
-        renderModalTable: (rows) => standardStockTable(rows, 'Turnover', (r) => `₹${fmtNum(r.turnover_cr)} Cr`),
+        renderModalTable: (rows) => standardStockTable(rows, 'Turnover', (r) => `\u20B9${fmtNum(r.turnover_cr)} Cr`),
       }),
       buildListCard({
         title: 'Best Performing Indices',
@@ -1319,18 +1588,18 @@ html, body {
       }),
       buildListCard({
         title: 'Strong Bullish Stocks',
-        subtitle: 'Close > SMA20 > SMA50 > SMA200, RSI 55–80, MACD Bullish',
+        subtitle: 'Close > SMA20 > SMA50 > SMA200, RSI 55\u201380, MACD Bullish',
         rows: perf.strong_bullish_stocks,
         emptyText: 'No qualifying stocks',
-        renderRow: (r) => stockRow(r, `RSI ${fmtNum(r.rsi_14, 1)} • SMA200 ₹${fmtNum(r.sma_200)}`),
+        renderRow: (r) => stockRow(r, `RSI ${fmtNum(r.rsi_14, 1)} \u2022 SMA200 \u20B9${fmtNum(r.sma_200)}`),
         renderModalTable: (rows) => standardStockTable(rows, 'RSI(14)', (r) => fmtNum(r.rsi_14, 1)),
       }),
       buildListCard({
         title: 'Strong Bearish Stocks',
-        subtitle: 'Close < SMA20 < SMA50 < SMA200, RSI 20–45, MACD Bearish',
+        subtitle: 'Close < SMA20 < SMA50 < SMA200, RSI 20\u201345, MACD Bearish',
         rows: perf.strong_bearish_stocks,
         emptyText: 'No qualifying stocks',
-        renderRow: (r) => stockRow(r, `RSI ${fmtNum(r.rsi_14, 1)} • SMA200 ₹${fmtNum(r.sma_200)}`),
+        renderRow: (r) => stockRow(r, `RSI ${fmtNum(r.rsi_14, 1)} \u2022 SMA200 \u20B9${fmtNum(r.sma_200)}`),
         renderModalTable: (rows) => standardStockTable(rows, 'RSI(14)', (r) => fmtNum(r.rsi_14, 1)),
       }),
     ];
@@ -1344,7 +1613,7 @@ html, body {
     if (!grid || !hl) return;
 
     if ($('m52wSub')) {
-      $('m52wSub').textContent = `${hl.lookback_sessions || 252}-session lookback across ${hl.evaluated_stocks || 0} stocks with complete 1Y history (Near threshold: ±${hl.near_high_threshold_pct || 5}%)`;
+      $('m52wSub').textContent = `${hl.lookback_sessions || 252}-session lookback across ${hl.evaluated_stocks || 0} stocks with complete 1Y history (Near threshold: \u00B1${hl.near_high_threshold_pct || 5}%)`;
     }
 
     const rowFn = (type) => (r) => {
@@ -1356,10 +1625,10 @@ html, body {
         <div class="m-stock-row">
           <div class="m-row-left">
             <span class="m-sym">${esc(r.symbol)}</span>
-            <span class="m-sub-meta">${lbl}: ₹${fmtNum(refVal)}</span>
+            <span class="m-sub-meta">${lbl}: \u20B9${fmtNum(refVal)}</span>
           </div>
           <div class="m-row-right">
-            <span class="m-price">₹${fmtNum(r.close)}</span>
+            <span class="m-price">\u20B9${fmtNum(r.close)}</span>
             <span class="m-sub-meta ${distCls}">Dist: ${fmtSigned(dist, '%')}</span>
           </div>
         </div>
@@ -1368,14 +1637,14 @@ html, body {
 
     const modalFn = (type) => (rows) => {
       const lbl = type.includes('high') ? '52W High' : '52W Low';
-      return standardStockTable(rows, `${lbl} / Dist`, (r) => `₹${fmtNum(type.includes('high') ? r.high_52w : r.low_52w)} (${fmtSigned(r.distance_pct, '%')})`);
+      return standardStockTable(rows, `${lbl} / Dist`, (r) => `\u20B9${fmtNum(type.includes('high') ? r.high_52w : r.low_52w)} (${fmtSigned(r.distance_pct, '%')})`);
     };
 
     const cards = [
       buildListCard({ title: 'New 52-Week High', subtitle: 'Intraday High >= prior 251-session peak', rows: hl.new_52w_high, emptyText: 'No qualifying stocks', renderRow: rowFn('high'), renderModalTable: modalFn('high') }),
       buildListCard({ title: 'New 52-Week Low', subtitle: 'Intraday Low <= prior 251-session trough', rows: hl.new_52w_low, emptyText: 'No qualifying stocks', renderRow: rowFn('low'), renderModalTable: modalFn('low') }),
-      buildListCard({ title: `Near 52-Week High (≤${hl.near_high_threshold_pct || 5}%)`, subtitle: 'Closing within threshold below 252-session high', rows: hl.near_52w_high, emptyText: 'No qualifying stocks', renderRow: rowFn('high'), renderModalTable: modalFn('high') }),
-      buildListCard({ title: `Near 52-Week Low (≤${hl.near_low_threshold_pct || 5}%)`, subtitle: 'Closing within threshold above 252-session low', rows: hl.near_52w_low, emptyText: 'No qualifying stocks', renderRow: rowFn('low'), renderModalTable: modalFn('low') }),
+      buildListCard({ title: `Near 52-Week High (\u2264${hl.near_high_threshold_pct || 5}%)`, subtitle: 'Closing within threshold below 252-session high', rows: hl.near_52w_high, emptyText: 'No qualifying stocks', renderRow: rowFn('high'), renderModalTable: modalFn('high') }),
+      buildListCard({ title: `Near 52-Week Low (\u2264${hl.near_low_threshold_pct || 5}%)`, subtitle: 'Closing within threshold above 252-session low', rows: hl.near_52w_low, emptyText: 'No qualifying stocks', renderRow: rowFn('low'), renderModalTable: modalFn('low') }),
     ];
 
     grid.innerHTML = cards.map((c) => c.html).join('');
@@ -1394,10 +1663,10 @@ html, body {
         <div class="m-stock-row">
           <div class="m-row-left">
             <span class="m-sym">${esc(r.symbol)}</span>
-            <span class="m-sub-meta">L: ₹${fmtNum(r.low)} &bull; H: ₹${fmtNum(r.high)}</span>
+            <span class="m-sub-meta">L: \u20B9${fmtNum(r.low)} &bull; H: \u20B9${fmtNum(r.high)}</span>
           </div>
           <div class="m-row-right">
-            <span class="m-price">₹${fmtNum(r.close)} <small class="${cls}">(${metric})</small></span>
+            <span class="m-price">\u20B9${fmtNum(r.close)} <small class="${cls}">(${metric})</small></span>
             <div style="display:flex;align-items:center;gap:6px;">
               <div class="m-pos-track" title="Close Position in Day Range: ${r.range_position_pct}%">
                 <div class="m-pos-fill" style="width:${r.range_position_pct}%;background:${fillColor};"></div>
@@ -1413,7 +1682,7 @@ html, body {
       <div class="m-table-wrap">
         <table class="m-table">
           <thead><tr><th>Symbol</th><th>Close</th><th>Day Low</th><th>Day High</th><th>${isRec ? 'Recovery %' : 'Fall %'}</th><th>Range Pos</th></tr></thead>
-          <tbody>${rows.map((r) => `<tr><td><strong>${esc(r.symbol)}</strong></td><td>₹${fmtNum(r.close)}</td><td>₹${fmtNum(r.low)}</td><td>₹${fmtNum(r.high)}</td><td class="${isRec ? 'c-bull' : 'c-bear'}">${isRec ? '+' + fmtNum(r.recovery_pct) : '-' + fmtNum(r.fall_pct)}%</td><td>${r.range_position_pct}%</td></tr>`).join('')}</tbody>
+          <tbody>${rows.map((r) => `<tr><td><strong>${esc(r.symbol)}</strong></td><td>\u20B9${fmtNum(r.close)}</td><td>\u20B9${fmtNum(r.low)}</td><td>\u20B9${fmtNum(r.high)}</td><td class="${isRec ? 'c-bull' : 'c-bear'}">${isRec ? '+' + fmtNum(r.recovery_pct) : '-' + fmtNum(r.fall_pct)}%</td><td>${r.range_position_pct}%</td></tr>`).join('')}</tbody>
         </table>
       </div>
     `;
@@ -1437,7 +1706,7 @@ html, body {
         subtitle: 'EOD share volume leaders',
         rows: vt.highest_volume,
         emptyText: 'No qualifying stocks',
-        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">Vol: ${fmtVol(r.volume)}${r.volume_ratio ? ' (' + r.volume_ratio + 'x avg)' : ''}</span></div><div class="m-row-right"><span class="m-price">₹${fmtNum(r.close)}</span>${deltaPill(r.change_pct)}</div></div>`,
+        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">Vol: ${fmtVol(r.volume)}${r.volume_ratio ? ' (' + r.volume_ratio + 'x avg)' : ''}</span></div><div class="m-row-right"><span class="m-price">\u20B9${fmtNum(r.close)}</span>${deltaPill(r.change_pct)}</div></div>`,
         renderModalTable: (rows) => standardStockTable(rows, 'Volume', (r) => fmtInt(r.volume)),
       }),
       buildListCard({
@@ -1450,11 +1719,11 @@ html, body {
       }),
       buildListCard({
         title: 'Highest Turnover',
-        subtitle: 'Official NSE traded value (₹ Cr)',
+        subtitle: 'Official NSE traded value (\u20B9 Cr)',
         rows: vt.highest_turnover,
         emptyText: 'No qualifying stocks',
-        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">₹${fmtNum(r.turnover_cr)} Cr${r.turnover_estimated ? ' (est.)' : ''}</span></div><div class="m-row-right"><span class="m-price">₹${fmtNum(r.close)}</span>${deltaPill(r.change_pct)}</div></div>`,
-        renderModalTable: (rows) => standardStockTable(rows, 'Turnover (Cr)', (r) => `₹${fmtNum(r.turnover_cr)} Cr`),
+        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">\u20B9${fmtNum(r.turnover_cr)} Cr${r.turnover_estimated ? ' (est.)' : ''}</span></div><div class="m-row-right"><span class="m-price">\u20B9${fmtNum(r.close)}</span>${deltaPill(r.change_pct)}</div></div>`,
+        renderModalTable: (rows) => standardStockTable(rows, 'Turnover (Cr)', (r) => `\u20B9${fmtNum(r.turnover_cr)} Cr`),
       }),
       buildListCard({
         title: 'Volume Surge',
@@ -1469,7 +1738,7 @@ html, body {
         subtitle: 'Strictly increasing EOD volume over 3 sessions',
         rows: vt.volume_rise_3d,
         emptyText: 'No qualifying stocks',
-        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">${fmtVol(r.vol_day_minus_3)} → ${fmtVol(r.vol_today)}</span></div><div class="m-row-right"><span class="pill pill-bull">+${fmtNum(r.three_day_expansion_pct)}%</span>${deltaPill(r.change_pct)}</div></div>`,
+        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">${fmtVol(r.vol_day_minus_3)} \u2192 ${fmtVol(r.vol_today)}</span></div><div class="m-row-right"><span class="pill pill-bull">+${fmtNum(r.three_day_expansion_pct)}%</span>${deltaPill(r.change_pct)}</div></div>`,
         renderModalTable: (rows) => standardStockTable(rows, '3D Expansion', (r) => `+${fmtNum(r.three_day_expansion_pct)}%`),
       }),
     ];
@@ -1511,7 +1780,7 @@ html, body {
         subtitle: `Cov(r_s, r_m) / Var(r_m) over up to ${rs.parameters?.beta_lookback_sessions || 252} sessions`,
         rows: rs.high_beta_stocks,
         emptyText: 'No qualifying stocks',
-        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">${r.observations} matched daily returns</span></div><div class="m-row-right"><span class="pill pill-neutral">β ${fmtNum(r.beta)}</span>${deltaPill(r.change_pct)}</div></div>`,
+        renderRow: (r) => `<div class="m-stock-row"><div class="m-row-left"><span class="m-sym">${esc(r.symbol)}</span><span class="m-sub-meta">${r.observations} matched daily returns</span></div><div class="m-row-right"><span class="pill pill-neutral">\u03B2 ${fmtNum(r.beta)}</span>${deltaPill(r.change_pct)}</div></div>`,
         renderModalTable: (rows) => standardStockTable(rows, 'Beta (vs Nifty)', (r) => `${fmtNum(r.beta)} (${r.observations}d)`),
       }),
     ];
@@ -1561,15 +1830,41 @@ html, body {
               <span class="m-sub-meta">SMA20: ${fmtNum(t.sma_20)}</span>
             </div>
           </div>
-          <div class="m-tech-box" style="padding:8px 10px;">
+          <div class="m-tech-box" style="padding:9px 10px;">
             <span class="m-bstat-lbl">Moving Average Position (20 / 50 / 100 / 200)</span>
             <span class="font-mono" style="font-size:11.5px;color:#fff;">${esc(t.ma_position)}</span>
-            <span class="m-sub-meta">SMA50: ${fmtNum(t.sma_50)} (${fmtSigned(t.dist_sma_50_pct, '%')}) &bull; SMA200: ${fmtNum(t.sma_200)} (${fmtSigned(t.dist_sma_200_pct, '%')})</span>
+            <div class="m-ma-grid">
+              <span class="m-ma-item">SMA50: ${fmtNum(t.sma_50)} (${fmtSigned(t.dist_sma_50_pct, '%')})</span>
+              <span class="m-ma-item">SMA200: ${fmtNum(t.sma_200)} (${fmtSigned(t.dist_sma_200_pct, '%')})</span>
+            </div>
           </div>
           <p class="m-tech-interp">${esc(t.interpretation)}</p>
         </div>
       `;
     }).join('');
+  }
+
+  function renderMarketPulse(json) {
+    const pulseEl = $('mMarketPulse');
+    if (!pulseEl || !json) return;
+    const ov = Array.isArray(json.market_overview) ? json.market_overview : [];
+    const br = Array.isArray(json.market_breadth) ? json.market_breadth : [];
+    const findIdx = (name) => ov.find((x) => x.name === name);
+    const n50 = findIdx('Nifty 50');
+    const bnf = findIdx('Bank Nifty');
+    const vix = findIdx('India VIX');
+    const n500 = br.find((b) => b.name === 'Nifty 500' && b.available) || br.find((b) => b.available);
+
+    const chips = [];
+    if (n50) chips.push(`<div class="m-pulse-chip"><div class="m-pulse-left"><span class="m-pulse-lbl">Nifty 50</span><span class="m-pulse-val">${fmtNum(n50.close)}</span></div>${deltaPill(n50.change_pct)}</div>`);
+    if (bnf) chips.push(`<div class="m-pulse-chip"><div class="m-pulse-left"><span class="m-pulse-lbl">Bank Nifty</span><span class="m-pulse-val">${fmtNum(bnf.close)}</span></div>${deltaPill(bnf.change_pct)}</div>`);
+    if (vix) chips.push(`<div class="m-pulse-chip"><div class="m-pulse-left"><span class="m-pulse-lbl">India VIX</span><span class="m-pulse-val">${fmtNum(vix.close)}</span></div>${deltaPill(vix.change_pct, true)}</div>`);
+    if (n500) chips.push(`<div class="m-pulse-chip"><div class="m-pulse-left"><span class="m-pulse-lbl">${esc(n500.name)} A/D</span><span class="m-pulse-val">${fmtInt(n500.adv)} / ${fmtInt(n500.dec)}</span></div><span class="pill ${n500.adr >= 1 ? 'pill-bull' : 'pill-bear'}">${fmtNum(n500.adr)}x</span></div>`);
+
+    if (chips.length > 0) {
+      pulseEl.innerHTML = chips.join('');
+      pulseEl.style.display = 'grid';
+    }
   }
 
   async function loadIntelligence() {
@@ -1586,6 +1881,7 @@ html, body {
         if (json && json.meta && Array.isArray(json.market_overview)) {
           intelData = json;
           renderHeader(json.meta);
+          renderMarketPulse(json);
           renderMarketOverview(json.market_overview);
           renderMarketBreadth(json.market_breadth);
           renderPerformers(json.performers);
@@ -1620,13 +1916,19 @@ html, body {
       });
     });
 
-    // Section scroll navigation
-    document.querySelectorAll('#mits360-terminal-root [data-scroll]').forEach((btn) => {
+    // Segmented Section Tabs (displays only the selected section)
+    document.querySelectorAll('#mits360-terminal-root [data-tab]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('#mits360-terminal-root [data-scroll]').forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        const target = $(btn.getAttribute('data-scroll'));
-        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const targetId = btn.getAttribute('data-tab');
+        document.querySelectorAll('#mits360-terminal-root [data-tab]').forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        document.querySelectorAll('#mits360-terminal-root .m-section').forEach((sec) => {
+          sec.classList.toggle('is-active', sec.id === targetId);
+        });
+        btn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
       });
     });
 
