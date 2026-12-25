@@ -9,17 +9,38 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-/* Host page overflow safeguard for WordPress / Elementor */
+/* Host page overflow safeguard & Astra / Elementor full-width wrapper expansion (scoped strictly to pages with #mits360-terminal-root) */
 html:has(#mits360-terminal-root),
 body:has(#mits360-terminal-root) {
-  overflow-x: hidden;
+  overflow-x: hidden !important;
+  overflow-x: clip !important;
 }
 
-@media (max-width: 639px) {
-  body:has(#mits360-terminal-root) .elementor-widget-html > .elementor-widget-container {
-    padding-left: 4px !important;
-    padding-right: 4px !important;
-  }
+body:has(#mits360-terminal-root) .site-content > .ast-container,
+body:has(#mits360-terminal-root) #primary,
+body:has(#mits360-terminal-root) #main,
+body:has(#mits360-terminal-root) .ast-article-single,
+body:has(#mits360-terminal-root) .entry-content,
+body:has(#mits360-terminal-root) .elementor-section:has(#mits360-terminal-root),
+body:has(#mits360-terminal-root) .elementor-section:has(#mits360-terminal-root) > .elementor-container,
+body:has(#mits360-terminal-root) .elementor-column:has(#mits360-terminal-root),
+body:has(#mits360-terminal-root) .elementor-widget-wrap:has(#mits360-terminal-root),
+body:has(#mits360-terminal-root) .e-con:has(#mits360-terminal-root),
+body:has(#mits360-terminal-root) .e-con:has(#mits360-terminal-root) > .e-con-inner,
+body:has(#mits360-terminal-root) .elementor-widget-html:has(#mits360-terminal-root),
+body:has(#mits360-terminal-root) .elementor-widget-html:has(#mits360-terminal-root) > .elementor-widget-container {
+  --container-max-width: 100% !important;
+  --width: 100% !important;
+  --padding-left: 0px !important;
+  --padding-right: 0px !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  flex: 1 1 100% !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
 }
 
 #mits360-terminal-root {
@@ -57,8 +78,11 @@ body:has(#mits360-terminal-root) {
 
   all: initial;
   display: block;
-  width: 100%;
-  max-width: 100%;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0;
+  margin: 0 !important;
+  flex: 1 1 100% !important;
   box-sizing: border-box;
   background:
     radial-gradient(circle at 12% 4%, rgba(34, 211, 238, 0.05) 0%, transparent 40%),
@@ -67,10 +91,13 @@ body:has(#mits360-terminal-root) {
   font-family: var(--m-font-body);
   font-size: 14px;
   line-height: 1.5;
-  padding: 16px 16px 40px 16px;
+  padding: 20px 24px 44px 24px;
   overflow-x: hidden;
-  border-radius: 12px;
-  border: 1px solid var(--m-border);
+  border-radius: 0;
+  border-top: 1px solid var(--m-border);
+  border-bottom: 1px solid var(--m-border);
+  border-left: 0;
+  border-right: 0;
 }
 
 #mits360-terminal-root *,
@@ -100,7 +127,8 @@ body:has(#mits360-terminal-root) {
 }
 
 #mits360-terminal-root .m-container {
-  max-width: 1380px;
+  width: 100%;
+  max-width: 100%;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
@@ -1045,7 +1073,7 @@ body:has(#mits360-terminal-root) {
 @media (max-width: 639px) {
   #mits360-terminal-root {
     padding: 12px 10px 68px 10px;
-    border-radius: 10px;
+    border-radius: 0;
   }
   #mits360-terminal-root .m-container {
     gap: 14px;
