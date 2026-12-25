@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T18:54:30.622061+00:00",
+    "generated_at": "2026-12-25T19:13:27.433100+00:00",
     "market_date": "25-Dec-2026",
     "market_date_iso": "2026-12-25",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -8561,24 +8561,6 @@
       ]
     },
     {
-      "symbol": "VISL",
-      "name": "Vedanta Iron and Steel Ltd.",
-      "sector": "metals",
-      "price": 20.72,
-      "change": -2.17,
-      "volume": "11.8M",
-      "vol_raw": 11760459,
-      "high": 21.18,
-      "low": 20.56,
-      "high52": NaN,
-      "low52": NaN,
-      "delivery": "45.7%",
-      "turnover_cr": 24.47,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "ZENSARTECH",
       "name": "Zensar Technolgies Ltd.",
       "sector": "it",
@@ -8591,6 +8573,24 @@
       "high52": 752.5,
       "low52": 416.15,
       "delivery": "51.2%",
+      "turnover_cr": 24.47,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "VISL",
+      "name": "Vedanta Iron and Steel Ltd.",
+      "sector": "metals",
+      "price": 20.72,
+      "change": -2.17,
+      "volume": "11.8M",
+      "vol_raw": 11760459,
+      "high": 21.18,
+      "low": 20.56,
+      "high52": NaN,
+      "low52": NaN,
+      "delivery": "45.7%",
       "turnover_cr": 24.47,
       "universes": [
         "nifty500"
@@ -10024,24 +10024,6 @@
       ]
     },
     {
-      "symbol": "IRCON",
-      "name": "IRCON International Ltd.",
-      "sector": "infra",
-      "price": 106.16,
-      "change": -0.19,
-      "volume": "1.2M",
-      "vol_raw": 1152333,
-      "high": 106.73,
-      "low": 105.65,
-      "high52": 186.44,
-      "low52": 95.76,
-      "delivery": "30.5%",
-      "turnover_cr": 12.23,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "RPOWER",
       "name": "Reliance Power Ltd.",
       "sector": "energy",
@@ -10054,6 +10036,24 @@
       "high52": 39.39,
       "low52": 15.11,
       "delivery": "33.2%",
+      "turnover_cr": 12.23,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "IRCON",
+      "name": "IRCON International Ltd.",
+      "sector": "infra",
+      "price": 106.16,
+      "change": -0.19,
+      "volume": "1.2M",
+      "vol_raw": 1152333,
+      "high": 106.73,
+      "low": 105.65,
+      "high52": 186.44,
+      "low52": 95.76,
+      "delivery": "30.5%",
       "turnover_cr": 12.23,
       "universes": [
         "nifty500"
@@ -10636,24 +10636,6 @@
       ]
     },
     {
-      "symbol": "CONCORDBIO",
-      "name": "Concord Biotech Ltd.",
-      "sector": "pharma",
-      "price": 562.9,
-      "change": 0.98,
-      "volume": "133.5K",
-      "vol_raw": 133469,
-      "high": 569.0,
-      "low": 553.5,
-      "high52": 807.5,
-      "low52": 493.5,
-      "delivery": "45.2%",
-      "turnover_cr": 7.47,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "IRB",
       "name": "IRB Infrastructure Developers Ltd.",
       "sector": "infra",
@@ -10666,6 +10648,24 @@
       "high52": 23.95,
       "low52": 15.56,
       "delivery": "54.8%",
+      "turnover_cr": 7.47,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "CONCORDBIO",
+      "name": "Concord Biotech Ltd.",
+      "sector": "pharma",
+      "price": 562.9,
+      "change": 0.98,
+      "volume": "133.5K",
+      "vol_raw": 133469,
+      "high": 569.0,
+      "low": 553.5,
+      "high52": 807.5,
+      "low52": 493.5,
+      "delivery": "45.2%",
       "turnover_cr": 7.47,
       "universes": [
         "nifty500"
@@ -11068,24 +11068,6 @@
       ]
     },
     {
-      "symbol": "IGL",
-      "name": "Indraprastha Gas Ltd.",
-      "sector": "infra",
-      "price": 145.91,
-      "change": -0.57,
-      "volume": "347.6K",
-      "vol_raw": 347625,
-      "high": 146.85,
-      "low": 145.25,
-      "high52": 199.2,
-      "low52": 125.63,
-      "delivery": "54.0%",
-      "turnover_cr": 5.08,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "NAVA",
       "name": "Nava Ltd.",
       "sector": "energy",
@@ -11098,6 +11080,24 @@
       "high52": 739.4,
       "low52": 456.0,
       "delivery": "48.6%",
+      "turnover_cr": 5.08,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "IGL",
+      "name": "Indraprastha Gas Ltd.",
+      "sector": "infra",
+      "price": 145.91,
+      "change": -0.57,
+      "volume": "347.6K",
+      "vol_raw": 347625,
+      "high": 146.85,
+      "low": 145.25,
+      "high52": 199.2,
+      "low52": 125.63,
+      "delivery": "54.0%",
       "turnover_cr": 5.08,
       "universes": [
         "nifty500"
