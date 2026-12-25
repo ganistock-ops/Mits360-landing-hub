@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T19:25:34.285864+00:00",
-    "market_date": "24-Dec-2026",
+    "generated_at": "2026-12-25T18:24:56.191567+00:00",
+    "market_date": "25-Dec-2026",
     "index_name": "NIFTY 50",
     "current_price": 25280.4,
     "prev_close": 25526.0,
@@ -10,16 +10,16 @@
     "low": 25253.0,
     "points_change": -245.6,
     "change_pct": -0.96,
-    "pe": 20.59,
-    "pb": 3.1,
-    "div_yield": 1.35,
+    "pe": null,
+    "pb": null,
+    "div_yield": null,
     "status": "FINALIZED"
   },
   "returns_matrix": [
     {
       "period": "1 Week",
-      "old_price": 25660.25,
-      "return_pct": -1.48,
+      "old_price": 25728.55,
+      "return_pct": -1.74,
       "period_high": 25819.6,
       "period_low": 25247.85,
       "high_date": "18-Dec-2026",
@@ -27,8 +27,8 @@
     },
     {
       "period": "2 Weeks",
-      "old_price": 25719.45,
-      "return_pct": -1.71,
+      "old_price": 25921.8,
+      "return_pct": -2.47,
       "period_high": 26050.2,
       "period_low": 25247.85,
       "high_date": "15-Dec-2026",
@@ -36,8 +36,8 @@
     },
     {
       "period": "1 Month",
-      "old_price": 25349.65,
-      "return_pct": -0.27,
+      "old_price": 25819.25,
+      "return_pct": -2.09,
       "period_high": 26150.55,
       "period_low": 25247.85,
       "high_date": "30-Nov-2026",
@@ -45,8 +45,8 @@
     },
     {
       "period": "3 Months",
-      "old_price": 23063.1,
-      "return_pct": 9.61,
+      "old_price": 23140.5,
+      "return_pct": 9.25,
       "period_high": 26150.55,
       "period_low": 22179.9,
       "high_date": "30-Nov-2026",
@@ -54,8 +54,8 @@
     },
     {
       "period": "6 Months",
-      "old_price": 24021.65,
-      "return_pct": 5.24,
+      "old_price": 24056.0,
+      "return_pct": 5.09,
       "period_high": 26150.55,
       "period_low": 22179.9,
       "high_date": "30-Nov-2026",

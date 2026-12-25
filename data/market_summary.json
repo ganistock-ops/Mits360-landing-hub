@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T19:25:34.158379+00:00",
-    "market_date": "24-Dec-2026",
-    "market_date_iso": "2026-12-24",
+    "generated_at": "2026-12-25T18:24:55.923704+00:00",
+    "market_date": "25-Dec-2026",
+    "market_date_iso": "2026-12-25",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
     "status": "FINALIZED"
   },
@@ -15,23 +15,23 @@
       "isVix": false
     },
     {
-      "symbol": "NIFTY AUTO",
-      "price": "27,921.15",
-      "change": "-1.63%",
+      "symbol": "NIFTY BANK",
+      "price": "62,977.10",
+      "change": "-0.02%",
       "isPositive": false,
       "isVix": false
     },
     {
       "symbol": "SENSEX",
-      "price": "82,965.33",
-      "change": "+0.16%",
-      "isPositive": true,
+      "price": "82,179.20",
+      "change": "-0.95%",
+      "isPositive": false,
       "isVix": false
     },
     {
-      "symbol": "NIFTY BANK",
-      "price": "62,977.10",
-      "change": "-0.02%",
+      "symbol": "NIFTY AUTO",
+      "price": "27,921.15",
+      "change": "-1.63%",
       "isPositive": false,
       "isVix": false
     },
@@ -55,6 +55,13 @@
       "change": "-1.94%",
       "isPositive": false,
       "isVix": false
+    },
+    {
+      "symbol": "INDIA VIX",
+      "price": "12.66",
+      "change": "-3.14%",
+      "isPositive": false,
+      "isVix": true
     }
   ],
   "market_breadth": {
@@ -235,7 +242,7 @@
       "name": "Nifty Bank",
       "code": "BANKING",
       "change": -0.02,
-      "turnoverCr": 6694.92,
+      "turnoverCr": 0.0,
       "advCount": 10,
       "decCount": 16,
       "stockCount": 26,
@@ -253,7 +260,7 @@
           "low": 18.39,
           "high52": 25.78,
           "low52": 15.1,
-          "delivery": "50.0%",
+          "delivery": "30.2%",
           "turnover_cr": 962.45,
           "universes": [
             "nifty500",
@@ -272,7 +279,7 @@
           "low": 50.84,
           "high52": 73.94,
           "low52": 48.8,
-          "delivery": "50.0%",
+          "delivery": "35.3%",
           "turnover_cr": 119.67,
           "universes": [
             "fno"
@@ -290,7 +297,7 @@
           "low": 129.0,
           "high52": 201.75,
           "low52": 97.35,
-          "delivery": "50.0%",
+          "delivery": "23.6%",
           "turnover_cr": 92.22,
           "universes": [
             "nifty500"
@@ -308,7 +315,7 @@
           "low": 995.3,
           "high52": 1077.85,
           "low52": 750.5,
-          "delivery": "50.0%",
+          "delivery": "45.8%",
           "turnover_cr": 470.32,
           "universes": [
             "nifty500",
@@ -327,7 +334,7 @@
           "low": 407.0,
           "high52": 429.6,
           "low52": 287.2,
-          "delivery": "50.0%",
+          "delivery": "37.9%",
           "turnover_cr": 154.65,
           "universes": [
             "nifty500",
@@ -348,7 +355,7 @@
           "low": 162.2,
           "high52": 184.0,
           "low52": 123.64,
-          "delivery": "50.0%",
+          "delivery": "38.7%",
           "turnover_cr": 118.45,
           "universes": [
             "nifty500",
@@ -367,7 +374,7 @@
           "low": 87.45,
           "high52": 107.56,
           "low52": 56.0,
-          "delivery": "50.0%",
+          "delivery": "22.1%",
           "turnover_cr": 167.48,
           "universes": [
             "nifty500",
@@ -386,7 +393,7 @@
           "low": 79.44,
           "high52": 89.61,
           "low52": 58.08,
-          "delivery": "50.0%",
+          "delivery": "47.6%",
           "turnover_cr": 123.47,
           "universes": [
             "nifty500",
@@ -404,8 +411,8 @@
           "high": 314.15,
           "low": 306.7,
           "high52": 397.85,
-          "low52": 245.26,
-          "delivery": "50.0%",
+          "low52": 245.7,
+          "delivery": "43.4%",
           "turnover_cr": 75.22,
           "universes": [
             "nifty500",
@@ -424,7 +431,7 @@
           "low": 854.0,
           "high52": 1006.4,
           "low52": 669.2,
-          "delivery": "50.0%",
+          "delivery": "54.9%",
           "turnover_cr": 1335.37,
           "universes": [
             "nifty50",
@@ -440,7 +447,7 @@
       "name": "Nifty IT",
       "code": "IT",
       "change": -2.38,
-      "turnoverCr": 2847.89,
+      "turnoverCr": 0.0,
       "advCount": 2,
       "decCount": 23,
       "stockCount": 25,
@@ -458,7 +465,7 @@
           "low": 262.65,
           "high52": 474.0,
           "low52": 262.65,
-          "delivery": "50.0%",
+          "delivery": "46.2%",
           "turnover_cr": 38.37,
           "universes": [
             "nifty500"
@@ -476,7 +483,7 @@
           "low": 545.65,
           "high52": 752.5,
           "low52": 416.15,
-          "delivery": "50.0%",
+          "delivery": "51.2%",
           "turnover_cr": 24.47,
           "universes": [
             "nifty500"
@@ -494,7 +501,7 @@
           "low": 649.1,
           "high52": 891.0,
           "low52": 507.4,
-          "delivery": "50.0%",
+          "delivery": "48.3%",
           "turnover_cr": 15.97,
           "universes": [
             "nifty500"
@@ -512,7 +519,7 @@
           "low": 1504.4,
           "high52": 1829.1,
           "low52": 1251.3,
-          "delivery": "50.0%",
+          "delivery": "37.1%",
           "turnover_cr": 8.26,
           "universes": [
             "nifty500"
@@ -530,7 +537,7 @@
           "low": 1440.0,
           "high52": 1970.0,
           "low52": 1262.0,
-          "delivery": "50.0%",
+          "delivery": "56.1%",
           "turnover_cr": 6.02,
           "universes": [
             "nifty500"
@@ -550,7 +557,7 @@
           "low": 1017.4,
           "high52": 1165.0,
           "low52": 444.3,
-          "delivery": "50.0%",
+          "delivery": "30.0%",
           "turnover_cr": 90.73,
           "universes": [
             "nifty500"
@@ -568,7 +575,7 @@
           "low": 2178.5,
           "high52": 2353.0,
           "low52": 1008.1,
-          "delivery": "50.0%",
+          "delivery": "42.1%",
           "turnover_cr": 409.45,
           "universes": [
             "nifty500",
@@ -587,7 +594,7 @@
           "low": 40.26,
           "high52": 54.3,
           "low52": 35.83,
-          "delivery": "50.0%",
+          "delivery": "48.8%",
           "turnover_cr": 278.5,
           "universes": [
             "nifty500",
@@ -606,7 +613,7 @@
           "low": 2262.1,
           "high52": 2975.0,
           "low52": 2013.0,
-          "delivery": "50.0%",
+          "delivery": "49.2%",
           "turnover_cr": 142.98,
           "universes": [
             "nifty500",
@@ -625,7 +632,7 @@
           "low": 9323.0,
           "high52": 12540.0,
           "low52": 6234.5,
-          "delivery": "50.0%",
+          "delivery": "29.9%",
           "turnover_cr": 93.14,
           "universes": [
             "nifty500",
@@ -639,7 +646,7 @@
       "name": "Nifty Auto",
       "code": "AUTO",
       "change": -1.63,
-      "turnoverCr": 4185.44,
+      "turnoverCr": 0.0,
       "advCount": 14,
       "decCount": 26,
       "stockCount": 40,
@@ -657,7 +664,7 @@
           "low": 279.0,
           "high52": 298.0,
           "low52": 155.25,
-          "delivery": "50.0%",
+          "delivery": "16.9%",
           "turnover_cr": 621.99,
           "universes": [
             "nifty500"
@@ -675,7 +682,7 @@
           "low": 401.55,
           "high52": 496.4,
           "low52": 287.0,
-          "delivery": "50.0%",
+          "delivery": "41.8%",
           "turnover_cr": 64.27,
           "universes": [
             "nifty500"
@@ -693,7 +700,7 @@
           "low": 378.05,
           "high52": 526.0,
           "low52": 341.0,
-          "delivery": "50.0%",
+          "delivery": "46.7%",
           "turnover_cr": 2.61,
           "universes": [
             "nifty500"
@@ -711,7 +718,7 @@
           "low": 1918.8,
           "high52": 3044.0,
           "low52": 1913.1,
-          "delivery": "50.0%",
+          "delivery": "53.2%",
           "turnover_cr": 20.4,
           "universes": [
             "nifty500"
@@ -729,7 +736,7 @@
           "low": 3483.5,
           "high52": 4128.3,
           "low52": 3012.6,
-          "delivery": "50.0%",
+          "delivery": "42.7%",
           "turnover_cr": 21.44,
           "universes": [
             "nifty500"
@@ -749,7 +756,7 @@
           "low": 2890.0,
           "high52": 59350.0,
           "low52": 2765.0,
-          "delivery": "50.0%",
+          "delivery": "21.3%",
           "turnover_cr": 1837.9,
           "universes": [
             "nifty100",
@@ -769,7 +776,7 @@
           "low": 963.0,
           "high52": 1556.0,
           "low52": 866.6,
-          "delivery": "50.0%",
+          "delivery": "19.4%",
           "turnover_cr": 194.3,
           "universes": [
             "nifty500"
@@ -787,7 +794,7 @@
           "low": 28.26,
           "high52": 49.05,
           "low52": 22.25,
-          "delivery": "50.0%",
+          "delivery": "28.2%",
           "turnover_cr": 262.67,
           "universes": [
             "nifty500"
@@ -805,7 +812,7 @@
           "low": 1835.0,
           "high52": 2295.0,
           "low52": 1366.7,
-          "delivery": "50.0%",
+          "delivery": "40.4%",
           "turnover_cr": 95.06,
           "universes": [
             "nifty500",
@@ -824,7 +831,7 @@
           "low": 464.0,
           "high52": 738.5,
           "low52": 406.15,
-          "delivery": "50.0%",
+          "delivery": "8.7%",
           "turnover_cr": 536.08,
           "universes": [
             "nifty500"
@@ -837,7 +844,7 @@
       "name": "Nifty Energy",
       "code": "ENERGY",
       "change": -0.42,
-      "turnoverCr": 6413.96,
+      "turnoverCr": 0.0,
       "advCount": 6,
       "decCount": 13,
       "stockCount": 19,
@@ -855,7 +862,7 @@
           "low": 1216.2,
           "high52": 1789.0,
           "low52": 803.1,
-          "delivery": "50.0%",
+          "delivery": "20.3%",
           "turnover_cr": 577.72,
           "universes": [
             "nifty100",
@@ -875,7 +882,7 @@
           "low": 508.7,
           "high52": 739.4,
           "low52": 456.0,
-          "delivery": "50.0%",
+          "delivery": "48.6%",
           "turnover_cr": 5.08,
           "universes": [
             "nifty500"
@@ -893,7 +900,7 @@
           "low": 1040.9,
           "high52": 1631.5,
           "low52": 765.0,
-          "delivery": "50.0%",
+          "delivery": "21.6%",
           "turnover_cr": 516.94,
           "universes": [
             "nifty100",
@@ -913,7 +920,7 @@
           "low": 1139.1,
           "high52": 1824.1,
           "low52": 1131.7,
-          "delivery": "50.0%",
+          "delivery": "49.5%",
           "turnover_cr": 21.96,
           "universes": [
             "nifty500"
@@ -931,7 +938,7 @@
           "low": 188.59,
           "high52": 254.2,
           "low52": 128.1,
-          "delivery": "50.0%",
+          "delivery": "29.1%",
           "turnover_cr": 777.2,
           "universes": [
             "nifty100",
@@ -953,7 +960,7 @@
           "low": 61.54,
           "high52": 88.8,
           "low52": 46.08,
-          "delivery": "50.0%",
+          "delivery": "15.5%",
           "turnover_cr": 191.47,
           "universes": [
             "nifty500"
@@ -971,7 +978,7 @@
           "low": 1249.5,
           "high52": NaN,
           "low52": NaN,
-          "delivery": "50.0%",
+          "delivery": "48.7%",
           "turnover_cr": 9.79,
           "universes": [
             "nifty500"
@@ -989,7 +996,7 @@
           "low": 31.1,
           "high52": NaN,
           "low52": NaN,
-          "delivery": "50.0%",
+          "delivery": "38.2%",
           "turnover_cr": 37.33,
           "universes": [
             "nifty500"
@@ -1007,7 +1014,7 @@
           "low": 474.45,
           "high52": 617.35,
           "low52": 427.75,
-          "delivery": "50.0%",
+          "delivery": "40.9%",
           "turnover_cr": 43.8,
           "universes": [
             "nifty500",
@@ -1026,7 +1033,7 @@
           "low": 10.86,
           "high52": 24.5,
           "low52": 10.74,
-          "delivery": "50.0%",
+          "delivery": "37.5%",
           "turnover_cr": 30.84,
           "universes": [
             "nifty500"
@@ -1039,7 +1046,7 @@
       "name": "Nifty Metal",
       "code": "METALS",
       "change": -0.2,
-      "turnoverCr": 2220.44,
+      "turnoverCr": 0.0,
       "advCount": 7,
       "decCount": 13,
       "stockCount": 20,
@@ -1057,7 +1064,7 @@
           "low": 427.4,
           "high52": 771.9,
           "low52": 394.55,
-          "delivery": "50.0%",
+          "delivery": "4.1%",
           "turnover_cr": 2047.35,
           "universes": [
             "nifty500"
@@ -1075,7 +1082,7 @@
           "low": 278.05,
           "high52": 593.95,
           "low52": 264.3,
-          "delivery": "50.0%",
+          "delivery": "38.8%",
           "turnover_cr": 34.74,
           "universes": [
             "nifty500"
@@ -1093,7 +1100,7 @@
           "low": 1338.9,
           "high52": 1913.6,
           "low52": 1266.9,
-          "delivery": "50.0%",
+          "delivery": "40.6%",
           "turnover_cr": 18.44,
           "universes": [
             "nifty500"
@@ -1111,7 +1118,7 @@
           "low": 2249.0,
           "high52": 3245.0,
           "low52": 1753.0,
-          "delivery": "50.0%",
+          "delivery": "32.9%",
           "turnover_cr": 643.19,
           "universes": [
             "nifty50",
@@ -1132,7 +1139,7 @@
           "low": 531.4,
           "high52": 733.0,
           "low52": 484.0,
-          "delivery": "50.0%",
+          "delivery": "40.8%",
           "turnover_cr": 55.15,
           "universes": [
             "nifty100",
@@ -1154,7 +1161,7 @@
           "low": 20.56,
           "high52": NaN,
           "low52": NaN,
-          "delivery": "50.0%",
+          "delivery": "45.7%",
           "turnover_cr": 24.47,
           "universes": [
             "nifty500"
@@ -1172,7 +1179,7 @@
           "low": 1560.0,
           "high52": 2125.0,
           "low52": 1042.9,
-          "delivery": "50.0%",
+          "delivery": "42.0%",
           "turnover_cr": 21.87,
           "universes": [
             "nifty500"
@@ -1190,7 +1197,7 @@
           "low": 448.8,
           "high52": 624.0,
           "low52": 424.05,
-          "delivery": "50.0%",
+          "delivery": "50.7%",
           "turnover_cr": 5.12,
           "universes": [
             "nifty500"
@@ -1208,7 +1215,7 @@
           "low": 349.3,
           "high52": NaN,
           "low52": NaN,
-          "delivery": "50.0%",
+          "delivery": "63.5%",
           "turnover_cr": 229.4,
           "universes": [
             "nifty100",
@@ -1227,7 +1234,7 @@
           "low": 696.5,
           "high52": 884.0,
           "low52": 652.25,
-          "delivery": "50.0%",
+          "delivery": "45.9%",
           "turnover_cr": 11.25,
           "universes": [
             "nifty500"
@@ -1240,7 +1247,7 @@
       "name": "Nifty Pharma",
       "code": "PHARMA",
       "change": -0.55,
-      "turnoverCr": 3436.58,
+      "turnoverCr": 0.0,
       "advCount": 17,
       "decCount": 27,
       "stockCount": 44,
@@ -1258,7 +1265,7 @@
           "low": 1563.1,
           "high52": 1663.2,
           "low52": 848.0,
-          "delivery": "50.0%",
+          "delivery": "60.3%",
           "turnover_cr": 21.94,
           "universes": [
             "nifty500"
@@ -1276,7 +1283,7 @@
           "low": 859.55,
           "high52": 901.3,
           "low52": 519.1,
-          "delivery": "50.0%",
+          "delivery": "49.1%",
           "turnover_cr": 68.87,
           "universes": [
             "nifty500"
@@ -1294,7 +1301,7 @@
           "low": 439.5,
           "high52": 678.95,
           "low52": 344.45,
-          "delivery": "50.0%",
+          "delivery": "59.3%",
           "turnover_cr": 34.04,
           "universes": [
             "nifty500"
@@ -1312,7 +1319,7 @@
           "low": 2203.0,
           "high52": 2258.0,
           "low52": 783.85,
-          "delivery": "50.0%",
+          "delivery": "42.4%",
           "turnover_cr": 176.78,
           "universes": [
             "nifty500"
@@ -1330,7 +1337,7 @@
           "low": 2871.4,
           "high52": 2931.3,
           "low52": 917.95,
-          "delivery": "50.0%",
+          "delivery": "37.0%",
           "turnover_cr": 582.13,
           "universes": [
             "nifty500",
@@ -1351,7 +1358,7 @@
           "low": 745.0,
           "high52": 858.0,
           "low52": 575.8,
-          "delivery": "50.0%",
+          "delivery": "50.8%",
           "turnover_cr": 11.3,
           "universes": [
             "nifty500"
@@ -1369,7 +1376,7 @@
           "low": 2083.8,
           "high52": 2233.6,
           "low52": 625.0,
-          "delivery": "50.0%",
+          "delivery": "46.7%",
           "turnover_cr": 21.79,
           "universes": [
             "nifty500"
@@ -1387,7 +1394,7 @@
           "low": 2226.6,
           "high52": 2403.8,
           "low52": 1356.0,
-          "delivery": "50.0%",
+          "delivery": "53.3%",
           "turnover_cr": 14.45,
           "universes": [
             "nifty500"
@@ -1405,7 +1412,7 @@
           "low": 843.1,
           "high52": 923.65,
           "low52": 531.8,
-          "delivery": "50.0%",
+          "delivery": "56.5%",
           "turnover_cr": 25.66,
           "universes": [
             "nifty500"
@@ -1423,7 +1430,7 @@
           "low": 418.4,
           "high52": 447.15,
           "low52": 318.4,
-          "delivery": "50.0%",
+          "delivery": "46.1%",
           "turnover_cr": 152.73,
           "universes": [
             "nifty500",
@@ -1437,7 +1444,7 @@
       "name": "Nifty FMCG",
       "code": "FMCG",
       "change": -2.09,
-      "turnoverCr": 2072.81,
+      "turnoverCr": 0.0,
       "advCount": 9,
       "decCount": 35,
       "stockCount": 44,
@@ -1455,7 +1462,7 @@
           "low": 3372.4,
           "high52": 7430.0,
           "low52": 3120.4,
-          "delivery": "50.0%",
+          "delivery": "30.9%",
           "turnover_cr": 12.92,
           "universes": [
             "nifty500"
@@ -1473,7 +1480,7 @@
           "low": 832.6,
           "high52": 916.75,
           "low52": 382.1,
-          "delivery": "50.0%",
+          "delivery": "53.5%",
           "turnover_cr": 20.45,
           "universes": [
             "nifty500"
@@ -1491,7 +1498,7 @@
           "low": 638.1,
           "high52": 780.95,
           "low52": 393.55,
-          "delivery": "50.0%",
+          "delivery": "46.0%",
           "turnover_cr": 17.9,
           "universes": [
             "nifty500"
@@ -1509,7 +1516,7 @@
           "low": 1647.1,
           "high52": 1836.0,
           "low52": 1304.1,
-          "delivery": "50.0%",
+          "delivery": "58.5%",
           "turnover_cr": 61.99,
           "universes": [
             "nifty500"
@@ -1527,7 +1534,7 @@
           "low": 295.5,
           "high52": 582.35,
           "low52": 294.9,
-          "delivery": "50.0%",
+          "delivery": "29.8%",
           "turnover_cr": 163.98,
           "universes": [
             "nifty500",
@@ -1548,7 +1555,7 @@
           "low": 1125.5,
           "high52": 1582.5,
           "low52": 930.5,
-          "delivery": "50.0%",
+          "delivery": "24.0%",
           "turnover_cr": 65.6,
           "universes": [
             "nifty500",
@@ -1567,7 +1574,7 @@
           "low": 2225.0,
           "high52": 2755.0,
           "low52": 1775.0,
-          "delivery": "50.0%",
+          "delivery": "32.7%",
           "turnover_cr": 13.7,
           "universes": [
             "nifty500"
@@ -1585,7 +1592,7 @@
           "low": 1263.1,
           "high52": 1563.4,
           "low52": 1210.8,
-          "delivery": "50.0%",
+          "delivery": "37.0%",
           "turnover_cr": 458.11,
           "universes": [
             "nifty500",
@@ -1604,7 +1611,7 @@
           "low": 2115.6,
           "high52": 2479.6,
           "low52": 1758.2,
-          "delivery": "50.0%",
+          "delivery": "46.7%",
           "turnover_cr": 228.98,
           "universes": [
             "nifty50",
@@ -1623,9 +1630,9 @@
           "vol_raw": 439296,
           "high": 408.35,
           "low": 396.0,
-          "high52": 545.75,
+          "high52": 540.0,
           "low52": 357.0,
-          "delivery": "50.0%",
+          "delivery": "72.8%",
           "turnover_cr": 17.71,
           "universes": [
             "nifty500"
@@ -1638,7 +1645,7 @@
       "name": "Nifty Realty",
       "code": "REALTY",
       "change": -1.94,
-      "turnoverCr": 557.14,
+      "turnoverCr": 0.0,
       "advCount": 0,
       "decCount": 11,
       "stockCount": 11,
@@ -1656,7 +1663,7 @@
           "low": 2277.7,
           "high52": 2564.7,
           "low52": 1465.6,
-          "delivery": "50.0%",
+          "delivery": "62.5%",
           "turnover_cr": 125.04,
           "universes": [
             "nifty500",
@@ -1675,7 +1682,7 @@
           "low": 810.0,
           "high52": 1153.9,
           "low52": 695.0,
-          "delivery": "50.0%",
+          "delivery": "10.5%",
           "turnover_cr": 16.47,
           "universes": [
             "nifty500"
@@ -1693,7 +1700,7 @@
           "low": 1655.0,
           "high52": 1891.9,
           "low52": 1090.0,
-          "delivery": "50.0%",
+          "delivery": "28.6%",
           "turnover_cr": 54.15,
           "universes": [
             "nifty500",
@@ -1712,7 +1719,7 @@
           "low": 777.8,
           "high52": 816.0,
           "low52": 489.4,
-          "delivery": "50.0%",
+          "delivery": "46.7%",
           "turnover_cr": 79.13,
           "universes": [
             "nifty100",
@@ -1732,7 +1739,7 @@
           "low": 1255.3,
           "high52": 1769.0,
           "low52": 995.0,
-          "delivery": "50.0%",
+          "delivery": "62.7%",
           "turnover_cr": 44.61,
           "universes": [
             "nifty500"
@@ -1752,7 +1759,7 @@
           "low": 1185.0,
           "high52": 1344.95,
           "low52": 650.8,
-          "delivery": "50.0%",
+          "delivery": "39.3%",
           "turnover_cr": 129.83,
           "universes": [
             "nifty500",
@@ -1771,7 +1778,7 @@
           "low": 1190.1,
           "high52": 1601.8,
           "low52": 1112.1,
-          "delivery": "50.0%",
+          "delivery": "60.3%",
           "turnover_cr": 20.66,
           "universes": [
             "nifty500"
@@ -1789,7 +1796,7 @@
           "low": 1750.0,
           "high52": 2002.3,
           "low52": 1391.2,
-          "delivery": "50.0%",
+          "delivery": "52.0%",
           "turnover_cr": 33.01,
           "universes": [
             "nifty500",
@@ -1808,7 +1815,7 @@
           "low": 409.0,
           "high52": 649.0,
           "low52": 381.55,
-          "delivery": "50.0%",
+          "delivery": "37.3%",
           "turnover_cr": 27.28,
           "universes": [
             "nifty500"
@@ -1826,7 +1833,7 @@
           "low": 540.45,
           "high52": 735.0,
           "low52": 450.75,
-          "delivery": "50.0%",
+          "delivery": "35.6%",
           "turnover_cr": 8.82,
           "universes": [
             "nifty500"
@@ -1839,7 +1846,7 @@
       "name": "Nifty Fin Services",
       "code": "FINSERV",
       "change": -0.37,
-      "turnoverCr": 7197.2,
+      "turnoverCr": 0.0,
       "advCount": 23,
       "decCount": 50,
       "stockCount": 73,
@@ -1857,7 +1864,7 @@
           "low": 900.0,
           "high52": 1317.7,
           "low52": 888.25,
-          "delivery": "50.0%",
+          "delivery": "15.5%",
           "turnover_cr": 198.25,
           "universes": [
             "nifty500"
@@ -1875,7 +1882,7 @@
           "low": 540.0,
           "high52": 625.8,
           "low52": 458.9,
-          "delivery": "50.0%",
+          "delivery": "32.3%",
           "turnover_cr": 309.42,
           "universes": [
             "nifty500",
@@ -1894,7 +1901,7 @@
           "low": 158.2,
           "high52": 309.0,
           "low52": 152.5,
-          "delivery": "50.0%",
+          "delivery": "47.7%",
           "turnover_cr": 104.28,
           "universes": [
             "nifty500"
@@ -1912,7 +1919,7 @@
           "low": 255.0,
           "high52": 338.6,
           "low52": 229.2,
-          "delivery": "50.0%",
+          "delivery": "26.2%",
           "turnover_cr": 56.01,
           "universes": [
             "nifty500",
@@ -1931,7 +1938,7 @@
           "low": 1188.5,
           "high52": 1939.0,
           "low52": 916.0,
-          "delivery": "50.0%",
+          "delivery": "31.4%",
           "turnover_cr": 237.53,
           "universes": [
             "nifty500",
@@ -1952,7 +1959,7 @@
           "low": 209.01,
           "high52": 287.45,
           "low52": 151.1,
-          "delivery": "50.0%",
+          "delivery": "5.9%",
           "turnover_cr": 937.92,
           "universes": [
             "nifty500"
@@ -1970,7 +1977,7 @@
           "low": 1580.2,
           "high52": 1960.0,
           "low52": 930.6,
-          "delivery": "50.0%",
+          "delivery": "35.4%",
           "turnover_cr": 1129.52,
           "universes": [
             "nifty500",
@@ -1989,7 +1996,7 @@
           "low": 155.05,
           "high52": 251.8,
           "low52": 134.73,
-          "delivery": "50.0%",
+          "delivery": "25.2%",
           "turnover_cr": 92.95,
           "universes": [
             "nifty500"
@@ -2007,7 +2014,7 @@
           "low": 960.7,
           "high52": 1115.8,
           "low52": 784.0,
-          "delivery": "50.0%",
+          "delivery": "41.5%",
           "turnover_cr": 60.86,
           "universes": [
             "nifty500",
@@ -2026,7 +2033,7 @@
           "low": 1783.1,
           "high52": 2326.4,
           "low52": 1490.1,
-          "delivery": "50.0%",
+          "delivery": "65.4%",
           "turnover_cr": 41.05,
           "universes": [
             "nifty500"
@@ -2039,7 +2046,7 @@
       "name": "Nifty Infra",
       "code": "INFRA",
       "change": -1.11,
-      "turnoverCr": 8667.87,
+      "turnoverCr": 0.0,
       "advCount": 35,
       "decCount": 160,
       "stockCount": 195,
@@ -2057,7 +2064,7 @@
           "low": 620.9,
           "high52": 795.0,
           "low52": 537.3,
-          "delivery": "50.0%",
+          "delivery": "6.6%",
           "turnover_cr": 2216.73,
           "universes": [
             "nifty500"
@@ -2075,7 +2082,7 @@
           "low": 48.72,
           "high52": 78.35,
           "low52": 47.6,
-          "delivery": "50.0%",
+          "delivery": "2.3%",
           "turnover_cr": 647.83,
           "universes": [
             "nifty500"
@@ -2093,7 +2100,7 @@
           "low": 233.01,
           "high52": 367.0,
           "low52": 200.91,
-          "delivery": "50.0%",
+          "delivery": "24.3%",
           "turnover_cr": 188.23,
           "universes": [
             "nifty500"
@@ -2111,7 +2118,7 @@
           "low": 50.65,
           "high52": 130.9,
           "low52": 47.67,
-          "delivery": "50.0%",
+          "delivery": "18.7%",
           "turnover_cr": 263.52,
           "universes": [
             "nifty500",
@@ -2130,7 +2137,7 @@
           "low": 1990.7,
           "high52": 2112.3,
           "low52": 829.0,
-          "delivery": "50.0%",
+          "delivery": "34.7%",
           "turnover_cr": 148.48,
           "universes": [
             "nifty500"
@@ -2150,7 +2157,7 @@
           "low": 2315.0,
           "high52": 3254.0,
           "low52": 1600.0,
-          "delivery": "50.0%",
+          "delivery": "44.6%",
           "turnover_cr": 60.72,
           "universes": [
             "nifty500"
@@ -2168,7 +2175,7 @@
           "low": 1890.0,
           "high52": 2124.0,
           "low52": 1223.0,
-          "delivery": "50.0%",
+          "delivery": "41.9%",
           "turnover_cr": 55.07,
           "universes": [
             "nifty500"
@@ -2186,7 +2193,7 @@
           "low": 25345.0,
           "high52": 27890.0,
           "low52": 14499.0,
-          "delivery": "50.0%",
+          "delivery": "39.2%",
           "turnover_cr": 44.58,
           "universes": [
             "nifty500"
@@ -2204,7 +2211,7 @@
           "low": 82.5,
           "high52": 139.5,
           "low52": 76.1,
-          "delivery": "50.0%",
+          "delivery": "35.9%",
           "turnover_cr": 179.57,
           "universes": [
             "nifty500",
@@ -2223,7 +2230,7 @@
           "low": 1608.3,
           "high52": 1755.0,
           "low52": 907.4,
-          "delivery": "50.0%",
+          "delivery": "45.5%",
           "turnover_cr": 89.4,
           "universes": [
             "nifty500"
@@ -2245,7 +2252,7 @@
       "low": 620.9,
       "high52": 795.0,
       "low52": 537.3,
-      "delivery": "50.0%",
+      "delivery": "6.6%",
       "turnover_cr": 2216.73,
       "universes": [
         "nifty500"
@@ -2263,7 +2270,7 @@
       "low": 427.4,
       "high52": 771.9,
       "low52": 394.55,
-      "delivery": "50.0%",
+      "delivery": "4.1%",
       "turnover_cr": 2047.35,
       "universes": [
         "nifty500"
@@ -2281,7 +2288,7 @@
       "low": 2890.0,
       "high52": 59350.0,
       "low52": 2765.0,
-      "delivery": "50.0%",
+      "delivery": "21.3%",
       "turnover_cr": 1837.9,
       "universes": [
         "nifty100",
@@ -2301,7 +2308,7 @@
       "low": 854.0,
       "high52": 1006.4,
       "low52": 669.2,
-      "delivery": "50.0%",
+      "delivery": "54.9%",
       "turnover_cr": 1335.37,
       "universes": [
         "nifty50",
@@ -2322,7 +2329,7 @@
       "low": 1622.5,
       "high52": 1685.1,
       "low52": 1187.6,
-      "delivery": "50.0%",
+      "delivery": "62.8%",
       "turnover_cr": 1309.55,
       "universes": [
         "nifty50",
@@ -2343,7 +2350,7 @@
       "low": 1930.6,
       "high52": 2172.9,
       "low52": 1726.3,
-      "delivery": "50.0%",
+      "delivery": "59.2%",
       "turnover_cr": 1266.98,
       "universes": [
         "nifty50",
@@ -2364,7 +2371,7 @@
       "low": 1580.2,
       "high52": 1960.0,
       "low52": 930.6,
-      "delivery": "50.0%",
+      "delivery": "35.4%",
       "turnover_cr": 1129.52,
       "universes": [
         "nifty500",
@@ -2383,7 +2390,7 @@
       "low": 1223.0,
       "high52": 1611.8,
       "low52": 1152.2,
-      "delivery": "50.0%",
+      "delivery": "58.2%",
       "turnover_cr": 1086.17,
       "universes": [
         "nifty50",
@@ -2404,7 +2411,7 @@
       "low": 18.39,
       "high52": 25.78,
       "low52": 15.1,
-      "delivery": "50.0%",
+      "delivery": "30.2%",
       "turnover_cr": 962.45,
       "universes": [
         "nifty500",
@@ -2423,7 +2430,7 @@
       "low": 209.01,
       "high52": 287.45,
       "low52": 151.1,
-      "delivery": "50.0%",
+      "delivery": "5.9%",
       "turnover_cr": 937.92,
       "universes": [
         "nifty500"
@@ -2441,7 +2448,7 @@
       "low": 5277.0,
       "high52": 5822.0,
       "low52": 3895.2,
-      "delivery": "50.0%",
+      "delivery": "41.3%",
       "turnover_cr": 791.15,
       "universes": [
         "nifty50",
@@ -2462,7 +2469,7 @@
       "low": 188.59,
       "high52": 254.2,
       "low52": 128.1,
-      "delivery": "50.0%",
+      "delivery": "29.1%",
       "turnover_cr": 777.2,
       "universes": [
         "nifty100",
@@ -2482,7 +2489,7 @@
       "low": 408.5,
       "high52": 473.45,
       "low52": 354.55,
-      "delivery": "50.0%",
+      "delivery": "45.0%",
       "turnover_cr": 769.22,
       "universes": [
         "nifty50",
@@ -2503,7 +2510,7 @@
       "low": 1085.3,
       "high52": 1234.7,
       "low52": 933.9,
-      "delivery": "50.0%",
+      "delivery": "48.1%",
       "turnover_cr": 678.17,
       "universes": [
         "nifty50",
@@ -2524,7 +2531,7 @@
       "low": 5201.7,
       "high52": 5390.0,
       "low52": 2131.0,
-      "delivery": "50.0%",
+      "delivery": "18.2%",
       "turnover_cr": 659.2,
       "universes": [
         "nifty500",
@@ -2543,7 +2550,7 @@
       "low": 1079.0,
       "high52": 1728.0,
       "low52": 980.4,
-      "delivery": "50.0%",
+      "delivery": "43.5%",
       "turnover_cr": 658.27,
       "universes": [
         "nifty50",
@@ -2564,7 +2571,7 @@
       "low": 48.72,
       "high52": 78.35,
       "low52": 47.6,
-      "delivery": "50.0%",
+      "delivery": "2.3%",
       "turnover_cr": 647.83,
       "universes": [
         "nifty500"
@@ -2582,7 +2589,7 @@
       "low": 4228.0,
       "high52": 4446.8,
       "low52": 2530.0,
-      "delivery": "50.0%",
+      "delivery": "40.3%",
       "turnover_cr": 644.22,
       "universes": [
         "nifty50",
@@ -2603,7 +2610,7 @@
       "low": 2249.0,
       "high52": 3245.0,
       "low52": 1753.0,
-      "delivery": "50.0%",
+      "delivery": "32.9%",
       "turnover_cr": 643.19,
       "universes": [
         "nifty50",
@@ -2624,7 +2631,7 @@
       "low": 204.64,
       "high52": 420.0,
       "low52": 169.0,
-      "delivery": "50.0%",
+      "delivery": "16.4%",
       "turnover_cr": 636.96,
       "universes": [
         "nifty500",
@@ -2643,7 +2650,7 @@
       "low": 279.0,
       "high52": 298.0,
       "low52": 155.25,
-      "delivery": "50.0%",
+      "delivery": "16.9%",
       "turnover_cr": 621.99,
       "universes": [
         "nifty500"
@@ -2661,7 +2668,7 @@
       "low": 1389.5,
       "high52": 1481.0,
       "low52": 1150.3,
-      "delivery": "50.0%",
+      "delivery": "64.1%",
       "turnover_cr": 600.51,
       "universes": [
         "nifty50",
@@ -2682,7 +2689,7 @@
       "low": 2871.4,
       "high52": 2931.3,
       "low52": 917.95,
-      "delivery": "50.0%",
+      "delivery": "37.0%",
       "turnover_cr": 582.13,
       "universes": [
         "nifty500",
@@ -2701,7 +2708,7 @@
       "low": 1216.2,
       "high52": 1789.0,
       "low52": 803.1,
-      "delivery": "50.0%",
+      "delivery": "20.3%",
       "turnover_cr": 577.72,
       "universes": [
         "nifty100",
@@ -2721,7 +2728,7 @@
       "low": 3434.0,
       "high52": 3839.9,
       "low52": 2744.3,
-      "delivery": "50.0%",
+      "delivery": "52.8%",
       "turnover_cr": 548.06,
       "universes": [
         "nifty50",
@@ -2742,7 +2749,7 @@
       "low": 321.05,
       "high52": 342.8,
       "low52": 163.55,
-      "delivery": "50.0%",
+      "delivery": "18.3%",
       "turnover_cr": 540.89,
       "universes": [
         "nifty500"
@@ -2760,7 +2767,7 @@
       "low": 464.0,
       "high52": 738.5,
       "low52": 406.15,
-      "delivery": "50.0%",
+      "delivery": "8.7%",
       "turnover_cr": 536.08,
       "universes": [
         "nifty500"
@@ -2778,7 +2785,7 @@
       "low": 1040.9,
       "high52": 1631.5,
       "low52": 765.0,
-      "delivery": "50.0%",
+      "delivery": "21.6%",
       "turnover_cr": 516.94,
       "universes": [
         "nifty100",
@@ -2798,7 +2805,7 @@
       "low": 12787.0,
       "high52": 13040.0,
       "low52": 5647.5,
-      "delivery": "50.0%",
+      "delivery": "57.5%",
       "turnover_cr": 501.14,
       "universes": [
         "nifty100",
@@ -2818,7 +2825,7 @@
       "low": 2456.9,
       "high52": 3350.0,
       "low52": 1976.8,
-      "delivery": "50.0%",
+      "delivery": "44.7%",
       "turnover_cr": 497.23,
       "universes": [
         "nifty50",
@@ -2839,7 +2846,7 @@
       "low": 995.3,
       "high52": 1077.85,
       "low52": 750.5,
-      "delivery": "50.0%",
+      "delivery": "45.8%",
       "turnover_cr": 470.32,
       "universes": [
         "nifty500",
@@ -2858,7 +2865,7 @@
       "low": 713.0,
       "high52": 734.0,
       "low52": 327.05,
-      "delivery": "50.0%",
+      "delivery": "20.3%",
       "turnover_cr": 470.24,
       "universes": [
         "nifty500",
@@ -2877,7 +2884,7 @@
       "low": 1263.1,
       "high52": 1563.4,
       "low52": 1210.8,
-      "delivery": "50.0%",
+      "delivery": "37.0%",
       "turnover_cr": 458.11,
       "universes": [
         "nifty500",
@@ -2896,7 +2903,7 @@
       "low": 403.7,
       "high52": 414.0,
       "low52": 212.6,
-      "delivery": "50.0%",
+      "delivery": "57.7%",
       "turnover_cr": 451.07,
       "universes": [
         "nifty50",
@@ -2917,7 +2924,7 @@
       "low": 507.2,
       "high52": 537.05,
       "low52": 345.5,
-      "delivery": "50.0%",
+      "delivery": "60.0%",
       "turnover_cr": 432.6,
       "universes": [
         "nifty50",
@@ -2938,7 +2945,7 @@
       "low": 4207.5,
       "high52": 4440.0,
       "low52": 3288.1,
-      "delivery": "50.0%",
+      "delivery": "47.3%",
       "turnover_cr": 426.12,
       "universes": [
         "nifty50",
@@ -2959,7 +2966,7 @@
       "low": 1782.4,
       "high52": 1979.0,
       "low52": 1292.0,
-      "delivery": "50.0%",
+      "delivery": "49.9%",
       "turnover_cr": 410.07,
       "universes": [
         "nifty50",
@@ -2980,7 +2987,7 @@
       "low": 2178.5,
       "high52": 2353.0,
       "low52": 1008.1,
-      "delivery": "50.0%",
+      "delivery": "42.1%",
       "turnover_cr": 409.45,
       "universes": [
         "nifty500",
@@ -2999,7 +3006,7 @@
       "low": 12340.0,
       "high52": 15000.0,
       "low52": 9600.0,
-      "delivery": "50.0%",
+      "delivery": "54.2%",
       "turnover_cr": 402.74,
       "universes": [
         "nifty500",
@@ -3018,7 +3025,7 @@
       "low": 886.85,
       "high52": 978.9,
       "low52": 652.05,
-      "delivery": "50.0%",
+      "delivery": "41.6%",
       "turnover_cr": 392.14,
       "universes": [
         "nifty50",
@@ -3039,7 +3046,7 @@
       "low": 295.45,
       "high52": 409.5,
       "low52": 252.8,
-      "delivery": "50.0%",
+      "delivery": "47.6%",
       "turnover_cr": 391.61,
       "universes": [
         "nifty50",
@@ -3060,7 +3067,7 @@
       "low": 5655.0,
       "high52": 5965.0,
       "low52": 3479.1,
-      "delivery": "50.0%",
+      "delivery": "44.4%",
       "turnover_cr": 374.21,
       "universes": [
         "nifty100",
@@ -3080,7 +3087,7 @@
       "low": 1068.4,
       "high52": 1176.4,
       "low52": 787.9,
-      "delivery": "50.0%",
+      "delivery": "55.2%",
       "turnover_cr": 344.01,
       "universes": [
         "nifty50",
@@ -3101,7 +3108,7 @@
       "low": 13190.0,
       "high52": 17370.0,
       "low52": 10985.0,
-      "delivery": "50.0%",
+      "delivery": "47.8%",
       "turnover_cr": 341.1,
       "universes": [
         "nifty50",
@@ -3122,7 +3129,7 @@
       "low": 392.0,
       "high52": 475.0,
       "low52": 67.42,
-      "delivery": "50.0%",
+      "delivery": "35.6%",
       "turnover_cr": 337.5,
       "universes": [
         "nifty500"
@@ -3140,7 +3147,7 @@
       "low": 1329.5,
       "high52": 1452.3,
       "low52": 1101.0,
-      "delivery": "50.0%",
+      "delivery": "65.0%",
       "turnover_cr": 337.15,
       "universes": [
         "nifty50",
@@ -3161,7 +3168,7 @@
       "low": 443.0,
       "high52": 464.0,
       "low52": 239.17,
-      "delivery": "50.0%",
+      "delivery": "45.8%",
       "turnover_cr": 333.81,
       "universes": [
         "nifty500",
@@ -3180,7 +3187,7 @@
       "low": 1900.5,
       "high52": 3557.0,
       "low52": 1892.0,
-      "delivery": "50.0%",
+      "delivery": "17.3%",
       "turnover_cr": 323.77,
       "universes": [
         "nifty500",
@@ -3199,7 +3206,7 @@
       "low": 540.0,
       "high52": 625.8,
       "low52": 458.9,
-      "delivery": "50.0%",
+      "delivery": "32.3%",
       "turnover_cr": 309.42,
       "universes": [
         "nifty500",
@@ -3218,7 +3225,7 @@
       "low": 2457.0,
       "high52": 4149.5,
       "low52": 2305.0,
-      "delivery": "50.0%",
+      "delivery": "26.0%",
       "turnover_cr": 306.63,
       "universes": [
         "nifty100",
@@ -3238,7 +3245,7 @@
       "low": 3934.1,
       "high52": 4178.9,
       "low52": 1990.0,
-      "delivery": "50.0%",
+      "delivery": "42.2%",
       "turnover_cr": 306.01,
       "universes": [
         "nifty500",
@@ -3257,7 +3264,7 @@
       "low": 604.1,
       "high52": 915.9,
       "low52": 604.1,
-      "delivery": "50.0%",
+      "delivery": "8.8%",
       "turnover_cr": 300.09,
       "universes": [
         "nifty500"
@@ -3275,7 +3282,7 @@
       "low": 1529.3,
       "high52": 1594.9,
       "low52": 1165.7,
-      "delivery": "50.0%",
+      "delivery": "59.6%",
       "turnover_cr": 291.01,
       "universes": [
         "nifty50",
@@ -3296,7 +3303,7 @@
       "low": 26450.0,
       "high52": 27100.0,
       "low52": 16184.0,
-      "delivery": "50.0%",
+      "delivery": "21.0%",
       "turnover_cr": 287.94,
       "universes": [
         "nifty500",
@@ -3315,7 +3322,7 @@
       "low": 915.0,
       "high52": 1176.0,
       "low52": 835.95,
-      "delivery": "50.0%",
+      "delivery": "59.3%",
       "turnover_cr": 285.25,
       "universes": [
         "nifty50",
@@ -3336,7 +3343,7 @@
       "low": 40.26,
       "high52": 54.3,
       "low52": 35.83,
-      "delivery": "50.0%",
+      "delivery": "48.8%",
       "turnover_cr": 278.5,
       "universes": [
         "nifty500",
@@ -3355,7 +3362,7 @@
       "low": 2676.3,
       "high52": 4538.6,
       "low52": 2565.0,
-      "delivery": "50.0%",
+      "delivery": "35.4%",
       "turnover_cr": 272.38,
       "universes": [
         "nifty500",
@@ -3374,7 +3381,7 @@
       "low": 50.65,
       "high52": 130.9,
       "low52": 47.67,
-      "delivery": "50.0%",
+      "delivery": "18.7%",
       "turnover_cr": 263.52,
       "universes": [
         "nifty500",
@@ -3393,7 +3400,7 @@
       "low": 28.26,
       "high52": 49.05,
       "low52": 22.25,
-      "delivery": "50.0%",
+      "delivery": "28.2%",
       "turnover_cr": 262.67,
       "universes": [
         "nifty500"
@@ -3411,7 +3418,7 @@
       "low": 10.76,
       "high52": 15.79,
       "low52": 8.13,
-      "delivery": "50.0%",
+      "delivery": "12.2%",
       "turnover_cr": 261.95,
       "universes": [
         "nifty100",
@@ -3431,7 +3438,7 @@
       "low": 868.05,
       "high52": 1153.7,
       "low52": 810.1,
-      "delivery": "50.0%",
+      "delivery": "54.6%",
       "turnover_cr": 261.36,
       "universes": [
         "nifty50",
@@ -3452,7 +3459,7 @@
       "low": 313.5,
       "high52": 414.4,
       "low52": 292.05,
-      "delivery": "50.0%",
+      "delivery": "50.1%",
       "turnover_cr": 258.47,
       "universes": [
         "nifty50",
@@ -3473,7 +3480,7 @@
       "low": 9441.5,
       "high52": 9720.0,
       "low52": 6696.5,
-      "delivery": "50.0%",
+      "delivery": "39.2%",
       "turnover_cr": 257.86,
       "universes": [
         "nifty50",
@@ -3494,7 +3501,7 @@
       "low": 2130.5,
       "high52": 2182.2,
       "low52": 1583.7,
-      "delivery": "50.0%",
+      "delivery": "53.0%",
       "turnover_cr": 249.26,
       "universes": [
         "nifty50",
@@ -3515,7 +3522,7 @@
       "low": 10275.0,
       "high52": 12470.0,
       "low52": 8624.0,
-      "delivery": "50.0%",
+      "delivery": "49.7%",
       "turnover_cr": 247.81,
       "universes": [
         "nifty50",
@@ -3536,7 +3543,7 @@
       "low": 1722.2,
       "high52": 1952.5,
       "low52": 1299.4,
-      "delivery": "50.0%",
+      "delivery": "53.7%",
       "turnover_cr": 241.87,
       "universes": [
         "nifty100",
@@ -3556,7 +3563,7 @@
       "low": 1095.2,
       "high52": 1167.9,
       "low52": 797.0,
-      "delivery": "50.0%",
+      "delivery": "52.2%",
       "turnover_cr": 240.95,
       "universes": [
         "nifty50",
@@ -3577,7 +3584,7 @@
       "low": 1188.5,
       "high52": 1939.0,
       "low52": 916.0,
-      "delivery": "50.0%",
+      "delivery": "31.4%",
       "turnover_cr": 237.53,
       "universes": [
         "nifty500",
@@ -3596,7 +3603,7 @@
       "low": 3081.3,
       "high52": 3411.1,
       "low52": 2502.5,
-      "delivery": "50.0%",
+      "delivery": "60.7%",
       "turnover_cr": 234.39,
       "universes": [
         "nifty50",
@@ -3617,7 +3624,7 @@
       "low": 349.3,
       "high52": NaN,
       "low52": NaN,
-      "delivery": "50.0%",
+      "delivery": "63.5%",
       "turnover_cr": 229.4,
       "universes": [
         "nifty100",
@@ -3636,7 +3643,7 @@
       "low": 2115.6,
       "high52": 2479.6,
       "low52": 1758.2,
-      "delivery": "50.0%",
+      "delivery": "46.7%",
       "turnover_cr": 228.98,
       "universes": [
         "nifty50",
@@ -3657,7 +3664,7 @@
       "low": 141.51,
       "high52": 156.49,
       "low52": 98.5,
-      "delivery": "50.0%",
+      "delivery": "39.0%",
       "turnover_cr": 228.68,
       "universes": [
         "nifty100",
@@ -3677,7 +3684,7 @@
       "low": 2108.2,
       "high52": 2529.5,
       "low52": 1892.9,
-      "delivery": "50.0%",
+      "delivery": "50.4%",
       "turnover_cr": 227.95,
       "universes": [
         "nifty500",
@@ -3696,7 +3703,7 @@
       "low": 465.45,
       "high52": 705.0,
       "low52": 409.1,
-      "delivery": "50.0%",
+      "delivery": "24.7%",
       "turnover_cr": 226.38,
       "universes": [
         "nifty500"
@@ -3714,7 +3721,7 @@
       "low": 157.76,
       "high52": 224.4,
       "low52": 156.7,
-      "delivery": "50.0%",
+      "delivery": "37.7%",
       "turnover_cr": 224.39,
       "universes": [
         "nifty50",
@@ -3735,7 +3742,7 @@
       "low": 255.05,
       "high52": 381.55,
       "low52": 236.35,
-      "delivery": "50.0%",
+      "delivery": "23.7%",
       "turnover_cr": 224.34,
       "universes": [
         "nifty500",
@@ -3754,7 +3761,7 @@
       "low": 1917.0,
       "high52": 1978.0,
       "low52": 1106.0,
-      "delivery": "50.0%",
+      "delivery": "58.2%",
       "turnover_cr": 222.58,
       "universes": [
         "nifty500",
@@ -3773,7 +3780,7 @@
       "low": 696.95,
       "high52": 1134.0,
       "low52": 666.9,
-      "delivery": "50.0%",
+      "delivery": "41.8%",
       "turnover_cr": 218.36,
       "universes": [
         "nifty500",
@@ -3792,7 +3799,7 @@
       "low": 30515.0,
       "high52": 38785.0,
       "low52": 16111.0,
-      "delivery": "50.0%",
+      "delivery": "37.8%",
       "turnover_cr": 214.17,
       "universes": [
         "nifty100",
@@ -3812,7 +3819,7 @@
       "low": 1385.8,
       "high52": 1780.1,
       "low52": 1030.0,
-      "delivery": "50.0%",
+      "delivery": "45.2%",
       "turnover_cr": 211.57,
       "universes": [
         "nifty50",
@@ -3833,7 +3840,7 @@
       "low": 4042.3,
       "high52": 5650.0,
       "low52": 2523.2,
-      "delivery": "50.0%",
+      "delivery": "47.0%",
       "turnover_cr": 210.08,
       "universes": [
         "nifty500",
@@ -3852,7 +3859,7 @@
       "low": 3166.3,
       "high52": 4338.4,
       "low52": 2183.67,
-      "delivery": "50.0%",
+      "delivery": "54.4%",
       "turnover_cr": 209.55,
       "universes": [
         "nifty50",
@@ -3873,7 +3880,7 @@
       "low": 487.1,
       "high52": 859.85,
       "low52": 462.8,
-      "delivery": "50.0%",
+      "delivery": "17.2%",
       "turnover_cr": 205.95,
       "universes": [
         "nifty500"
@@ -3891,7 +3898,7 @@
       "low": 900.0,
       "high52": 1317.7,
       "low52": 888.25,
-      "delivery": "50.0%",
+      "delivery": "15.5%",
       "turnover_cr": 198.25,
       "universes": [
         "nifty500"
@@ -3909,7 +3916,7 @@
       "low": 963.0,
       "high52": 1556.0,
       "low52": 866.6,
-      "delivery": "50.0%",
+      "delivery": "19.4%",
       "turnover_cr": 194.3,
       "universes": [
         "nifty500"
@@ -3927,7 +3934,7 @@
       "low": 61.54,
       "high52": 88.8,
       "low52": 46.08,
-      "delivery": "50.0%",
+      "delivery": "15.5%",
       "turnover_cr": 191.47,
       "universes": [
         "nifty500"
@@ -3945,7 +3952,7 @@
       "low": 11701.0,
       "high52": 13110.0,
       "low52": 10325.0,
-      "delivery": "50.0%",
+      "delivery": "48.7%",
       "turnover_cr": 191.35,
       "universes": [
         "nifty50",
@@ -3966,7 +3973,7 @@
       "low": 418.2,
       "high52": 555.8,
       "low52": 381.0,
-      "delivery": "50.0%",
+      "delivery": "52.2%",
       "turnover_cr": 189.08,
       "universes": [
         "nifty100",
@@ -3986,7 +3993,7 @@
       "low": 819.0,
       "high52": 934.1,
       "low52": 565.0,
-      "delivery": "50.0%",
+      "delivery": "60.3%",
       "turnover_cr": 188.92,
       "universes": [
         "nifty500",
@@ -4005,7 +4012,7 @@
       "low": 3720.0,
       "high52": 5950.0,
       "low52": 2996.0,
-      "delivery": "50.0%",
+      "delivery": "25.1%",
       "turnover_cr": 188.42,
       "universes": [
         "nifty500",
@@ -4024,7 +4031,7 @@
       "low": 233.01,
       "high52": 367.0,
       "low52": 200.91,
-      "delivery": "50.0%",
+      "delivery": "24.3%",
       "turnover_cr": 188.23,
       "universes": [
         "nifty500"
@@ -4042,7 +4049,7 @@
       "low": 903.5,
       "high52": 1010.1,
       "low52": 704.95,
-      "delivery": "50.0%",
+      "delivery": "38.9%",
       "turnover_cr": 188.2,
       "universes": [
         "nifty500",
@@ -4061,7 +4068,7 @@
       "low": 596.0,
       "high52": 630.0,
       "low52": 266.7,
-      "delivery": "50.0%",
+      "delivery": "29.4%",
       "turnover_cr": 183.3,
       "universes": [
         "nifty500"
@@ -4078,8 +4085,8 @@
       "high": 243.52,
       "low": 239.11,
       "high52": 247.64,
-      "low52": 142.4,
-      "delivery": "50.0%",
+      "low52": 142.9,
+      "delivery": "39.4%",
       "turnover_cr": 181.86,
       "universes": [
         "nifty500"
@@ -4097,7 +4104,7 @@
       "low": 82.5,
       "high52": 139.5,
       "low52": 76.1,
-      "delivery": "50.0%",
+      "delivery": "35.9%",
       "turnover_cr": 179.57,
       "universes": [
         "nifty500",
@@ -4116,7 +4123,7 @@
       "low": 4085.4,
       "high52": 6429.5,
       "low52": 3528.0,
-      "delivery": "50.0%",
+      "delivery": "53.3%",
       "turnover_cr": 177.37,
       "universes": [
         "nifty100",
@@ -4136,7 +4143,7 @@
       "low": 2203.0,
       "high52": 2258.0,
       "low52": 783.85,
-      "delivery": "50.0%",
+      "delivery": "42.4%",
       "turnover_cr": 176.78,
       "universes": [
         "nifty500"
@@ -4154,7 +4161,7 @@
       "low": 90.85,
       "high52": 115.64,
       "low52": 84.11,
-      "delivery": "50.0%",
+      "delivery": "63.7%",
       "turnover_cr": 175.0,
       "universes": [
         "nifty500",
@@ -4173,7 +4180,7 @@
       "low": 302.05,
       "high52": 486.5,
       "low52": 299.0,
-      "delivery": "50.0%",
+      "delivery": "46.8%",
       "turnover_cr": 169.84,
       "universes": [
         "nifty100",
@@ -4193,7 +4200,7 @@
       "low": 248.25,
       "high52": 408.0,
       "low52": 246.8,
-      "delivery": "50.0%",
+      "delivery": "32.8%",
       "turnover_cr": 169.15,
       "universes": [
         "nifty50",
@@ -4214,7 +4221,7 @@
       "low": 4776.0,
       "high52": 5186.7,
       "low52": 3825.0,
-      "delivery": "50.0%",
+      "delivery": "40.3%",
       "turnover_cr": 167.94,
       "universes": [
         "nifty50",
@@ -4235,7 +4242,7 @@
       "low": 87.45,
       "high52": 107.56,
       "low52": 56.0,
-      "delivery": "50.0%",
+      "delivery": "22.1%",
       "turnover_cr": 167.48,
       "universes": [
         "nifty500",
@@ -4254,7 +4261,7 @@
       "low": 5997.5,
       "high52": 6599.0,
       "low52": 4244.5,
-      "delivery": "50.0%",
+      "delivery": "39.5%",
       "turnover_cr": 166.83,
       "universes": [
         "nifty500",
@@ -4273,7 +4280,7 @@
       "low": 4455.0,
       "high52": 4568.0,
       "low52": 1570.0,
-      "delivery": "50.0%",
+      "delivery": "45.2%",
       "turnover_cr": 164.1,
       "universes": [
         "nifty500",
@@ -4292,7 +4299,7 @@
       "low": 295.5,
       "high52": 582.35,
       "low52": 294.9,
-      "delivery": "50.0%",
+      "delivery": "29.8%",
       "turnover_cr": 163.98,
       "universes": [
         "nifty500",
@@ -4311,7 +4318,7 @@
       "low": 2131.4,
       "high52": 2253.7,
       "low52": 589.0,
-      "delivery": "50.0%",
+      "delivery": "26.9%",
       "turnover_cr": 161.36,
       "universes": [
         "nifty500",
@@ -4330,7 +4337,7 @@
       "low": 7060.0,
       "high52": 10126.0,
       "low52": 6663.0,
-      "delivery": "50.0%",
+      "delivery": "39.2%",
       "turnover_cr": 161.14,
       "universes": [
         "nifty100",
@@ -4350,7 +4357,7 @@
       "low": 374.05,
       "high52": 410.85,
       "low52": 208.63,
-      "delivery": "50.0%",
+      "delivery": "43.7%",
       "turnover_cr": 160.81,
       "universes": [
         "nifty500",
@@ -4369,7 +4376,7 @@
       "low": 201.95,
       "high52": 306.0,
       "low52": 200.32,
-      "delivery": "50.0%",
+      "delivery": "46.1%",
       "turnover_cr": 157.38,
       "universes": [
         "nifty50",
@@ -4390,7 +4397,7 @@
       "low": 194.34,
       "high52": 219.72,
       "low52": 148.12,
-      "delivery": "50.0%",
+      "delivery": "44.5%",
       "turnover_cr": 156.85,
       "universes": [
         "nifty100",
@@ -4410,7 +4417,7 @@
       "low": 407.0,
       "high52": 429.6,
       "low52": 287.2,
-      "delivery": "50.0%",
+      "delivery": "37.9%",
       "turnover_cr": 154.65,
       "universes": [
         "nifty500",
@@ -4429,7 +4436,7 @@
       "low": 1551.1,
       "high52": 1593.5,
       "low52": 576.1,
-      "delivery": "50.0%",
+      "delivery": "33.5%",
       "turnover_cr": 152.83,
       "universes": [
         "nifty500"
@@ -4447,7 +4454,7 @@
       "low": 418.4,
       "high52": 447.15,
       "low52": 318.4,
-      "delivery": "50.0%",
+      "delivery": "46.1%",
       "turnover_cr": 152.73,
       "universes": [
         "nifty500",
@@ -4466,7 +4473,7 @@
       "low": 140.22,
       "high52": 215.42,
       "low52": 138.03,
-      "delivery": "50.0%",
+      "delivery": "48.8%",
       "turnover_cr": 151.8,
       "universes": [
         "nifty500",
@@ -4484,8 +4491,8 @@
       "high": 722.1,
       "low": 710.7,
       "high52": 762.75,
-      "low52": 402.0,
-      "delivery": "50.0%",
+      "low52": 403.2,
+      "delivery": "48.6%",
       "turnover_cr": 149.45,
       "universes": [
         "nifty500"
@@ -4503,7 +4510,7 @@
       "low": 1990.7,
       "high52": 2112.3,
       "low52": 829.0,
-      "delivery": "50.0%",
+      "delivery": "34.7%",
       "turnover_cr": 148.48,
       "universes": [
         "nifty500"
@@ -4521,7 +4528,7 @@
       "low": 2613.3,
       "high52": 2901.5,
       "low52": 2205.6,
-      "delivery": "50.0%",
+      "delivery": "59.0%",
       "turnover_cr": 148.17,
       "universes": [
         "nifty100",
@@ -4541,7 +4548,7 @@
       "low": 123.03,
       "high52": 162.89,
       "low52": 114.63,
-      "delivery": "50.0%",
+      "delivery": "44.2%",
       "turnover_cr": 147.41,
       "universes": [
         "nifty100",
@@ -4561,7 +4568,7 @@
       "low": 8333.0,
       "high52": 8530.0,
       "low52": 6442.0,
-      "delivery": "50.0%",
+      "delivery": "45.1%",
       "turnover_cr": 146.94,
       "universes": [
         "nifty50",
@@ -4582,7 +4589,7 @@
       "low": 1598.5,
       "high52": 2312.3,
       "low52": 1342.2,
-      "delivery": "50.0%",
+      "delivery": "54.4%",
       "turnover_cr": 146.19,
       "universes": [
         "nifty500",
@@ -4601,7 +4608,7 @@
       "low": 1275.6,
       "high52": 1553.0,
       "low52": 1147.4,
-      "delivery": "50.0%",
+      "delivery": "50.2%",
       "turnover_cr": 145.75,
       "universes": [
         "nifty50",
@@ -4622,7 +4629,7 @@
       "low": 4251.5,
       "high52": 5813.0,
       "low52": 3006.1,
-      "delivery": "50.0%",
+      "delivery": "28.1%",
       "turnover_cr": 145.24,
       "universes": [
         "nifty500"
@@ -4640,7 +4647,7 @@
       "low": 31.0,
       "high52": 60.45,
       "low52": 30.53,
-      "delivery": "50.0%",
+      "delivery": "34.8%",
       "turnover_cr": 143.07,
       "universes": [
         "nifty500",
@@ -4659,7 +4666,7 @@
       "low": 2262.1,
       "high52": 2975.0,
       "low52": 2013.0,
-      "delivery": "50.0%",
+      "delivery": "49.2%",
       "turnover_cr": 142.98,
       "universes": [
         "nifty500",
@@ -4678,7 +4685,7 @@
       "low": 152.33,
       "high52": 209.7,
       "low52": 124.0,
-      "delivery": "50.0%",
+      "delivery": "40.2%",
       "turnover_cr": 142.9,
       "universes": [
         "nifty500",
@@ -4697,7 +4704,7 @@
       "low": 380.95,
       "high52": 491.25,
       "low52": 380.05,
-      "delivery": "50.0%",
+      "delivery": "52.1%",
       "turnover_cr": 142.67,
       "universes": [
         "nifty50",
@@ -4718,7 +4725,7 @@
       "low": 774.25,
       "high52": 980.9,
       "low52": 525.5,
-      "delivery": "50.0%",
+      "delivery": "48.5%",
       "turnover_cr": 140.32,
       "universes": [
         "nifty100",
@@ -4738,7 +4745,7 @@
       "low": 2266.0,
       "high52": 2596.0,
       "low52": 1086.7,
-      "delivery": "50.0%",
+      "delivery": "43.1%",
       "turnover_cr": 139.1,
       "universes": [
         "nifty500"
@@ -4756,7 +4763,7 @@
       "low": 265.8,
       "high52": 324.95,
       "low52": 242.3,
-      "delivery": "50.0%",
+      "delivery": "57.4%",
       "turnover_cr": 137.93,
       "universes": [
         "nifty50",
@@ -4777,7 +4784,7 @@
       "low": 212.65,
       "high52": 368.75,
       "low52": 195.55,
-      "delivery": "50.0%",
+      "delivery": "13.8%",
       "turnover_cr": 137.22,
       "universes": [
         "nifty500"
@@ -4795,7 +4802,7 @@
       "low": 265.1,
       "high52": 278.45,
       "low52": 125.56,
-      "delivery": "50.0%",
+      "delivery": "46.2%",
       "turnover_cr": 135.36,
       "universes": [
         "nifty500"
@@ -4813,7 +4820,7 @@
       "low": 322.85,
       "high52": 573.1,
       "low52": 315.5,
-      "delivery": "50.0%",
+      "delivery": "28.1%",
       "turnover_cr": 133.47,
       "universes": [
         "nifty100",
@@ -4833,7 +4840,7 @@
       "low": 213.14,
       "high52": NaN,
       "low52": NaN,
-      "delivery": "50.0%",
+      "delivery": "10.1%",
       "turnover_cr": 131.2,
       "universes": [
         "nifty500"
@@ -4851,7 +4858,7 @@
       "low": 14960.0,
       "high52": 19265.0,
       "low52": 6801.0,
-      "delivery": "50.0%",
+      "delivery": "33.7%",
       "turnover_cr": 131.06,
       "universes": [
         "nifty500",
@@ -4870,7 +4877,7 @@
       "low": 1120.2,
       "high52": 1768.7,
       "low52": 1120.2,
-      "delivery": "50.0%",
+      "delivery": "24.6%",
       "turnover_cr": 130.31,
       "universes": [
         "nifty500",
@@ -4889,7 +4896,7 @@
       "low": 1185.0,
       "high52": 1344.95,
       "low52": 650.8,
-      "delivery": "50.0%",
+      "delivery": "39.3%",
       "turnover_cr": 129.83,
       "universes": [
         "nifty500",
@@ -4908,7 +4915,7 @@
       "low": 145.5,
       "high52": 188.96,
       "low52": 124.92,
-      "delivery": "50.0%",
+      "delivery": "56.2%",
       "turnover_cr": 128.36,
       "universes": [
         "nifty100",
@@ -4928,7 +4935,7 @@
       "low": 5197.5,
       "high52": 6049.0,
       "low52": 4671.5,
-      "delivery": "50.0%",
+      "delivery": "47.5%",
       "turnover_cr": 125.16,
       "universes": [
         "nifty500",
@@ -4947,7 +4954,7 @@
       "low": 2277.7,
       "high52": 2564.7,
       "low52": 1465.6,
-      "delivery": "50.0%",
+      "delivery": "62.5%",
       "turnover_cr": 125.04,
       "universes": [
         "nifty500",
@@ -4966,7 +4973,7 @@
       "low": 5362.2,
       "high52": 5500.0,
       "low52": 1622.8,
-      "delivery": "50.0%",
+      "delivery": "34.4%",
       "turnover_cr": 124.55,
       "universes": [
         "nifty500"
@@ -4984,7 +4991,7 @@
       "low": 79.44,
       "high52": 89.61,
       "low52": 58.08,
-      "delivery": "50.0%",
+      "delivery": "47.6%",
       "turnover_cr": 123.47,
       "universes": [
         "nifty500",
@@ -5003,7 +5010,7 @@
       "low": 11717.0,
       "high52": 12090.0,
       "low52": 5606.5,
-      "delivery": "50.0%",
+      "delivery": "38.3%",
       "turnover_cr": 123.31,
       "universes": [
         "nifty500",
@@ -5022,7 +5029,7 @@
       "low": 214.75,
       "high52": 307.5,
       "low52": 214.18,
-      "delivery": "50.0%",
+      "delivery": "50.4%",
       "turnover_cr": 122.21,
       "universes": [
         "nifty50",
@@ -5043,7 +5050,7 @@
       "low": 1299.0,
       "high52": 1370.0,
       "low52": 1073.2,
-      "delivery": "50.0%",
+      "delivery": "36.2%",
       "turnover_cr": 120.25,
       "universes": [
         "nifty50",
@@ -5064,7 +5071,7 @@
       "low": 50.84,
       "high52": 73.94,
       "low52": 48.8,
-      "delivery": "50.0%",
+      "delivery": "35.3%",
       "turnover_cr": 119.67,
       "universes": [
         "fno"
@@ -5082,7 +5089,7 @@
       "low": 968.6,
       "high52": 1013.4,
       "low52": 437.7,
-      "delivery": "50.0%",
+      "delivery": "52.0%",
       "turnover_cr": 118.83,
       "universes": [
         "nifty500",
@@ -5101,7 +5108,7 @@
       "low": 162.2,
       "high52": 184.0,
       "low52": 123.64,
-      "delivery": "50.0%",
+      "delivery": "38.7%",
       "turnover_cr": 118.45,
       "universes": [
         "nifty500",
@@ -5120,7 +5127,7 @@
       "low": 7532.5,
       "high52": 7924.5,
       "low52": 4637.5,
-      "delivery": "50.0%",
+      "delivery": "53.6%",
       "turnover_cr": 116.99,
       "universes": [
         "nifty100",
@@ -5140,7 +5147,7 @@
       "low": 4220.0,
       "high52": 4808.6,
       "low52": 2500.0,
-      "delivery": "50.0%",
+      "delivery": "43.1%",
       "turnover_cr": 116.9,
       "universes": [
         "nifty500",
@@ -5159,7 +5166,7 @@
       "low": 1320.0,
       "high52": 1475.7,
       "low52": 994.0,
-      "delivery": "50.0%",
+      "delivery": "56.6%",
       "turnover_cr": 116.61,
       "universes": [
         "nifty500",
@@ -5178,7 +5185,7 @@
       "low": 4205.0,
       "high52": 6100.0,
       "low52": 3883.1,
-      "delivery": "50.0%",
+      "delivery": "52.2%",
       "turnover_cr": 114.15,
       "universes": [
         "nifty100",
@@ -5198,7 +5205,7 @@
       "low": 28800.0,
       "high52": 43855.0,
       "low52": 28800.0,
-      "delivery": "50.0%",
+      "delivery": "38.2%",
       "turnover_cr": 113.94,
       "universes": [
         "nifty500",
@@ -5217,7 +5224,7 @@
       "low": 314.6,
       "high52": 464.9,
       "low52": 314.6,
-      "delivery": "50.0%",
+      "delivery": "40.0%",
       "turnover_cr": 113.22,
       "universes": [
         "nifty100",
@@ -5237,7 +5244,7 @@
       "low": 76.5,
       "high52": 137.17,
       "low52": 73.05,
-      "delivery": "50.0%",
+      "delivery": "26.3%",
       "turnover_cr": 111.36,
       "universes": [
         "nifty100",
@@ -5257,7 +5264,7 @@
       "low": 3342.1,
       "high52": 3533.9,
       "low52": 1573.6,
-      "delivery": "50.0%",
+      "delivery": "61.5%",
       "turnover_cr": 108.76,
       "universes": [
         "nifty500"
@@ -5275,7 +5282,7 @@
       "low": 291.45,
       "high52": 391.65,
       "low52": 266.6,
-      "delivery": "50.0%",
+      "delivery": "54.9%",
       "turnover_cr": 105.81,
       "universes": [
         "nifty100",
@@ -5295,7 +5302,7 @@
       "low": 158.2,
       "high52": 309.0,
       "low52": 152.5,
-      "delivery": "50.0%",
+      "delivery": "47.7%",
       "turnover_cr": 104.28,
       "universes": [
         "nifty500"
@@ -5313,7 +5320,7 @@
       "low": 2070.6,
       "high52": 2499.0,
       "low52": 1651.1,
-      "delivery": "50.0%",
+      "delivery": "25.7%",
       "turnover_cr": 103.74,
       "universes": [
         "nifty500",
@@ -5332,7 +5339,7 @@
       "low": 249.7,
       "high52": 415.0,
       "low52": 245.8,
-      "delivery": "50.0%",
+      "delivery": "57.5%",
       "turnover_cr": 103.67,
       "universes": [
         "nifty500"
@@ -5350,7 +5357,7 @@
       "low": 1648.0,
       "high52": 2021.5,
       "low52": 1423.1,
-      "delivery": "50.0%",
+      "delivery": "51.0%",
       "turnover_cr": 103.66,
       "universes": [
         "nifty500",
@@ -5369,7 +5376,7 @@
       "low": 3275.9,
       "high52": 3355.2,
       "low52": 1842.0,
-      "delivery": "50.0%",
+      "delivery": "40.8%",
       "turnover_cr": 103.48,
       "universes": [
         "nifty500",
@@ -5388,7 +5395,7 @@
       "low": 376.15,
       "high52": 760.05,
       "low52": 363.2,
-      "delivery": "50.0%",
+      "delivery": "42.9%",
       "turnover_cr": 103.28,
       "universes": [
         "nifty500"
@@ -5406,7 +5413,7 @@
       "low": 1287.9,
       "high52": 1330.0,
       "low52": 614.9,
-      "delivery": "50.0%",
+      "delivery": "40.8%",
       "turnover_cr": 102.31,
       "universes": [
         "nifty500",
@@ -5425,7 +5432,7 @@
       "low": 399.0,
       "high52": 509.0,
       "low52": 357.05,
-      "delivery": "50.0%",
+      "delivery": "50.3%",
       "turnover_cr": 102.23,
       "universes": [
         "nifty100",
@@ -5444,7 +5451,7 @@
       "low": 411.0,
       "high52": 577.45,
       "low52": 397.3,
-      "delivery": "50.0%",
+      "delivery": "49.8%",
       "turnover_cr": 102.18,
       "universes": [
         "nifty500",
@@ -5463,7 +5470,7 @@
       "low": 1627.3,
       "high52": 2720.0,
       "low52": 1058.5,
-      "delivery": "50.0%",
+      "delivery": "14.8%",
       "turnover_cr": 101.76,
       "universes": [
         "nifty500"
@@ -5481,7 +5488,7 @@
       "low": 374.0,
       "high52": 387.0,
       "low52": 232.0,
-      "delivery": "50.0%",
+      "delivery": "49.5%",
       "turnover_cr": 101.41,
       "universes": [
         "nifty500",
@@ -5500,7 +5507,7 @@
       "low": 183.5,
       "high52": 400.7,
       "low52": 176.8,
-      "delivery": "50.0%",
+      "delivery": "18.0%",
       "turnover_cr": 101.31,
       "universes": [
         "nifty500",
@@ -5519,7 +5526,7 @@
       "low": 4224.6,
       "high52": 4636.1,
       "low52": 3228.0,
-      "delivery": "50.0%",
+      "delivery": "40.6%",
       "turnover_cr": 100.23,
       "universes": [
         "nifty100",
@@ -5539,7 +5546,7 @@
       "low": 181.26,
       "high52": 273.1,
       "low52": 156.79,
-      "delivery": "50.0%",
+      "delivery": "30.9%",
       "turnover_cr": 98.91,
       "universes": [
         "nifty100",
@@ -5559,7 +5566,7 @@
       "low": 291.9,
       "high52": 325.5,
       "low52": 223.82,
-      "delivery": "50.0%",
+      "delivery": "37.5%",
       "turnover_cr": 98.32,
       "universes": [
         "nifty100",
@@ -5579,7 +5586,7 @@
       "low": 1664.1,
       "high52": 1822.6,
       "low52": 634.5,
-      "delivery": "50.0%",
+      "delivery": "30.6%",
       "turnover_cr": 98.19,
       "universes": [
         "nifty500",
@@ -5598,7 +5605,7 @@
       "low": 5075.0,
       "high52": 5319.5,
       "low52": 3695.0,
-      "delivery": "50.0%",
+      "delivery": "57.6%",
       "turnover_cr": 95.9,
       "universes": [
         "nifty100",
@@ -5618,7 +5625,7 @@
       "low": 1835.0,
       "high52": 2295.0,
       "low52": 1366.7,
-      "delivery": "50.0%",
+      "delivery": "40.4%",
       "turnover_cr": 95.06,
       "universes": [
         "nifty500",
@@ -5637,7 +5644,7 @@
       "low": 221.75,
       "high52": 795.0,
       "low52": 221.12,
-      "delivery": "50.0%",
+      "delivery": "36.5%",
       "turnover_cr": 94.54,
       "universes": [
         "nifty100",
@@ -5657,7 +5664,7 @@
       "low": 1178.6,
       "high52": 1391.0,
       "low52": 908.3,
-      "delivery": "50.0%",
+      "delivery": "58.0%",
       "turnover_cr": 94.28,
       "universes": [
         "nifty500",
@@ -5676,7 +5683,7 @@
       "low": 9323.0,
       "high52": 12540.0,
       "low52": 6234.5,
-      "delivery": "50.0%",
+      "delivery": "29.9%",
       "turnover_cr": 93.14,
       "universes": [
         "nifty500",
@@ -5695,7 +5702,7 @@
       "low": 155.05,
       "high52": 251.8,
       "low52": 134.73,
-      "delivery": "50.0%",
+      "delivery": "25.2%",
       "turnover_cr": 92.95,
       "universes": [
         "nifty500"
@@ -5713,7 +5720,7 @@
       "low": 129.0,
       "high52": 201.75,
       "low52": 97.35,
-      "delivery": "50.0%",
+      "delivery": "23.6%",
       "turnover_cr": 92.22,
       "universes": [
         "nifty500"
@@ -5731,7 +5738,7 @@
       "low": 319.9,
       "high52": 753.9,
       "low52": 191.71,
-      "delivery": "50.0%",
+      "delivery": "39.4%",
       "turnover_cr": 91.19,
       "universes": [
         "nifty500"
@@ -5749,7 +5756,7 @@
       "low": 1017.4,
       "high52": 1165.0,
       "low52": 444.3,
-      "delivery": "50.0%",
+      "delivery": "30.0%",
       "turnover_cr": 90.73,
       "universes": [
         "nifty500"
@@ -5767,7 +5774,7 @@
       "low": 1608.3,
       "high52": 1755.0,
       "low52": 907.4,
-      "delivery": "50.0%",
+      "delivery": "45.5%",
       "turnover_cr": 89.4,
       "universes": [
         "nifty500"
@@ -5785,7 +5792,7 @@
       "low": 172.7,
       "high52": 282.25,
       "low52": 59.82,
-      "delivery": "50.0%",
+      "delivery": "56.3%",
       "turnover_cr": 88.61,
       "universes": [
         "nifty500"
@@ -5803,7 +5810,7 @@
       "low": 21880.0,
       "high52": 28090.0,
       "low52": 21355.0,
-      "delivery": "50.0%",
+      "delivery": "57.0%",
       "turnover_cr": 86.92,
       "universes": [
         "nifty500",
@@ -5822,7 +5829,7 @@
       "low": 530.85,
       "high52": 548.7,
       "low52": 361.2,
-      "delivery": "50.0%",
+      "delivery": "46.3%",
       "turnover_cr": 86.31,
       "universes": [
         "nifty500"
@@ -5840,7 +5847,7 @@
       "low": 6317.0,
       "high52": 8974.0,
       "low52": 5400.5,
-      "delivery": "50.0%",
+      "delivery": "25.5%",
       "turnover_cr": 83.58,
       "universes": [
         "nifty500",
@@ -5859,7 +5866,7 @@
       "low": 3401.6,
       "high52": 4644.0,
       "low52": 3102.3,
-      "delivery": "50.0%",
+      "delivery": "52.8%",
       "turnover_cr": 82.87,
       "universes": [
         "nifty100",
@@ -5879,7 +5886,7 @@
       "low": 478.3,
       "high52": 812.2,
       "low52": 476.45,
-      "delivery": "50.0%",
+      "delivery": "57.8%",
       "turnover_cr": 82.84,
       "universes": [
         "nifty500",
@@ -5898,7 +5905,7 @@
       "low": 1364.0,
       "high52": 1524.0,
       "low52": 1116.3,
-      "delivery": "50.0%",
+      "delivery": "32.2%",
       "turnover_cr": 81.82,
       "universes": [
         "nifty500",
@@ -5917,7 +5924,7 @@
       "low": 163.53,
       "high52": 174.98,
       "low52": 102.82,
-      "delivery": "50.0%",
+      "delivery": "48.6%",
       "turnover_cr": 79.37,
       "universes": [
         "nifty100",
@@ -5937,7 +5944,7 @@
       "low": 1729.0,
       "high52": 2132.0,
       "low52": 1607.7,
-      "delivery": "50.0%",
+      "delivery": "45.3%",
       "turnover_cr": 79.28,
       "universes": [
         "nifty50",
@@ -5958,7 +5965,7 @@
       "low": 777.8,
       "high52": 816.0,
       "low52": 489.4,
-      "delivery": "50.0%",
+      "delivery": "46.7%",
       "turnover_cr": 79.13,
       "universes": [
         "nifty100",
@@ -5978,7 +5985,7 @@
       "low": 272.67,
       "high52": 340.0,
       "low52": 203.15,
-      "delivery": "50.0%",
+      "delivery": "21.6%",
       "turnover_cr": 78.78,
       "universes": [
         "nifty500"
@@ -5996,7 +6003,7 @@
       "low": 3510.6,
       "high52": 5899.0,
       "low52": 3510.6,
-      "delivery": "50.0%",
+      "delivery": "32.0%",
       "turnover_cr": 78.71,
       "universes": [
         "nifty500",
@@ -6015,7 +6022,7 @@
       "low": 3710.4,
       "high52": 4149.4,
       "low52": 2826.0,
-      "delivery": "50.0%",
+      "delivery": "46.0%",
       "turnover_cr": 78.44,
       "universes": [
         "nifty100",
@@ -6035,7 +6042,7 @@
       "low": 943.0,
       "high52": 1144.1,
       "low52": 831.65,
-      "delivery": "50.0%",
+      "delivery": "43.5%",
       "turnover_cr": 78.14,
       "universes": [
         "nifty500",
@@ -6054,7 +6061,7 @@
       "low": 2872.8,
       "high52": 4074.8,
       "low52": 2872.8,
-      "delivery": "50.0%",
+      "delivery": "48.4%",
       "turnover_cr": 78.13,
       "universes": [
         "nifty500",
@@ -6073,7 +6080,7 @@
       "low": 116.7,
       "high52": 192.34,
       "low52": 111.42,
-      "delivery": "50.0%",
+      "delivery": "60.1%",
       "turnover_cr": 77.86,
       "universes": [
         "nifty500"
@@ -6091,7 +6098,7 @@
       "low": 716.5,
       "high52": 844.9,
       "low52": 611.4,
-      "delivery": "50.0%",
+      "delivery": "28.1%",
       "turnover_cr": 76.14,
       "universes": [
         "nifty500",
@@ -6110,7 +6117,7 @@
       "low": 320.0,
       "high52": 375.5,
       "low52": 233.42,
-      "delivery": "50.0%",
+      "delivery": "66.1%",
       "turnover_cr": 75.97,
       "universes": [
         "nifty500"
@@ -6128,7 +6135,7 @@
       "low": 1595.1,
       "high52": 2301.6,
       "low52": 1563.9,
-      "delivery": "50.0%",
+      "delivery": "60.4%",
       "turnover_cr": 75.79,
       "universes": [
         "nifty500",
@@ -6147,7 +6154,7 @@
       "low": 2427.4,
       "high52": 3143.0,
       "low52": 2178.3,
-      "delivery": "50.0%",
+      "delivery": "51.6%",
       "turnover_cr": 75.69,
       "universes": [
         "nifty500",
@@ -6165,8 +6172,8 @@
       "high": 314.15,
       "low": 306.7,
       "high52": 397.85,
-      "low52": 245.26,
-      "delivery": "50.0%",
+      "low52": 245.7,
+      "delivery": "43.4%",
       "turnover_cr": 75.22,
       "universes": [
         "nifty500",
@@ -6185,7 +6192,7 @@
       "low": 150.87,
       "high52": 220.76,
       "low52": 136.9,
-      "delivery": "50.0%",
+      "delivery": "40.2%",
       "turnover_cr": 74.98,
       "universes": [
         "nifty500",
@@ -6204,7 +6211,7 @@
       "low": 1063.0,
       "high52": 1842.8,
       "low52": 1058.5,
-      "delivery": "50.0%",
+      "delivery": "33.1%",
       "turnover_cr": 74.55,
       "universes": [
         "nifty500",
@@ -6223,7 +6230,7 @@
       "low": 390.85,
       "high52": 508.45,
       "low52": 316.2,
-      "delivery": "50.0%",
+      "delivery": "64.0%",
       "turnover_cr": 73.75,
       "universes": [
         "nifty500",
@@ -6242,7 +6249,7 @@
       "low": 339.15,
       "high52": 378.05,
       "low52": 242.3,
-      "delivery": "50.0%",
+      "delivery": "46.7%",
       "turnover_cr": 73.09,
       "universes": [
         "nifty500",
@@ -6261,7 +6268,7 @@
       "low": 19315.0,
       "high52": 22700.0,
       "low52": 11646.0,
-      "delivery": "50.0%",
+      "delivery": "36.5%",
       "turnover_cr": 72.94,
       "universes": [
         "nifty100",
@@ -6281,7 +6288,7 @@
       "low": 360.15,
       "high52": 481.5,
       "low52": 355.55,
-      "delivery": "50.0%",
+      "delivery": "52.0%",
       "turnover_cr": 72.71,
       "universes": [
         "nifty500",
@@ -6300,7 +6307,7 @@
       "low": 1448.2,
       "high52": 1543.0,
       "low52": 750.3,
-      "delivery": "50.0%",
+      "delivery": "43.8%",
       "turnover_cr": 72.05,
       "universes": [
         "nifty500"
@@ -6318,7 +6325,7 @@
       "low": 1870.0,
       "high52": 2810.0,
       "low52": 1687.5,
-      "delivery": "50.0%",
+      "delivery": "33.4%",
       "turnover_cr": 71.22,
       "universes": [
         "nifty100",
@@ -6338,7 +6345,7 @@
       "low": 317.4,
       "high52": 332.85,
       "low52": 158.0,
-      "delivery": "50.0%",
+      "delivery": "31.9%",
       "turnover_cr": 70.52,
       "universes": [
         "nifty500"
@@ -6356,7 +6363,7 @@
       "low": 859.55,
       "high52": 901.3,
       "low52": 519.1,
-      "delivery": "50.0%",
+      "delivery": "49.1%",
       "turnover_cr": 68.87,
       "universes": [
         "nifty500"
@@ -6374,7 +6381,7 @@
       "low": 215.0,
       "high52": 310.5,
       "low52": 189.3,
-      "delivery": "50.0%",
+      "delivery": "31.3%",
       "turnover_cr": 68.69,
       "universes": [
         "nifty500",
@@ -6393,7 +6400,7 @@
       "low": 196.0,
       "high52": 253.99,
       "low52": 169.84,
-      "delivery": "50.0%",
+      "delivery": "32.4%",
       "turnover_cr": 68.52,
       "universes": [
         "nifty500",
@@ -6412,7 +6419,7 @@
       "low": 970.0,
       "high52": 1269.5,
       "low52": 795.8,
-      "delivery": "50.0%",
+      "delivery": "40.2%",
       "turnover_cr": 67.88,
       "universes": [
         "nifty500",
@@ -6431,7 +6438,7 @@
       "low": 2464.8,
       "high52": 2914.5,
       "low52": 2115.0,
-      "delivery": "50.0%",
+      "delivery": "41.4%",
       "turnover_cr": 67.37,
       "universes": [
         "nifty50",
@@ -6452,7 +6459,7 @@
       "low": 400.55,
       "high52": 454.0,
       "low52": 360.75,
-      "delivery": "50.0%",
+      "delivery": "51.2%",
       "turnover_cr": 66.72,
       "universes": [
         "nifty500",
@@ -6471,7 +6478,7 @@
       "low": 178.89,
       "high52": 203.0,
       "low52": 134.36,
-      "delivery": "50.0%",
+      "delivery": "46.0%",
       "turnover_cr": 66.13,
       "universes": [
         "nifty100",
@@ -6491,7 +6498,7 @@
       "low": 7290.0,
       "high52": 8714.0,
       "low52": 2238.2,
-      "delivery": "50.0%",
+      "delivery": "49.8%",
       "turnover_cr": 65.97,
       "universes": [
         "nifty500"
@@ -6509,7 +6516,7 @@
       "low": 620.0,
       "high52": 856.1,
       "low52": 301.2,
-      "delivery": "50.0%",
+      "delivery": "42.5%",
       "turnover_cr": 65.63,
       "universes": [
         "nifty500"
@@ -6527,7 +6534,7 @@
       "low": 1125.5,
       "high52": 1582.5,
       "low52": 930.5,
-      "delivery": "50.0%",
+      "delivery": "24.0%",
       "turnover_cr": 65.6,
       "universes": [
         "nifty500",
@@ -6546,7 +6553,7 @@
       "low": 1315.0,
       "high52": 1451.5,
       "low52": 1067.8,
-      "delivery": "50.0%",
+      "delivery": "29.4%",
       "turnover_cr": 65.4,
       "universes": [
         "nifty500"
@@ -6563,8 +6570,8 @@
       "high": 418.75,
       "low": 412.4,
       "high52": 531.0,
-      "low52": 396.3,
-      "delivery": "50.0%",
+      "low52": 396.75,
+      "delivery": "52.2%",
       "turnover_cr": 64.62,
       "universes": [
         "nifty500",
@@ -6583,7 +6590,7 @@
       "low": 1233.3,
       "high52": 1296.9,
       "low52": 906.05,
-      "delivery": "50.0%",
+      "delivery": "59.5%",
       "turnover_cr": 64.42,
       "universes": [
         "nifty500",
@@ -6602,7 +6609,7 @@
       "low": 998.3,
       "high52": 1499.0,
       "low52": 700.8,
-      "delivery": "50.0%",
+      "delivery": "61.1%",
       "turnover_cr": 64.29,
       "universes": [
         "nifty500"
@@ -6620,7 +6627,7 @@
       "low": 401.55,
       "high52": 496.4,
       "low52": 287.0,
-      "delivery": "50.0%",
+      "delivery": "41.8%",
       "turnover_cr": 64.27,
       "universes": [
         "nifty500"
@@ -6638,7 +6645,7 @@
       "low": 845.1,
       "high52": 1273.9,
       "low52": 777.2,
-      "delivery": "50.0%",
+      "delivery": "34.6%",
       "turnover_cr": 63.72,
       "universes": [
         "nifty100",
@@ -6658,7 +6665,7 @@
       "low": 544.5,
       "high52": 1242.7,
       "low52": 470.1,
-      "delivery": "50.0%",
+      "delivery": "28.8%",
       "turnover_cr": 63.61,
       "universes": [
         "nifty500",
@@ -6677,7 +6684,7 @@
       "low": 1113.8,
       "high52": 1593.9,
       "low52": 974.0,
-      "delivery": "50.0%",
+      "delivery": "33.1%",
       "turnover_cr": 62.63,
       "universes": [
         "nifty500",
@@ -6696,7 +6703,7 @@
       "low": 2774.0,
       "high52": 3127.9,
       "low52": 1360.0,
-      "delivery": "50.0%",
+      "delivery": "44.9%",
       "turnover_cr": 62.1,
       "universes": [
         "nifty500"
@@ -6714,7 +6721,7 @@
       "low": 1647.1,
       "high52": 1836.0,
       "low52": 1304.1,
-      "delivery": "50.0%",
+      "delivery": "58.5%",
       "turnover_cr": 61.99,
       "universes": [
         "nifty500"
@@ -6732,7 +6739,7 @@
       "low": 960.7,
       "high52": 1115.8,
       "low52": 784.0,
-      "delivery": "50.0%",
+      "delivery": "41.5%",
       "turnover_cr": 60.86,
       "universes": [
         "nifty500",
@@ -6751,7 +6758,7 @@
       "low": 2315.0,
       "high52": 3254.0,
       "low52": 1600.0,
-      "delivery": "50.0%",
+      "delivery": "44.6%",
       "turnover_cr": 60.72,
       "universes": [
         "nifty500"
@@ -6769,7 +6776,7 @@
       "low": 2375.0,
       "high52": 2607.0,
       "low52": 1355.0,
-      "delivery": "50.0%",
+      "delivery": "34.9%",
       "turnover_cr": 60.25,
       "universes": [
         "nifty500"
@@ -6787,7 +6794,7 @@
       "low": 4364.0,
       "high52": 4681.8,
       "low52": 1348.3,
-      "delivery": "50.0%",
+      "delivery": "42.4%",
       "turnover_cr": 59.11,
       "universes": [
         "nifty500"
@@ -6805,7 +6812,7 @@
       "low": 1072.4,
       "high52": 1306.2,
       "low52": 979.1,
-      "delivery": "50.0%",
+      "delivery": "33.6%",
       "turnover_cr": 58.46,
       "universes": [
         "nifty100",
@@ -6825,7 +6832,7 @@
       "low": 269.21,
       "high52": 276.4,
       "low52": 132.3,
-      "delivery": "50.0%",
+      "delivery": "44.7%",
       "turnover_cr": 58.33,
       "universes": [
         "nifty500"
@@ -6843,7 +6850,7 @@
       "low": 1808.6,
       "high52": 2118.5,
       "low52": 1597.0,
-      "delivery": "50.0%",
+      "delivery": "43.9%",
       "turnover_cr": 56.54,
       "universes": [
         "nifty50",
@@ -6864,7 +6871,7 @@
       "low": 200.12,
       "high52": 208.9,
       "low52": 100.7,
-      "delivery": "50.0%",
+      "delivery": "38.2%",
       "turnover_cr": 56.41,
       "universes": [
         "nifty500"
@@ -6882,7 +6889,7 @@
       "low": 255.0,
       "high52": 338.6,
       "low52": 229.2,
-      "delivery": "50.0%",
+      "delivery": "26.2%",
       "turnover_cr": 56.01,
       "universes": [
         "nifty500",
@@ -6901,7 +6908,7 @@
       "low": 4661.0,
       "high52": 6271.0,
       "low52": 4499.9,
-      "delivery": "50.0%",
+      "delivery": "40.0%",
       "turnover_cr": 55.9,
       "universes": [
         "nifty100",
@@ -6921,7 +6928,7 @@
       "low": 531.4,
       "high52": 733.0,
       "low52": 484.0,
-      "delivery": "50.0%",
+      "delivery": "40.8%",
       "turnover_cr": 55.15,
       "universes": [
         "nifty100",
@@ -6941,7 +6948,7 @@
       "low": 1890.0,
       "high52": 2124.0,
       "low52": 1223.0,
-      "delivery": "50.0%",
+      "delivery": "41.9%",
       "turnover_cr": 55.07,
       "universes": [
         "nifty500"
@@ -6959,7 +6966,7 @@
       "low": 1157.1,
       "high52": 1222.9,
       "low52": 580.1,
-      "delivery": "50.0%",
+      "delivery": "49.2%",
       "turnover_cr": 55.0,
       "universes": [
         "nifty500"
@@ -6977,7 +6984,7 @@
       "low": 290.6,
       "high52": 445.15,
       "low52": 275.15,
-      "delivery": "50.0%",
+      "delivery": "34.6%",
       "turnover_cr": 54.95,
       "universes": [
         "nifty500",
@@ -6996,7 +7003,7 @@
       "low": 1276.2,
       "high52": 3400.0,
       "low52": 1270.0,
-      "delivery": "50.0%",
+      "delivery": "28.9%",
       "turnover_cr": 54.56,
       "universes": [
         "nifty500",
@@ -7015,7 +7022,7 @@
       "low": 710.0,
       "high52": 984.9,
       "low52": 613.0,
-      "delivery": "50.0%",
+      "delivery": "29.3%",
       "turnover_cr": 54.29,
       "universes": [
         "nifty500"
@@ -7033,7 +7040,7 @@
       "low": 1655.0,
       "high52": 1891.9,
       "low52": 1090.0,
-      "delivery": "50.0%",
+      "delivery": "28.6%",
       "turnover_cr": 54.15,
       "universes": [
         "nifty500",
@@ -7052,7 +7059,7 @@
       "low": 1818.0,
       "high52": 2366.8,
       "low52": 1658.0,
-      "delivery": "50.0%",
+      "delivery": "42.4%",
       "turnover_cr": 53.98,
       "universes": [
         "nifty100",
@@ -7072,7 +7079,7 @@
       "low": 309.2,
       "high52": 419.5,
       "low52": 191.31,
-      "delivery": "50.0%",
+      "delivery": "44.1%",
       "turnover_cr": 53.6,
       "universes": [
         "nifty500"
@@ -7090,7 +7097,7 @@
       "low": 1980.4,
       "high52": 3335.2,
       "low52": 1980.4,
-      "delivery": "50.0%",
+      "delivery": "52.9%",
       "turnover_cr": 53.46,
       "universes": [
         "nifty500",
@@ -7109,7 +7116,7 @@
       "low": 377.65,
       "high52": 534.0,
       "low52": 354.3,
-      "delivery": "50.0%",
+      "delivery": "41.7%",
       "turnover_cr": 52.85,
       "universes": [
         "nifty500",
@@ -7128,7 +7135,7 @@
       "low": 1680.0,
       "high52": 2110.0,
       "low52": 1322.5,
-      "delivery": "50.0%",
+      "delivery": "70.0%",
       "turnover_cr": 51.42,
       "universes": [
         "nifty500"
@@ -7146,7 +7153,7 @@
       "low": 1109.1,
       "high52": 1275.0,
       "low52": 869.6,
-      "delivery": "50.0%",
+      "delivery": "65.7%",
       "turnover_cr": 50.13,
       "universes": [
         "nifty500"
@@ -7164,7 +7171,7 @@
       "low": 5510.0,
       "high52": 5750.0,
       "low52": 2916.6,
-      "delivery": "50.0%",
+      "delivery": "43.8%",
       "turnover_cr": 48.88,
       "universes": [
         "nifty500"
@@ -7182,7 +7189,7 @@
       "low": 23.0,
       "high52": NaN,
       "low52": NaN,
-      "delivery": "50.0%",
+      "delivery": "40.8%",
       "turnover_cr": 48.64,
       "universes": [
         "nifty500"
@@ -7200,7 +7207,7 @@
       "low": 458.0,
       "high52": 524.0,
       "low52": 364.65,
-      "delivery": "50.0%",
+      "delivery": "51.1%",
       "turnover_cr": 47.55,
       "universes": [
         "nifty500",
@@ -7219,7 +7226,7 @@
       "low": 2810.0,
       "high52": 2864.7,
       "low52": 1909.7,
-      "delivery": "50.0%",
+      "delivery": "39.4%",
       "turnover_cr": 47.45,
       "universes": [
         "nifty500",
@@ -7238,7 +7245,7 @@
       "low": 453.0,
       "high52": 657.0,
       "low52": 419.1,
-      "delivery": "50.0%",
+      "delivery": "69.5%",
       "turnover_cr": 47.11,
       "universes": [
         "nifty500"
@@ -7256,7 +7263,7 @@
       "low": 23605.0,
       "high52": 24225.0,
       "low52": 11500.0,
-      "delivery": "50.0%",
+      "delivery": "44.7%",
       "turnover_cr": 45.62,
       "universes": [
         "nifty500"
@@ -7274,7 +7281,7 @@
       "low": 58.73,
       "high52": 118.35,
       "low52": 58.73,
-      "delivery": "50.0%",
+      "delivery": "39.1%",
       "turnover_cr": 45.49,
       "universes": [
         "nifty500"
@@ -7292,7 +7299,7 @@
       "low": 5270.0,
       "high52": 5933.5,
       "low52": 4811.0,
-      "delivery": "50.0%",
+      "delivery": "55.5%",
       "turnover_cr": 45.44,
       "universes": [
         "nifty500",
@@ -7311,7 +7318,7 @@
       "low": 2261.2,
       "high52": 2900.0,
       "low52": 710.0,
-      "delivery": "50.0%",
+      "delivery": "44.8%",
       "turnover_cr": 45.32,
       "universes": [
         "nifty500"
@@ -7329,7 +7336,7 @@
       "low": 947.35,
       "high52": 972.0,
       "low52": 708.3,
-      "delivery": "50.0%",
+      "delivery": "56.7%",
       "turnover_cr": 45.01,
       "universes": [
         "nifty500",
@@ -7348,7 +7355,7 @@
       "low": 583.15,
       "high52": 779.9,
       "low52": 508.05,
-      "delivery": "50.0%",
+      "delivery": "42.2%",
       "turnover_cr": 44.97,
       "universes": [
         "nifty50",
@@ -7369,7 +7376,7 @@
       "low": 534.4,
       "high52": 906.4,
       "low52": 519.05,
-      "delivery": "50.0%",
+      "delivery": "36.0%",
       "turnover_cr": 44.72,
       "universes": [
         "nifty500",
@@ -7388,7 +7395,7 @@
       "low": 399.4,
       "high52": 430.7,
       "low52": 287.7,
-      "delivery": "50.0%",
+      "delivery": "41.6%",
       "turnover_cr": 44.65,
       "universes": [
         "nifty500",
@@ -7407,7 +7414,7 @@
       "low": 1255.3,
       "high52": 1769.0,
       "low52": 995.0,
-      "delivery": "50.0%",
+      "delivery": "62.7%",
       "turnover_cr": 44.61,
       "universes": [
         "nifty500"
@@ -7425,7 +7432,7 @@
       "low": 25345.0,
       "high52": 27890.0,
       "low52": 14499.0,
-      "delivery": "50.0%",
+      "delivery": "39.2%",
       "turnover_cr": 44.58,
       "universes": [
         "nifty500"
@@ -7443,7 +7450,7 @@
       "low": 474.45,
       "high52": 617.35,
       "low52": 427.75,
-      "delivery": "50.0%",
+      "delivery": "40.9%",
       "turnover_cr": 43.8,
       "universes": [
         "nifty500",
@@ -7462,7 +7469,7 @@
       "low": 1129.6,
       "high52": 1282.7,
       "low52": 916.0,
-      "delivery": "50.0%",
+      "delivery": "43.2%",
       "turnover_cr": 43.34,
       "universes": [
         "nifty50",
@@ -7483,7 +7490,7 @@
       "low": 1601.1,
       "high52": 2029.6,
       "low52": 1432.3,
-      "delivery": "50.0%",
+      "delivery": "21.9%",
       "turnover_cr": 42.79,
       "universes": [
         "nifty500",
@@ -7502,7 +7509,7 @@
       "low": 194.4,
       "high52": 207.35,
       "low52": 137.3,
-      "delivery": "50.0%",
+      "delivery": "61.1%",
       "turnover_cr": 42.34,
       "universes": [
         "nifty500"
@@ -7520,7 +7527,7 @@
       "low": 2664.1,
       "high52": 2783.9,
       "low52": 1068.2,
-      "delivery": "50.0%",
+      "delivery": "40.3%",
       "turnover_cr": 42.17,
       "universes": [
         "nifty500"
@@ -7538,7 +7545,7 @@
       "low": 278.85,
       "high52": 387.8,
       "low52": 274.35,
-      "delivery": "50.0%",
+      "delivery": "31.1%",
       "turnover_cr": 41.86,
       "universes": [
         "nifty500",
@@ -7557,7 +7564,7 @@
       "low": 3312.6,
       "high52": 3968.0,
       "low52": 2115.0,
-      "delivery": "50.0%",
+      "delivery": "38.9%",
       "turnover_cr": 41.16,
       "universes": [
         "nifty100",
@@ -7577,7 +7584,7 @@
       "low": 1783.1,
       "high52": 2326.4,
       "low52": 1490.1,
-      "delivery": "50.0%",
+      "delivery": "65.4%",
       "turnover_cr": 41.05,
       "universes": [
         "nifty500"
@@ -7595,7 +7602,7 @@
       "low": 113.67,
       "high52": 149.48,
       "low52": 98.78,
-      "delivery": "50.0%",
+      "delivery": "24.6%",
       "turnover_cr": 40.17,
       "universes": [
         "nifty500"
@@ -7613,7 +7620,7 @@
       "low": 167.8,
       "high52": 312.65,
       "low52": 155.0,
-      "delivery": "50.0%",
+      "delivery": "32.8%",
       "turnover_cr": 40.02,
       "universes": [
         "nifty500"
@@ -7631,8 +7638,8 @@
       "low": 4083.2,
       "high52": 4209.0,
       "low52": 2570.8,
-      "delivery": "50.0%",
-      "turnover_cr": 39.63,
+      "delivery": "57.8%",
+      "turnover_cr": 39.62,
       "universes": [
         "nifty500"
       ]
@@ -7649,7 +7656,7 @@
       "low": 1551.1,
       "high52": 1798.0,
       "low52": 1065.0,
-      "delivery": "50.0%",
+      "delivery": "47.5%",
       "turnover_cr": 39.02,
       "universes": [
         "nifty500"
@@ -7667,7 +7674,7 @@
       "low": 407.05,
       "high52": 579.0,
       "low52": 352.0,
-      "delivery": "50.0%",
+      "delivery": "56.8%",
       "turnover_cr": 38.99,
       "universes": [
         "nifty500"
@@ -7685,7 +7692,7 @@
       "low": 71.58,
       "high52": 125.85,
       "low52": 67.02,
-      "delivery": "50.0%",
+      "delivery": "22.0%",
       "turnover_cr": 38.83,
       "universes": [
         "nifty500",
@@ -7704,7 +7711,7 @@
       "low": 869.0,
       "high52": 1000.9,
       "low52": 767.9,
-      "delivery": "50.0%",
+      "delivery": "26.3%",
       "turnover_cr": 38.81,
       "universes": [
         "nifty500",
@@ -7723,7 +7730,7 @@
       "low": 262.65,
       "high52": 474.0,
       "low52": 262.65,
-      "delivery": "50.0%",
+      "delivery": "46.2%",
       "turnover_cr": 38.37,
       "universes": [
         "nifty500"
@@ -7741,7 +7748,7 @@
       "low": 337.45,
       "high52": 353.4,
       "low52": 235.35,
-      "delivery": "50.0%",
+      "delivery": "59.1%",
       "turnover_cr": 37.82,
       "universes": [
         "nifty500",
@@ -7760,7 +7767,7 @@
       "low": 494.65,
       "high52": 796.7,
       "low52": 494.15,
-      "delivery": "50.0%",
+      "delivery": "70.1%",
       "turnover_cr": 37.69,
       "universes": [
         "nifty500"
@@ -7778,7 +7785,7 @@
       "low": 1310.2,
       "high52": 1357.1,
       "low52": 835.5,
-      "delivery": "50.0%",
+      "delivery": "44.8%",
       "turnover_cr": 37.6,
       "universes": [
         "nifty100",
@@ -7798,7 +7805,7 @@
       "low": 31.1,
       "high52": NaN,
       "low52": NaN,
-      "delivery": "50.0%",
+      "delivery": "38.2%",
       "turnover_cr": 37.33,
       "universes": [
         "nifty500"
@@ -7816,7 +7823,7 @@
       "low": 343.2,
       "high52": 594.8,
       "low52": 333.8,
-      "delivery": "50.0%",
+      "delivery": "42.2%",
       "turnover_cr": 37.02,
       "universes": [
         "nifty500"
@@ -7834,7 +7841,7 @@
       "low": 13182.0,
       "high52": 13830.0,
       "low52": 6451.5,
-      "delivery": "50.0%",
+      "delivery": "43.8%",
       "turnover_cr": 35.42,
       "universes": [
         "nifty500"
@@ -7852,7 +7859,7 @@
       "low": 445.0,
       "high52": 706.8,
       "low52": 401.65,
-      "delivery": "50.0%",
+      "delivery": "38.7%",
       "turnover_cr": 35.29,
       "universes": [
         "nifty500",
@@ -7871,7 +7878,7 @@
       "low": 1400.3,
       "high52": 1892.5,
       "low52": 1172.6,
-      "delivery": "50.0%",
+      "delivery": "47.3%",
       "turnover_cr": 35.23,
       "universes": [
         "nifty500",
@@ -7890,7 +7897,7 @@
       "low": 390.0,
       "high52": 476.9,
       "low52": 195.9,
-      "delivery": "50.0%",
+      "delivery": "49.7%",
       "turnover_cr": 35.22,
       "universes": [
         "nifty500"
@@ -7908,7 +7915,7 @@
       "low": 278.05,
       "high52": 593.95,
       "low52": 264.3,
-      "delivery": "50.0%",
+      "delivery": "38.8%",
       "turnover_cr": 34.74,
       "universes": [
         "nifty500"
@@ -7926,7 +7933,7 @@
       "low": 1780.0,
       "high52": 2180.0,
       "low52": 1434.0,
-      "delivery": "50.0%",
+      "delivery": "24.8%",
       "turnover_cr": 34.61,
       "universes": [
         "nifty500",
@@ -7945,7 +7952,7 @@
       "low": 439.5,
       "high52": 678.95,
       "low52": 344.45,
-      "delivery": "50.0%",
+      "delivery": "59.3%",
       "turnover_cr": 34.04,
       "universes": [
         "nifty500"
@@ -7963,7 +7970,7 @@
       "low": 271.9,
       "high52": 372.0,
       "low52": 224.05,
-      "delivery": "50.0%",
+      "delivery": "28.2%",
       "turnover_cr": 33.73,
       "universes": [
         "nifty500"
@@ -7981,7 +7988,7 @@
       "low": 1750.0,
       "high52": 2002.3,
       "low52": 1391.2,
-      "delivery": "50.0%",
+      "delivery": "52.0%",
       "turnover_cr": 33.01,
       "universes": [
         "nifty500",
@@ -8000,7 +8007,7 @@
       "low": 76.4,
       "high52": 86.83,
       "low52": 68.79,
-      "delivery": "50.0%",
+      "delivery": "39.6%",
       "turnover_cr": 32.85,
       "universes": [
         "nifty500",
@@ -8019,7 +8026,7 @@
       "low": 1580.2,
       "high52": 1707.5,
       "low52": 1259.0,
-      "delivery": "50.0%",
+      "delivery": "39.1%",
       "turnover_cr": 32.51,
       "universes": [
         "nifty100",
@@ -8039,7 +8046,7 @@
       "low": 572.1,
       "high52": 584.2,
       "low52": 250.5,
-      "delivery": "50.0%",
+      "delivery": "43.2%",
       "turnover_cr": 32.3,
       "universes": [
         "nifty500"
@@ -8057,7 +8064,7 @@
       "low": 1065.0,
       "high52": 1109.0,
       "low52": 579.15,
-      "delivery": "50.0%",
+      "delivery": "52.2%",
       "turnover_cr": 31.72,
       "universes": [
         "nifty500"
@@ -8075,7 +8082,7 @@
       "low": 537.2,
       "high52": 644.4,
       "low52": 436.55,
-      "delivery": "50.0%",
+      "delivery": "32.7%",
       "turnover_cr": 31.53,
       "universes": [
         "nifty500",
@@ -8094,7 +8101,7 @@
       "low": 1296.7,
       "high52": 2260.0,
       "low52": 1279.2,
-      "delivery": "50.0%",
+      "delivery": "57.7%",
       "turnover_cr": 31.22,
       "universes": [
         "nifty500"
@@ -8112,7 +8119,7 @@
       "low": 424.2,
       "high52": 712.55,
       "low52": 424.2,
-      "delivery": "50.0%",
+      "delivery": "61.1%",
       "turnover_cr": 30.94,
       "universes": [
         "nifty500"
@@ -8130,7 +8137,7 @@
       "low": 2130.0,
       "high52": 3339.0,
       "low52": 1842.0,
-      "delivery": "50.0%",
+      "delivery": "39.4%",
       "turnover_cr": 30.92,
       "universes": [
         "nifty500"
@@ -8148,7 +8155,7 @@
       "low": 10.86,
       "high52": 24.5,
       "low52": 10.74,
-      "delivery": "50.0%",
+      "delivery": "37.5%",
       "turnover_cr": 30.84,
       "universes": [
         "nifty500"
@@ -8166,7 +8173,7 @@
       "low": 142.5,
       "high52": 159.43,
       "low52": 77.72,
-      "delivery": "50.0%",
+      "delivery": "34.2%",
       "turnover_cr": 30.37,
       "universes": [
         "nifty500"
@@ -8184,7 +8191,7 @@
       "low": 264.0,
       "high52": 302.85,
       "low52": 107.1,
-      "delivery": "50.0%",
+      "delivery": "39.5%",
       "turnover_cr": 30.22,
       "universes": [
         "nifty500"
@@ -8202,7 +8209,7 @@
       "low": 856.25,
       "high52": 1226.8,
       "low52": 773.6,
-      "delivery": "50.0%",
+      "delivery": "42.6%",
       "turnover_cr": 29.73,
       "universes": [
         "nifty500"
@@ -8220,7 +8227,7 @@
       "low": 64.91,
       "high52": 97.49,
       "low52": 64.49,
-      "delivery": "50.0%",
+      "delivery": "50.1%",
       "turnover_cr": 29.37,
       "universes": [
         "nifty500",
@@ -8239,7 +8246,7 @@
       "low": 1155.0,
       "high52": 1677.5,
       "low52": 765.5,
-      "delivery": "50.0%",
+      "delivery": "33.1%",
       "turnover_cr": 29.0,
       "universes": [
         "nifty500"
@@ -8257,26 +8264,8 @@
       "low": 1319.1,
       "high52": 1917.8,
       "low52": 1057.0,
-      "delivery": "50.0%",
+      "delivery": "60.4%",
       "turnover_cr": 28.27,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
-      "symbol": "AIAENG",
-      "name": "AIA Engineering Ltd.",
-      "sector": "infra",
-      "price": 3117.5,
-      "change": -0.42,
-      "volume": "87.9K",
-      "vol_raw": 87885,
-      "high": 3173.2,
-      "low": 3110.1,
-      "high52": 5180.0,
-      "low52": 3082.0,
-      "delivery": "50.0%",
-      "turnover_cr": 27.53,
       "universes": [
         "nifty500"
       ]
@@ -8293,11 +8282,29 @@
       "low": 2475.2,
       "high52": 2583.9,
       "low52": 1353.85,
-      "delivery": "50.0%",
+      "delivery": "49.9%",
       "turnover_cr": 27.53,
       "universes": [
         "nifty500",
         "fno"
+      ]
+    },
+    {
+      "symbol": "AIAENG",
+      "name": "AIA Engineering Ltd.",
+      "sector": "infra",
+      "price": 3117.5,
+      "change": -0.42,
+      "volume": "87.9K",
+      "vol_raw": 87885,
+      "high": 3173.2,
+      "low": 3110.1,
+      "high52": 5180.0,
+      "low52": 3082.0,
+      "delivery": "70.5%",
+      "turnover_cr": 27.53,
+      "universes": [
+        "nifty500"
       ]
     },
     {
@@ -8312,7 +8319,7 @@
       "low": 409.0,
       "high52": 649.0,
       "low52": 381.55,
-      "delivery": "50.0%",
+      "delivery": "37.3%",
       "turnover_cr": 27.28,
       "universes": [
         "nifty500"
@@ -8330,7 +8337,7 @@
       "low": 1015.0,
       "high52": 1514.7,
       "low52": 999.2,
-      "delivery": "50.0%",
+      "delivery": "40.8%",
       "turnover_cr": 26.85,
       "universes": [
         "nifty500",
@@ -8349,7 +8356,7 @@
       "low": 795.2,
       "high52": 835.1,
       "low52": 468.5,
-      "delivery": "50.0%",
+      "delivery": "46.0%",
       "turnover_cr": 26.81,
       "universes": [
         "nifty500"
@@ -8367,7 +8374,7 @@
       "low": 1955.5,
       "high52": 2010.4,
       "low52": 1182.0,
-      "delivery": "50.0%",
+      "delivery": "38.2%",
       "turnover_cr": 26.7,
       "universes": [
         "nifty500"
@@ -8385,7 +8392,7 @@
       "low": 232.25,
       "high52": 371.55,
       "low52": 171.51,
-      "delivery": "50.0%",
+      "delivery": "38.7%",
       "turnover_cr": 26.6,
       "universes": [
         "nifty500"
@@ -8403,7 +8410,7 @@
       "low": 1782.1,
       "high52": 2038.0,
       "low52": 1361.7,
-      "delivery": "50.0%",
+      "delivery": "59.3%",
       "turnover_cr": 26.48,
       "universes": [
         "nifty500"
@@ -8421,7 +8428,7 @@
       "low": 309.05,
       "high52": 764.8,
       "low52": 281.15,
-      "delivery": "50.0%",
+      "delivery": "35.7%",
       "turnover_cr": 25.91,
       "universes": [
         "nifty500"
@@ -8439,7 +8446,7 @@
       "low": 436.55,
       "high52": 532.0,
       "low52": 365.3,
-      "delivery": "50.0%",
+      "delivery": "59.4%",
       "turnover_cr": 25.9,
       "universes": [
         "nifty500"
@@ -8457,7 +8464,7 @@
       "low": 1557.4,
       "high52": 1620.0,
       "low52": 956.0,
-      "delivery": "50.0%",
+      "delivery": "50.1%",
       "turnover_cr": 25.76,
       "universes": [
         "nifty500"
@@ -8475,7 +8482,7 @@
       "low": 843.1,
       "high52": 923.65,
       "low52": 531.8,
-      "delivery": "50.0%",
+      "delivery": "56.5%",
       "turnover_cr": 25.66,
       "universes": [
         "nifty500"
@@ -8493,7 +8500,7 @@
       "low": 1911.1,
       "high52": 2079.0,
       "low52": 1272.6,
-      "delivery": "50.0%",
+      "delivery": "55.1%",
       "turnover_cr": 25.38,
       "universes": [
         "nifty500"
@@ -8511,7 +8518,7 @@
       "low": 49.9,
       "high52": 107.5,
       "low52": 46.23,
-      "delivery": "50.0%",
+      "delivery": "33.4%",
       "turnover_cr": 25.15,
       "universes": [
         "nifty500"
@@ -8529,7 +8536,7 @@
       "low": 2940.0,
       "high52": NaN,
       "low52": NaN,
-      "delivery": "50.0%",
+      "delivery": "65.7%",
       "turnover_cr": 24.64,
       "universes": [
         "nifty500"
@@ -8547,26 +8554,8 @@
       "low": 790.0,
       "high52": 1593.8,
       "low52": 655.3,
-      "delivery": "50.0%",
+      "delivery": "25.2%",
       "turnover_cr": 24.61,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
-      "symbol": "VISL",
-      "name": "Vedanta Iron and Steel Ltd.",
-      "sector": "metals",
-      "price": 20.72,
-      "change": -2.17,
-      "volume": "11.8M",
-      "vol_raw": 11760459,
-      "high": 21.18,
-      "low": 20.56,
-      "high52": NaN,
-      "low52": NaN,
-      "delivery": "50.0%",
-      "turnover_cr": 24.47,
       "universes": [
         "nifty500"
       ]
@@ -8583,7 +8572,25 @@
       "low": 545.65,
       "high52": 752.5,
       "low52": 416.15,
-      "delivery": "50.0%",
+      "delivery": "51.2%",
+      "turnover_cr": 24.47,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "VISL",
+      "name": "Vedanta Iron and Steel Ltd.",
+      "sector": "metals",
+      "price": 20.72,
+      "change": -2.17,
+      "volume": "11.8M",
+      "vol_raw": 11760459,
+      "high": 21.18,
+      "low": 20.56,
+      "high52": NaN,
+      "low52": NaN,
+      "delivery": "45.7%",
       "turnover_cr": 24.47,
       "universes": [
         "nifty500"
@@ -8601,7 +8608,7 @@
       "low": 876.0,
       "high52": 930.9,
       "low52": 460.15,
-      "delivery": "50.0%",
+      "delivery": "56.6%",
       "turnover_cr": 24.46,
       "universes": [
         "nifty500"
@@ -8619,7 +8626,7 @@
       "low": 1605.0,
       "high52": 2903.7,
       "low52": 1595.0,
-      "delivery": "50.0%",
+      "delivery": "26.7%",
       "turnover_cr": 24.08,
       "universes": [
         "nifty500",
@@ -8638,7 +8645,7 @@
       "low": 1550.0,
       "high52": 2983.8,
       "low52": 1281.3,
-      "delivery": "50.0%",
+      "delivery": "39.4%",
       "turnover_cr": 23.41,
       "universes": [
         "nifty500"
@@ -8656,7 +8663,7 @@
       "low": 2663.1,
       "high52": 5277.8,
       "low52": 2640.1,
-      "delivery": "50.0%",
+      "delivery": "62.9%",
       "turnover_cr": 22.73,
       "universes": [
         "nifty500"
@@ -8674,7 +8681,7 @@
       "low": 3671.0,
       "high52": 4467.7,
       "low52": 3420.0,
-      "delivery": "50.0%",
+      "delivery": "53.5%",
       "turnover_cr": 22.36,
       "universes": [
         "nifty500"
@@ -8692,7 +8699,7 @@
       "low": 1740.7,
       "high52": 2066.0,
       "low52": 1096.9,
-      "delivery": "50.0%",
+      "delivery": "66.3%",
       "turnover_cr": 22.28,
       "universes": [
         "nifty500"
@@ -8710,7 +8717,7 @@
       "low": 864.3,
       "high52": 1634.0,
       "low52": 864.3,
-      "delivery": "50.0%",
+      "delivery": "55.2%",
       "turnover_cr": 21.98,
       "universes": [
         "nifty500"
@@ -8728,7 +8735,7 @@
       "low": 1139.1,
       "high52": 1824.1,
       "low52": 1131.7,
-      "delivery": "50.0%",
+      "delivery": "49.5%",
       "turnover_cr": 21.96,
       "universes": [
         "nifty500"
@@ -8746,7 +8753,7 @@
       "low": 1563.1,
       "high52": 1663.2,
       "low52": 848.0,
-      "delivery": "50.0%",
+      "delivery": "60.3%",
       "turnover_cr": 21.94,
       "universes": [
         "nifty500"
@@ -8764,7 +8771,7 @@
       "low": 1955.1,
       "high52": 2135.0,
       "low52": 1589.0,
-      "delivery": "50.0%",
+      "delivery": "46.4%",
       "turnover_cr": 21.9,
       "universes": [
         "nifty500"
@@ -8782,7 +8789,7 @@
       "low": 1560.0,
       "high52": 2125.0,
       "low52": 1042.9,
-      "delivery": "50.0%",
+      "delivery": "42.0%",
       "turnover_cr": 21.87,
       "universes": [
         "nifty500"
@@ -8800,7 +8807,7 @@
       "low": 2083.8,
       "high52": 2233.6,
       "low52": 625.0,
-      "delivery": "50.0%",
+      "delivery": "46.7%",
       "turnover_cr": 21.79,
       "universes": [
         "nifty500"
@@ -8818,7 +8825,7 @@
       "low": 3483.5,
       "high52": 4128.3,
       "low52": 3012.6,
-      "delivery": "50.0%",
+      "delivery": "42.7%",
       "turnover_cr": 21.44,
       "universes": [
         "nifty500"
@@ -8836,7 +8843,7 @@
       "low": 407.15,
       "high52": 490.7,
       "low52": 333.15,
-      "delivery": "50.0%",
+      "delivery": "41.7%",
       "turnover_cr": 21.42,
       "universes": [
         "nifty500"
@@ -8854,7 +8861,7 @@
       "low": 4521.5,
       "high52": 4768.1,
       "low52": 3010.0,
-      "delivery": "50.0%",
+      "delivery": "46.3%",
       "turnover_cr": 21.33,
       "universes": [
         "nifty500"
@@ -8872,7 +8879,7 @@
       "low": 632.75,
       "high52": 646.0,
       "low52": 416.55,
-      "delivery": "50.0%",
+      "delivery": "64.7%",
       "turnover_cr": 21.22,
       "universes": [
         "nifty500"
@@ -8890,7 +8897,7 @@
       "low": 189.0,
       "high52": 203.4,
       "low52": 170.1,
-      "delivery": "50.0%",
+      "delivery": "63.7%",
       "turnover_cr": 21.0,
       "universes": [
         "nifty500"
@@ -8908,7 +8915,7 @@
       "low": 1316.0,
       "high52": 1407.0,
       "low52": 745.1,
-      "delivery": "50.0%",
+      "delivery": "43.9%",
       "turnover_cr": 20.68,
       "universes": [
         "nifty500"
@@ -8926,7 +8933,7 @@
       "low": 1190.1,
       "high52": 1601.8,
       "low52": 1112.1,
-      "delivery": "50.0%",
+      "delivery": "60.3%",
       "turnover_cr": 20.66,
       "universes": [
         "nifty500"
@@ -8944,7 +8951,7 @@
       "low": 550.35,
       "high52": 819.5,
       "low52": 421.0,
-      "delivery": "50.0%",
+      "delivery": "40.4%",
       "turnover_cr": 20.52,
       "universes": [
         "nifty500"
@@ -8962,7 +8969,7 @@
       "low": 832.6,
       "high52": 916.75,
       "low52": 382.1,
-      "delivery": "50.0%",
+      "delivery": "53.5%",
       "turnover_cr": 20.45,
       "universes": [
         "nifty500"
@@ -8980,7 +8987,7 @@
       "low": 1918.8,
       "high52": 3044.0,
       "low52": 1913.1,
-      "delivery": "50.0%",
+      "delivery": "53.2%",
       "turnover_cr": 20.4,
       "universes": [
         "nifty500"
@@ -8998,7 +9005,7 @@
       "low": 363.05,
       "high52": 860.5,
       "low52": 362.4,
-      "delivery": "50.0%",
+      "delivery": "27.5%",
       "turnover_cr": 20.22,
       "universes": [
         "nifty500"
@@ -9016,7 +9023,7 @@
       "low": 11257.0,
       "high52": 12899.0,
       "low52": 8588.0,
-      "delivery": "50.0%",
+      "delivery": "46.7%",
       "turnover_cr": 20.08,
       "universes": [
         "nifty100",
@@ -9035,7 +9042,7 @@
       "low": 31.68,
       "high52": 40.92,
       "low52": 28.26,
-      "delivery": "50.0%",
+      "delivery": "32.2%",
       "turnover_cr": 20.04,
       "universes": [
         "nifty500"
@@ -9053,7 +9060,7 @@
       "low": 703.05,
       "high52": 971.0,
       "low52": 568.7,
-      "delivery": "50.0%",
+      "delivery": "43.7%",
       "turnover_cr": 19.98,
       "universes": [
         "nifty500"
@@ -9071,7 +9078,7 @@
       "low": 3295.1,
       "high52": 3796.0,
       "low52": 2545.8,
-      "delivery": "50.0%",
+      "delivery": "67.0%",
       "turnover_cr": 19.89,
       "universes": [
         "nifty500"
@@ -9089,7 +9096,7 @@
       "low": 1126.1,
       "high52": 1249.8,
       "low52": 775.1,
-      "delivery": "50.0%",
+      "delivery": "56.2%",
       "turnover_cr": 19.53,
       "universes": [
         "nifty500"
@@ -9107,7 +9114,7 @@
       "low": 129900.0,
       "high52": 155385.0,
       "low52": 115190.0,
-      "delivery": "50.0%",
+      "delivery": "48.8%",
       "turnover_cr": 19.39,
       "universes": [
         "nifty500"
@@ -9125,7 +9132,7 @@
       "low": 923.1,
       "high52": 1383.9,
       "low52": 802.0,
-      "delivery": "50.0%",
+      "delivery": "53.1%",
       "turnover_cr": 18.69,
       "universes": [
         "nifty500"
@@ -9143,7 +9150,7 @@
       "low": 692.05,
       "high52": 1017.3,
       "low52": 670.0,
-      "delivery": "50.0%",
+      "delivery": "52.4%",
       "turnover_cr": 18.46,
       "universes": [
         "nifty500"
@@ -9161,7 +9168,7 @@
       "low": 2702.6,
       "high52": 3120.7,
       "low52": 2088.1,
-      "delivery": "50.0%",
+      "delivery": "62.1%",
       "turnover_cr": 18.45,
       "universes": [
         "nifty500"
@@ -9179,7 +9186,7 @@
       "low": 1338.9,
       "high52": 1913.6,
       "low52": 1266.9,
-      "delivery": "50.0%",
+      "delivery": "40.6%",
       "turnover_cr": 18.44,
       "universes": [
         "nifty500"
@@ -9197,7 +9204,7 @@
       "low": 780.0,
       "high52": 874.35,
       "low52": 522.75,
-      "delivery": "50.0%",
+      "delivery": "40.5%",
       "turnover_cr": 18.43,
       "universes": [
         "nifty500"
@@ -9215,7 +9222,7 @@
       "low": 76.9,
       "high52": 98.29,
       "low52": 72.65,
-      "delivery": "50.0%",
+      "delivery": "56.9%",
       "turnover_cr": 18.31,
       "universes": [
         "nifty500"
@@ -9233,7 +9240,7 @@
       "low": 399.0,
       "high52": 543.7,
       "low52": 393.85,
-      "delivery": "50.0%",
+      "delivery": "46.1%",
       "turnover_cr": 18.28,
       "universes": [
         "nifty500",
@@ -9252,7 +9259,7 @@
       "low": 462.25,
       "high52": 507.35,
       "low52": 287.0,
-      "delivery": "50.0%",
+      "delivery": "49.2%",
       "turnover_cr": 18.19,
       "universes": [
         "nifty500"
@@ -9270,7 +9277,7 @@
       "low": 41.36,
       "high52": 53.59,
       "low52": 32.7,
-      "delivery": "50.0%",
+      "delivery": "56.0%",
       "turnover_cr": 18.18,
       "universes": [
         "nifty500"
@@ -9288,7 +9295,7 @@
       "low": 143.5,
       "high52": 170.5,
       "low52": 99.7,
-      "delivery": "50.0%",
+      "delivery": "48.2%",
       "turnover_cr": 18.11,
       "universes": [
         "nifty500"
@@ -9306,7 +9313,7 @@
       "low": 445.55,
       "high52": 551.75,
       "low52": 338.05,
-      "delivery": "50.0%",
+      "delivery": "46.6%",
       "turnover_cr": 18.06,
       "universes": [
         "nifty500"
@@ -9324,7 +9331,7 @@
       "low": 479.0,
       "high52": 1069.0,
       "low52": 475.0,
-      "delivery": "50.0%",
+      "delivery": "47.9%",
       "turnover_cr": 18.0,
       "universes": [
         "nifty500"
@@ -9342,7 +9349,7 @@
       "low": 638.1,
       "high52": 780.95,
       "low52": 393.55,
-      "delivery": "50.0%",
+      "delivery": "46.0%",
       "turnover_cr": 17.9,
       "universes": [
         "nifty500"
@@ -9360,7 +9367,7 @@
       "low": 1251.5,
       "high52": 1427.0,
       "low52": 746.0,
-      "delivery": "50.0%",
+      "delivery": "44.5%",
       "turnover_cr": 17.78,
       "universes": [
         "nifty500"
@@ -9376,9 +9383,9 @@
       "vol_raw": 439296,
       "high": 408.35,
       "low": 396.0,
-      "high52": 545.75,
+      "high52": 540.0,
       "low52": 357.0,
-      "delivery": "50.0%",
+      "delivery": "72.8%",
       "turnover_cr": 17.71,
       "universes": [
         "nifty500"
@@ -9396,7 +9403,7 @@
       "low": 1216.8,
       "high52": 1779.1,
       "low52": 1128.6,
-      "delivery": "50.0%",
+      "delivery": "59.0%",
       "turnover_cr": 17.7,
       "universes": [
         "nifty500"
@@ -9414,7 +9421,7 @@
       "low": 259.03,
       "high52": 493.6,
       "low52": 221.85,
-      "delivery": "50.0%",
+      "delivery": "26.7%",
       "turnover_cr": 17.58,
       "universes": [
         "nifty500"
@@ -9432,7 +9439,7 @@
       "low": 1043.0,
       "high52": 1804.8,
       "low52": 1017.1,
-      "delivery": "50.0%",
+      "delivery": "31.2%",
       "turnover_cr": 16.58,
       "universes": [
         "nifty500"
@@ -9450,7 +9457,7 @@
       "low": 810.0,
       "high52": 1153.9,
       "low52": 695.0,
-      "delivery": "50.0%",
+      "delivery": "10.5%",
       "turnover_cr": 16.47,
       "universes": [
         "nifty500"
@@ -9468,7 +9475,7 @@
       "low": 4039.8,
       "high52": 5642.0,
       "low52": 3816.0,
-      "delivery": "50.0%",
+      "delivery": "57.4%",
       "turnover_cr": 16.45,
       "universes": [
         "nifty500"
@@ -9486,7 +9493,7 @@
       "low": 112.6,
       "high52": 166.5,
       "low52": 99.61,
-      "delivery": "50.0%",
+      "delivery": "56.8%",
       "turnover_cr": 16.35,
       "universes": [
         "nifty500"
@@ -9504,7 +9511,7 @@
       "low": 239.15,
       "high52": 374.0,
       "low52": 226.5,
-      "delivery": "50.0%",
+      "delivery": "29.7%",
       "turnover_cr": 16.31,
       "universes": [
         "nifty500"
@@ -9522,7 +9529,7 @@
       "low": 812.75,
       "high52": NaN,
       "low52": NaN,
-      "delivery": "50.0%",
+      "delivery": "47.4%",
       "turnover_cr": 16.23,
       "universes": [
         "nifty500"
@@ -9540,7 +9547,7 @@
       "low": 4446.7,
       "high52": 4843.0,
       "low52": 2570.7,
-      "delivery": "50.0%",
+      "delivery": "49.5%",
       "turnover_cr": 16.19,
       "universes": [
         "nifty500"
@@ -9558,7 +9565,7 @@
       "low": 1556.1,
       "high52": 1897.9,
       "low52": 1280.0,
-      "delivery": "50.0%",
+      "delivery": "45.9%",
       "turnover_cr": 16.1,
       "universes": [
         "nifty500"
@@ -9576,7 +9583,7 @@
       "low": 649.1,
       "high52": 891.0,
       "low52": 507.4,
-      "delivery": "50.0%",
+      "delivery": "48.3%",
       "turnover_cr": 15.97,
       "universes": [
         "nifty500"
@@ -9594,7 +9601,7 @@
       "low": 2262.0,
       "high52": 2775.0,
       "low52": 1964.7,
-      "delivery": "50.0%",
+      "delivery": "64.0%",
       "turnover_cr": 15.83,
       "universes": [
         "nifty500"
@@ -9612,7 +9619,7 @@
       "low": 484.0,
       "high52": 787.6,
       "low52": 428.35,
-      "delivery": "50.0%",
+      "delivery": "38.1%",
       "turnover_cr": 15.69,
       "universes": [
         "nifty500"
@@ -9630,7 +9637,7 @@
       "low": 744.3,
       "high52": 1029.95,
       "low52": 706.0,
-      "delivery": "50.0%",
+      "delivery": "60.9%",
       "turnover_cr": 15.59,
       "universes": [
         "nifty500"
@@ -9648,7 +9655,7 @@
       "low": 388.75,
       "high52": 644.75,
       "low52": 294.0,
-      "delivery": "50.0%",
+      "delivery": "29.8%",
       "turnover_cr": 15.58,
       "universes": [
         "nifty500"
@@ -9666,7 +9673,7 @@
       "low": 1405.1,
       "high52": 1690.0,
       "low52": 795.7,
-      "delivery": "50.0%",
+      "delivery": "52.5%",
       "turnover_cr": 15.49,
       "universes": [
         "nifty500"
@@ -9684,7 +9691,7 @@
       "low": 1447.1,
       "high52": 1850.5,
       "low52": 1359.2,
-      "delivery": "50.0%",
+      "delivery": "49.8%",
       "turnover_cr": 15.08,
       "universes": [
         "nifty500"
@@ -9702,7 +9709,7 @@
       "low": 1605.5,
       "high52": 2497.5,
       "low52": 1320.0,
-      "delivery": "50.0%",
+      "delivery": "34.4%",
       "turnover_cr": 14.91,
       "universes": [
         "nifty500"
@@ -9720,7 +9727,7 @@
       "low": 637.0,
       "high52": 854.85,
       "low52": 570.05,
-      "delivery": "50.0%",
+      "delivery": "41.7%",
       "turnover_cr": 14.69,
       "universes": [
         "nifty500"
@@ -9738,7 +9745,7 @@
       "low": 2226.6,
       "high52": 2403.8,
       "low52": 1356.0,
-      "delivery": "50.0%",
+      "delivery": "53.3%",
       "turnover_cr": 14.45,
       "universes": [
         "nifty500"
@@ -9756,7 +9763,7 @@
       "low": 1082.1,
       "high52": 1226.3,
       "low52": 729.6,
-      "delivery": "50.0%",
+      "delivery": "31.9%",
       "turnover_cr": 14.17,
       "universes": [
         "nifty500",
@@ -9775,7 +9782,7 @@
       "low": 106.27,
       "high52": 151.9,
       "low52": 103.0,
-      "delivery": "50.0%",
+      "delivery": "60.6%",
       "turnover_cr": 14.03,
       "universes": [
         "nifty500"
@@ -9793,7 +9800,7 @@
       "low": 219.0,
       "high52": 387.8,
       "low52": 212.75,
-      "delivery": "50.0%",
+      "delivery": "35.4%",
       "turnover_cr": 13.86,
       "universes": [
         "nifty500"
@@ -9811,7 +9818,7 @@
       "low": 126.22,
       "high52": 204.5,
       "low52": 122.05,
-      "delivery": "50.0%",
+      "delivery": "49.3%",
       "turnover_cr": 13.85,
       "universes": [
         "nifty500"
@@ -9829,7 +9836,7 @@
       "low": 1226.0,
       "high52": 1334.0,
       "low52": 796.1,
-      "delivery": "50.0%",
+      "delivery": "51.6%",
       "turnover_cr": 13.83,
       "universes": [
         "nifty500"
@@ -9847,7 +9854,7 @@
       "low": 1364.5,
       "high52": 2198.0,
       "low52": 1345.6,
-      "delivery": "50.0%",
+      "delivery": "61.5%",
       "turnover_cr": 13.71,
       "universes": [
         "nifty500"
@@ -9865,7 +9872,7 @@
       "low": 2225.0,
       "high52": 2755.0,
       "low52": 1775.0,
-      "delivery": "50.0%",
+      "delivery": "32.7%",
       "turnover_cr": 13.7,
       "universes": [
         "nifty500"
@@ -9883,7 +9890,7 @@
       "low": 26505.0,
       "high52": 29250.0,
       "low52": 24650.0,
-      "delivery": "50.0%",
+      "delivery": "51.0%",
       "turnover_cr": 13.45,
       "universes": [
         "nifty500"
@@ -9901,7 +9908,7 @@
       "low": 148.74,
       "high52": 212.31,
       "low52": 136.02,
-      "delivery": "50.0%",
+      "delivery": "43.6%",
       "turnover_cr": 13.1,
       "universes": [
         "nifty500"
@@ -9919,7 +9926,7 @@
       "low": 3372.4,
       "high52": 7430.0,
       "low52": 3120.4,
-      "delivery": "50.0%",
+      "delivery": "30.9%",
       "turnover_cr": 12.92,
       "universes": [
         "nifty500"
@@ -9937,7 +9944,7 @@
       "low": 146.26,
       "high52": 235.5,
       "low52": 141.81,
-      "delivery": "50.0%",
+      "delivery": "42.4%",
       "turnover_cr": 12.84,
       "universes": [
         "nifty500"
@@ -9955,7 +9962,7 @@
       "low": 2850.4,
       "high52": 3072.0,
       "low52": 2142.8,
-      "delivery": "50.0%",
+      "delivery": "48.0%",
       "turnover_cr": 12.74,
       "universes": [
         "nifty500"
@@ -9973,7 +9980,7 @@
       "low": 335.25,
       "high52": 611.9,
       "low52": 296.75,
-      "delivery": "50.0%",
+      "delivery": "43.1%",
       "turnover_cr": 12.5,
       "universes": [
         "nifty500"
@@ -9991,7 +9998,7 @@
       "low": 3838.5,
       "high52": 4872.7,
       "low52": 3686.0,
-      "delivery": "50.0%",
+      "delivery": "65.4%",
       "turnover_cr": 12.27,
       "universes": [
         "nifty500"
@@ -10009,7 +10016,7 @@
       "low": 333.1,
       "high52": 390.2,
       "low52": 296.0,
-      "delivery": "50.0%",
+      "delivery": "55.3%",
       "turnover_cr": 12.25,
       "universes": [
         "nifty100",
@@ -10028,7 +10035,7 @@
       "low": 15.25,
       "high52": 39.39,
       "low52": 15.11,
-      "delivery": "50.0%",
+      "delivery": "33.2%",
       "turnover_cr": 12.23,
       "universes": [
         "nifty500"
@@ -10046,7 +10053,7 @@
       "low": 105.65,
       "high52": 186.44,
       "low52": 95.76,
-      "delivery": "50.0%",
+      "delivery": "30.5%",
       "turnover_cr": 12.23,
       "universes": [
         "nifty500"
@@ -10064,7 +10071,7 @@
       "low": 72.1,
       "high52": 118.38,
       "low52": 61.01,
-      "delivery": "50.0%",
+      "delivery": "41.5%",
       "turnover_cr": 11.8,
       "universes": [
         "nifty500"
@@ -10082,7 +10089,7 @@
       "low": 1361.1,
       "high52": 1649.2,
       "low52": 503.3,
-      "delivery": "50.0%",
+      "delivery": "47.9%",
       "turnover_cr": 11.54,
       "universes": [
         "nifty500"
@@ -10100,7 +10107,7 @@
       "low": 292.05,
       "high52": 358.0,
       "low52": 202.0,
-      "delivery": "50.0%",
+      "delivery": "48.4%",
       "turnover_cr": 11.48,
       "universes": [
         "nifty500"
@@ -10118,7 +10125,7 @@
       "low": 745.0,
       "high52": 858.0,
       "low52": 575.8,
-      "delivery": "50.0%",
+      "delivery": "50.8%",
       "turnover_cr": 11.3,
       "universes": [
         "nifty500"
@@ -10136,7 +10143,7 @@
       "low": 696.5,
       "high52": 884.0,
       "low52": 652.25,
-      "delivery": "50.0%",
+      "delivery": "45.9%",
       "turnover_cr": 11.25,
       "universes": [
         "nifty500"
@@ -10154,7 +10161,7 @@
       "low": 78.15,
       "high52": 119.95,
       "low52": 78.15,
-      "delivery": "50.0%",
+      "delivery": "44.9%",
       "turnover_cr": 11.22,
       "universes": [
         "nifty500"
@@ -10172,7 +10179,7 @@
       "low": 4829.0,
       "high52": 7180.0,
       "low52": 4811.5,
-      "delivery": "50.0%",
+      "delivery": "60.2%",
       "turnover_cr": 11.14,
       "universes": [
         "nifty500"
@@ -10190,7 +10197,7 @@
       "low": 927.0,
       "high52": 1242.2,
       "low52": 885.7,
-      "delivery": "50.0%",
+      "delivery": "56.3%",
       "turnover_cr": 10.83,
       "universes": [
         "nifty500"
@@ -10208,7 +10215,7 @@
       "low": 332.7,
       "high52": 497.8,
       "low52": 332.7,
-      "delivery": "50.0%",
+      "delivery": "38.9%",
       "turnover_cr": 10.72,
       "universes": [
         "nifty500"
@@ -10226,7 +10233,7 @@
       "low": 423.9,
       "high52": 569.15,
       "low52": 391.1,
-      "delivery": "50.0%",
+      "delivery": "42.5%",
       "turnover_cr": 10.58,
       "universes": [
         "nifty500"
@@ -10244,7 +10251,7 @@
       "low": 195.0,
       "high52": 358.25,
       "low52": 169.08,
-      "delivery": "50.0%",
+      "delivery": "40.1%",
       "turnover_cr": 10.48,
       "universes": [
         "nifty500"
@@ -10262,7 +10269,7 @@
       "low": 2402.1,
       "high52": 3987.8,
       "low52": 2310.0,
-      "delivery": "50.0%",
+      "delivery": "45.8%",
       "turnover_cr": 10.27,
       "universes": [
         "nifty500"
@@ -10280,7 +10287,7 @@
       "low": 492.0,
       "high52": 688.0,
       "low52": 391.0,
-      "delivery": "50.0%",
+      "delivery": "64.2%",
       "turnover_cr": 10.18,
       "universes": [
         "nifty500"
@@ -10298,26 +10305,8 @@
       "low": 107.0,
       "high52": 160.27,
       "low52": 99.5,
-      "delivery": "50.0%",
+      "delivery": "47.2%",
       "turnover_cr": 10.0,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
-      "symbol": "DEEPAKFERT",
-      "name": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
-      "sector": "infra",
-      "price": 1337.8,
-      "change": -0.87,
-      "volume": "74.4K",
-      "vol_raw": 74417,
-      "high": 1358.0,
-      "low": 1335.2,
-      "high52": 1681.0,
-      "low52": 866.4,
-      "delivery": "50.0%",
-      "turnover_cr": 9.99,
       "universes": [
         "nifty500"
       ]
@@ -10334,7 +10323,25 @@
       "low": 703.65,
       "high52": 1214.5,
       "low52": 658.8,
-      "delivery": "50.0%",
+      "delivery": "59.1%",
+      "turnover_cr": 9.99,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "DEEPAKFERT",
+      "name": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
+      "sector": "infra",
+      "price": 1337.8,
+      "change": -0.87,
+      "volume": "74.4K",
+      "vol_raw": 74417,
+      "high": 1358.0,
+      "low": 1335.2,
+      "high52": 1681.0,
+      "low52": 866.4,
+      "delivery": "53.2%",
       "turnover_cr": 9.99,
       "universes": [
         "nifty500"
@@ -10352,7 +10359,7 @@
       "low": 1249.5,
       "high52": NaN,
       "low52": NaN,
-      "delivery": "50.0%",
+      "delivery": "48.7%",
       "turnover_cr": 9.79,
       "universes": [
         "nifty500"
@@ -10370,7 +10377,7 @@
       "low": 343.6,
       "high52": 572.05,
       "low52": 310.85,
-      "delivery": "50.0%",
+      "delivery": "44.4%",
       "turnover_cr": 9.64,
       "universes": [
         "nifty500"
@@ -10388,7 +10395,7 @@
       "low": 24.36,
       "high52": 30.94,
       "low52": 20.15,
-      "delivery": "50.0%",
+      "delivery": "39.1%",
       "turnover_cr": 9.56,
       "universes": [
         "nifty500"
@@ -10406,7 +10413,7 @@
       "low": 1306.1,
       "high52": 1610.0,
       "low52": 1084.0,
-      "delivery": "50.0%",
+      "delivery": "52.8%",
       "turnover_cr": 9.16,
       "universes": [
         "nifty500"
@@ -10424,7 +10431,7 @@
       "low": 27.46,
       "high52": 38.02,
       "low52": 27.0,
-      "delivery": "50.0%",
+      "delivery": "35.9%",
       "turnover_cr": 9.0,
       "universes": [
         "nifty500"
@@ -10442,7 +10449,7 @@
       "low": 601.1,
       "high52": 1028.3,
       "low52": 601.1,
-      "delivery": "50.0%",
+      "delivery": "52.9%",
       "turnover_cr": 8.91,
       "universes": [
         "nifty500"
@@ -10460,7 +10467,7 @@
       "low": 234.3,
       "high52": 391.0,
       "low52": 220.06,
-      "delivery": "50.0%",
+      "delivery": "32.6%",
       "turnover_cr": 8.84,
       "universes": [
         "nifty500"
@@ -10478,7 +10485,7 @@
       "low": 540.45,
       "high52": 735.0,
       "low52": 450.75,
-      "delivery": "50.0%",
+      "delivery": "35.6%",
       "turnover_cr": 8.82,
       "universes": [
         "nifty500"
@@ -10496,7 +10503,7 @@
       "low": 250.1,
       "high52": 485.8,
       "low52": 250.1,
-      "delivery": "50.0%",
+      "delivery": "42.6%",
       "turnover_cr": 8.76,
       "universes": [
         "nifty500"
@@ -10514,7 +10521,7 @@
       "low": 423.3,
       "high52": 542.6,
       "low52": 380.0,
-      "delivery": "50.0%",
+      "delivery": "50.4%",
       "turnover_cr": 8.42,
       "universes": [
         "nifty500"
@@ -10532,7 +10539,7 @@
       "low": 152.55,
       "high52": 247.8,
       "low52": 152.26,
-      "delivery": "50.0%",
+      "delivery": "46.8%",
       "turnover_cr": 8.38,
       "universes": [
         "nifty500"
@@ -10550,7 +10557,7 @@
       "low": 1012.0,
       "high52": 1368.9,
       "low52": 735.2,
-      "delivery": "50.0%",
+      "delivery": "53.6%",
       "turnover_cr": 8.27,
       "universes": [
         "nifty500"
@@ -10568,7 +10575,7 @@
       "low": 1504.4,
       "high52": 1829.1,
       "low52": 1251.3,
-      "delivery": "50.0%",
+      "delivery": "37.1%",
       "turnover_cr": 8.26,
       "universes": [
         "nifty500"
@@ -10586,7 +10593,7 @@
       "low": 868.6,
       "high52": 1224.9,
       "low52": 739.6,
-      "delivery": "50.0%",
+      "delivery": "56.7%",
       "turnover_cr": 8.21,
       "universes": [
         "nifty500"
@@ -10604,7 +10611,7 @@
       "low": 4932.5,
       "high52": 6105.0,
       "low52": 4671.5,
-      "delivery": "50.0%",
+      "delivery": "43.5%",
       "turnover_cr": 8.13,
       "universes": [
         "nifty500"
@@ -10622,7 +10629,7 @@
       "low": 207.2,
       "high52": 320.0,
       "low52": 189.15,
-      "delivery": "50.0%",
+      "delivery": "48.2%",
       "turnover_cr": 7.76,
       "universes": [
         "nifty500"
@@ -10640,7 +10647,7 @@
       "low": 15.61,
       "high52": 23.95,
       "low52": 15.56,
-      "delivery": "50.0%",
+      "delivery": "54.8%",
       "turnover_cr": 7.47,
       "universes": [
         "nifty500"
@@ -10658,7 +10665,7 @@
       "low": 553.5,
       "high52": 807.5,
       "low52": 493.5,
-      "delivery": "50.0%",
+      "delivery": "45.2%",
       "turnover_cr": 7.47,
       "universes": [
         "nifty500"
@@ -10676,7 +10683,7 @@
       "low": 1103.1,
       "high52": 1544.9,
       "low52": 1045.1,
-      "delivery": "50.0%",
+      "delivery": "48.6%",
       "turnover_cr": 7.36,
       "universes": [
         "nifty500"
@@ -10694,7 +10701,7 @@
       "low": 1959.3,
       "high52": 2990.0,
       "low52": 1500.3,
-      "delivery": "50.0%",
+      "delivery": "47.6%",
       "turnover_cr": 7.35,
       "universes": [
         "nifty500"
@@ -10712,7 +10719,7 @@
       "low": 6017.5,
       "high52": 8049.0,
       "low52": 5544.0,
-      "delivery": "50.0%",
+      "delivery": "44.5%",
       "turnover_cr": 7.19,
       "universes": [
         "nifty500"
@@ -10730,7 +10737,7 @@
       "low": 749.15,
       "high52": 971.5,
       "low52": 693.0,
-      "delivery": "50.0%",
+      "delivery": "44.6%",
       "turnover_cr": 6.91,
       "universes": [
         "nifty500"
@@ -10748,7 +10755,7 @@
       "low": 112.21,
       "high52": 171.77,
       "low52": 109.8,
-      "delivery": "50.0%",
+      "delivery": "51.3%",
       "turnover_cr": 6.81,
       "universes": [
         "nifty500"
@@ -10766,7 +10773,7 @@
       "low": 1464.9,
       "high52": 1772.5,
       "low52": 1004.2,
-      "delivery": "50.0%",
+      "delivery": "51.5%",
       "turnover_cr": 6.3,
       "universes": [
         "nifty500"
@@ -10784,7 +10791,7 @@
       "low": 28.45,
       "high52": NaN,
       "low52": NaN,
-      "delivery": "50.0%",
+      "delivery": "45.1%",
       "turnover_cr": 6.29,
       "universes": [
         "nifty500"
@@ -10800,9 +10807,9 @@
       "vol_raw": 331073,
       "high": 190.29,
       "low": 187.88,
-      "high52": 398.0,
+      "high52": 396.5,
       "low52": 187.88,
-      "delivery": "50.0%",
+      "delivery": "33.9%",
       "turnover_cr": 6.25,
       "universes": [
         "nifty500"
@@ -10820,7 +10827,7 @@
       "low": 22.46,
       "high52": 31.25,
       "low52": 21.34,
-      "delivery": "50.0%",
+      "delivery": "37.7%",
       "turnover_cr": 6.16,
       "universes": [
         "nifty500"
@@ -10838,7 +10845,7 @@
       "low": 1440.0,
       "high52": 1970.0,
       "low52": 1262.0,
-      "delivery": "50.0%",
+      "delivery": "56.1%",
       "turnover_cr": 6.02,
       "universes": [
         "nifty500"
@@ -10856,7 +10863,7 @@
       "low": 575.0,
       "high52": 762.25,
       "low52": 538.85,
-      "delivery": "50.0%",
+      "delivery": "39.1%",
       "turnover_cr": 5.78,
       "universes": [
         "nifty500"
@@ -10874,7 +10881,7 @@
       "low": 227.81,
       "high52": 320.0,
       "low52": 154.0,
-      "delivery": "50.0%",
+      "delivery": "45.5%",
       "turnover_cr": 5.71,
       "universes": [
         "nifty500"
@@ -10892,7 +10899,7 @@
       "low": 1336.1,
       "high52": 1965.0,
       "low52": 1236.7,
-      "delivery": "50.0%",
+      "delivery": "54.4%",
       "turnover_cr": 5.7,
       "universes": [
         "nifty500"
@@ -10910,7 +10917,7 @@
       "low": 1310.0,
       "high52": 1490.0,
       "low52": 1007.1,
-      "delivery": "50.0%",
+      "delivery": "57.6%",
       "turnover_cr": 5.59,
       "universes": [
         "nifty500"
@@ -10928,7 +10935,7 @@
       "low": 520.0,
       "high52": 948.0,
       "low52": 496.25,
-      "delivery": "50.0%",
+      "delivery": "25.8%",
       "turnover_cr": 5.56,
       "universes": [
         "nifty500"
@@ -10946,7 +10953,7 @@
       "low": 795.3,
       "high52": 1058.6,
       "low52": 652.1,
-      "delivery": "50.0%",
+      "delivery": "20.3%",
       "turnover_cr": 5.55,
       "universes": [
         "nifty500"
@@ -10964,7 +10971,7 @@
       "low": 432.6,
       "high52": 611.85,
       "low52": 367.55,
-      "delivery": "50.0%",
+      "delivery": "68.0%",
       "turnover_cr": 5.51,
       "universes": [
         "nifty500"
@@ -10982,7 +10989,7 @@
       "low": 618.05,
       "high52": 1079.9,
       "low52": 594.35,
-      "delivery": "50.0%",
+      "delivery": "68.3%",
       "turnover_cr": 5.45,
       "universes": [
         "nifty500"
@@ -11000,7 +11007,7 @@
       "low": 27705.0,
       "high52": 41495.0,
       "low52": 26220.0,
-      "delivery": "50.0%",
+      "delivery": "51.6%",
       "turnover_cr": 5.32,
       "universes": [
         "nifty500"
@@ -11018,7 +11025,7 @@
       "low": 1038.0,
       "high52": 1443.0,
       "low52": 744.2,
-      "delivery": "50.0%",
+      "delivery": "44.6%",
       "turnover_cr": 5.29,
       "universes": [
         "nifty500"
@@ -11036,7 +11043,7 @@
       "low": 468.0,
       "high52": 805.0,
       "low52": 400.2,
-      "delivery": "50.0%",
+      "delivery": "44.7%",
       "turnover_cr": 5.24,
       "universes": [
         "nifty500"
@@ -11054,7 +11061,7 @@
       "low": 448.8,
       "high52": 624.0,
       "low52": 424.05,
-      "delivery": "50.0%",
+      "delivery": "50.7%",
       "turnover_cr": 5.12,
       "universes": [
         "nifty500"
@@ -11072,7 +11079,7 @@
       "low": 508.7,
       "high52": 739.4,
       "low52": 456.0,
-      "delivery": "50.0%",
+      "delivery": "48.6%",
       "turnover_cr": 5.08,
       "universes": [
         "nifty500"
@@ -11090,7 +11097,7 @@
       "low": 145.25,
       "high52": 199.2,
       "low52": 125.63,
-      "delivery": "50.0%",
+      "delivery": "54.0%",
       "turnover_cr": 5.08,
       "universes": [
         "nifty500"
@@ -11108,7 +11115,7 @@
       "low": 29.4,
       "high52": 53.14,
       "low52": 28.96,
-      "delivery": "50.0%",
+      "delivery": "33.2%",
       "turnover_cr": 5.0,
       "universes": [
         "nifty500"
@@ -11126,7 +11133,7 @@
       "low": 581.8,
       "high52": 958.75,
       "low52": 581.1,
-      "delivery": "50.0%",
+      "delivery": "43.1%",
       "turnover_cr": 4.88,
       "universes": [
         "nifty500"
@@ -11144,7 +11151,7 @@
       "low": 325.25,
       "high52": 398.0,
       "low52": 276.25,
-      "delivery": "50.0%",
+      "delivery": "49.6%",
       "turnover_cr": 4.63,
       "universes": [
         "nifty500"
@@ -11162,7 +11169,7 @@
       "low": 3130.1,
       "high52": 3925.0,
       "low52": 2687.9,
-      "delivery": "50.0%",
+      "delivery": "51.3%",
       "turnover_cr": 4.59,
       "universes": [
         "nifty500"
@@ -11180,7 +11187,7 @@
       "low": 1106.8,
       "high52": 1252.0,
       "low52": 900.0,
-      "delivery": "50.0%",
+      "delivery": "53.3%",
       "turnover_cr": 4.48,
       "universes": [
         "nifty500"
@@ -11198,7 +11205,7 @@
       "low": 177.6,
       "high52": 257.38,
       "low52": 175.0,
-      "delivery": "50.0%",
+      "delivery": "38.8%",
       "turnover_cr": 4.31,
       "universes": [
         "nifty500"
@@ -11216,7 +11223,7 @@
       "low": 119.87,
       "high52": 159.66,
       "low52": 91.55,
-      "delivery": "50.0%",
+      "delivery": "43.5%",
       "turnover_cr": 3.99,
       "universes": [
         "nifty500"
@@ -11234,7 +11241,7 @@
       "low": 318.0,
       "high52": 417.95,
       "low52": 308.0,
-      "delivery": "50.0%",
+      "delivery": "60.8%",
       "turnover_cr": 3.9,
       "universes": [
         "nifty500"
@@ -11252,7 +11259,7 @@
       "low": 492.4,
       "high52": 683.0,
       "low52": 400.0,
-      "delivery": "50.0%",
+      "delivery": "46.1%",
       "turnover_cr": 3.89,
       "universes": [
         "nifty500"
@@ -11270,7 +11277,7 @@
       "low": 551.5,
       "high52": 713.85,
       "low52": 447.2,
-      "delivery": "50.0%",
+      "delivery": "38.3%",
       "turnover_cr": 3.75,
       "universes": [
         "nifty500"
@@ -11288,7 +11295,7 @@
       "low": 34.62,
       "high52": 53.75,
       "low52": 33.01,
-      "delivery": "50.0%",
+      "delivery": "60.6%",
       "turnover_cr": 3.68,
       "universes": [
         "nifty500"
@@ -11306,7 +11313,7 @@
       "low": 122.07,
       "high52": 143.4,
       "low52": 109.6,
-      "delivery": "50.0%",
+      "delivery": "47.9%",
       "turnover_cr": 3.57,
       "universes": [
         "nifty500"
@@ -11324,7 +11331,7 @@
       "low": 535.6,
       "high52": 653.4,
       "low52": 408.25,
-      "delivery": "50.0%",
+      "delivery": "61.3%",
       "turnover_cr": 3.52,
       "universes": [
         "nifty500"
@@ -11342,7 +11349,7 @@
       "low": 1435.8,
       "high52": 2310.7,
       "low52": 1424.4,
-      "delivery": "50.0%",
+      "delivery": "47.6%",
       "turnover_cr": 3.41,
       "universes": [
         "nifty500"
@@ -11360,7 +11367,7 @@
       "low": 243.15,
       "high52": 331.75,
       "low52": 210.76,
-      "delivery": "50.0%",
+      "delivery": "29.9%",
       "turnover_cr": 3.34,
       "universes": [
         "nifty500"
@@ -11378,7 +11385,7 @@
       "low": 1034.3,
       "high52": 1548.0,
       "low52": 571.85,
-      "delivery": "50.0%",
+      "delivery": "43.8%",
       "turnover_cr": 3.33,
       "universes": [
         "nifty500"
@@ -11396,7 +11403,7 @@
       "low": 402.15,
       "high52": 563.0,
       "low52": 389.45,
-      "delivery": "50.0%",
+      "delivery": "52.0%",
       "turnover_cr": 3.26,
       "universes": [
         "nifty500"
@@ -11414,7 +11421,7 @@
       "low": 344.1,
       "high52": 393.3,
       "low52": 271.15,
-      "delivery": "50.0%",
+      "delivery": "52.0%",
       "turnover_cr": 3.22,
       "universes": [
         "nifty500"
@@ -11432,7 +11439,7 @@
       "low": 1600.7,
       "high52": 2189.2,
       "low52": 1335.0,
-      "delivery": "50.0%",
+      "delivery": "51.6%",
       "turnover_cr": 3.17,
       "universes": [
         "nifty500"
@@ -11450,7 +11457,7 @@
       "low": 378.05,
       "high52": 526.0,
       "low52": 341.0,
-      "delivery": "50.0%",
+      "delivery": "46.7%",
       "turnover_cr": 2.61,
       "universes": [
         "nifty500"
@@ -11468,7 +11475,7 @@
       "low": 136.0,
       "high52": 242.6,
       "low52": 116.97,
-      "delivery": "50.0%",
+      "delivery": "44.8%",
       "turnover_cr": 2.58,
       "universes": [
         "nifty500"
@@ -11486,7 +11493,7 @@
       "low": 7340.0,
       "high52": 8925.0,
       "low52": 6860.0,
-      "delivery": "50.0%",
+      "delivery": "57.8%",
       "turnover_cr": 2.2,
       "universes": [
         "nifty500"
@@ -11504,7 +11511,7 @@
       "low": 805.0,
       "high52": 1169.0,
       "low52": 781.8,
-      "delivery": "50.0%",
+      "delivery": "65.9%",
       "turnover_cr": 1.76,
       "universes": [
         "nifty500"
@@ -11522,7 +11529,7 @@
       "low": 342.15,
       "high52": 499.6,
       "low52": 323.05,
-      "delivery": "50.0%",
+      "delivery": "58.7%",
       "turnover_cr": 1.73,
       "universes": [
         "nifty500"
@@ -11540,7 +11547,7 @@
       "low": 120.1,
       "high52": 166.69,
       "low52": 119.1,
-      "delivery": "50.0%",
+      "delivery": "45.4%",
       "turnover_cr": 1.23,
       "universes": [
         "nifty500"
