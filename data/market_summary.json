@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T22:50:00.335601+00:00",
+    "generated_at": "2026-12-28T23:12:56.330899+00:00",
     "market_date": "28-Dec-2026",
     "market_date_iso": "2026-12-28",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -8808,24 +8808,6 @@
       ]
     },
     {
-      "symbol": "HBLENGINE",
-      "name": "HBL Engineering Ltd.",
-      "sector": "infra",
-      "price": 715.65,
-      "change": -1.45,
-      "volume": "323.1K",
-      "vol_raw": 323145,
-      "high": 724.95,
-      "low": 710.2,
-      "high52": 984.9,
-      "low52": 613.0,
-      "delivery": "50.0%",
-      "turnover_cr": 23.12,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "RUBICON",
       "name": "Rubicon Research Ltd.",
       "sector": "pharma",
@@ -8837,6 +8819,24 @@
       "low": 2023.8,
       "high52": 2233.6,
       "low52": 625.0,
+      "delivery": "50.0%",
+      "turnover_cr": 23.12,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "HBLENGINE",
+      "name": "HBL Engineering Ltd.",
+      "sector": "infra",
+      "price": 715.65,
+      "change": -1.45,
+      "volume": "323.1K",
+      "vol_raw": 323145,
+      "high": 724.95,
+      "low": 710.2,
+      "high52": 984.9,
+      "low52": 613.0,
       "delivery": "50.0%",
       "turnover_cr": 23.12,
       "universes": [
@@ -10231,24 +10231,6 @@
       ]
     },
     {
-      "symbol": "CHAMBLFERT",
-      "name": "Chambal Fertilizers & Chemicals Ltd.",
-      "sector": "infra",
-      "price": 334.85,
-      "change": -0.15,
-      "volume": "314.3K",
-      "vol_raw": 314310,
-      "high": 336.75,
-      "low": 331.75,
-      "high52": 497.8,
-      "low52": 331.75,
-      "delivery": "50.0%",
-      "turnover_cr": 10.5,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "NLCINDIA",
       "name": "NLC India Ltd.",
       "sector": "energy",
@@ -10260,6 +10242,24 @@
       "low": 216.8,
       "high52": 387.8,
       "low52": 212.75,
+      "delivery": "50.0%",
+      "turnover_cr": 10.5,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "CHAMBLFERT",
+      "name": "Chambal Fertilizers & Chemicals Ltd.",
+      "sector": "infra",
+      "price": 334.85,
+      "change": -0.15,
+      "volume": "314.3K",
+      "vol_raw": 314310,
+      "high": 336.75,
+      "low": 331.75,
+      "high52": 497.8,
+      "low52": 331.75,
       "delivery": "50.0%",
       "turnover_cr": 10.5,
       "universes": [
@@ -10915,24 +10915,6 @@
       ]
     },
     {
-      "symbol": "ABSLAMC",
-      "name": "Aditya Birla Sun Life AMC Ltd.",
-      "sector": "finserv",
-      "price": 874.45,
-      "change": -0.52,
-      "volume": "70.2K",
-      "vol_raw": 70220,
-      "high": 879.05,
-      "low": 856.0,
-      "high52": 1224.9,
-      "low52": 739.6,
-      "delivery": "50.0%",
-      "turnover_cr": 6.11,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "TECHNOE",
       "name": "Techno Electric & Engineering Company Ltd.",
       "sector": "infra",
@@ -10944,6 +10926,24 @@
       "low": 918.0,
       "high52": 1383.9,
       "low52": 802.0,
+      "delivery": "50.0%",
+      "turnover_cr": 6.11,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "ABSLAMC",
+      "name": "Aditya Birla Sun Life AMC Ltd.",
+      "sector": "finserv",
+      "price": 874.45,
+      "change": -0.52,
+      "volume": "70.2K",
+      "vol_raw": 70220,
+      "high": 879.05,
+      "low": 856.0,
+      "high52": 1224.9,
+      "low52": 739.6,
       "delivery": "50.0%",
       "turnover_cr": 6.11,
       "universes": [
@@ -11167,24 +11167,6 @@
       ]
     },
     {
-      "symbol": "GALLANTT",
-      "name": "Gallantt Ispat Ltd.",
-      "sector": "infra",
-      "price": 528.05,
-      "change": 0.39,
-      "volume": "91.0K",
-      "vol_raw": 91014,
-      "high": 534.9,
-      "low": 521.0,
-      "high52": 948.0,
-      "low52": 496.25,
-      "delivery": "50.0%",
-      "turnover_cr": 4.8,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "GICRE",
       "name": "General Insurance Corporation of India",
       "sector": "finserv",
@@ -11196,6 +11178,24 @@
       "low": 315.6,
       "high52": 417.95,
       "low52": 308.0,
+      "delivery": "50.0%",
+      "turnover_cr": 4.8,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "GALLANTT",
+      "name": "Gallantt Ispat Ltd.",
+      "sector": "infra",
+      "price": 528.05,
+      "change": 0.39,
+      "volume": "91.0K",
+      "vol_raw": 91014,
+      "high": 534.9,
+      "low": 521.0,
+      "high52": 948.0,
+      "low52": 496.25,
       "delivery": "50.0%",
       "turnover_cr": 4.8,
       "universes": [
@@ -11293,6 +11293,24 @@
       ]
     },
     {
+      "symbol": "SCHNEIDER",
+      "name": "Schneider Electric Infrastructure Ltd.",
+      "sector": "infra",
+      "price": 1034.8,
+      "change": -0.89,
+      "volume": "41.4K",
+      "vol_raw": 41372,
+      "high": 1048.6,
+      "low": 1025.1,
+      "high52": 1548.0,
+      "low52": 571.85,
+      "delivery": "50.0%",
+      "turnover_cr": 4.3,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
       "symbol": "NUVOCO",
       "name": "Nuvoco Vistas Corporation Ltd.",
       "sector": "infra",
@@ -11322,24 +11340,6 @@
       "low": 398.95,
       "high52": 563.0,
       "low52": 389.45,
-      "delivery": "50.0%",
-      "turnover_cr": 4.3,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
-      "symbol": "SCHNEIDER",
-      "name": "Schneider Electric Infrastructure Ltd.",
-      "sector": "infra",
-      "price": 1034.8,
-      "change": -0.89,
-      "volume": "41.4K",
-      "vol_raw": 41372,
-      "high": 1048.6,
-      "low": 1025.1,
-      "high52": 1548.0,
-      "low52": 571.85,
       "delivery": "50.0%",
       "turnover_cr": 4.3,
       "universes": [
@@ -11383,24 +11383,6 @@
       ]
     },
     {
-      "symbol": "FACT",
-      "name": "Fertilisers and Chemicals Travancore Ltd.",
-      "sector": "infra",
-      "price": 785.45,
-      "change": -2.24,
-      "volume": "52.2K",
-      "vol_raw": 52230,
-      "high": 798.0,
-      "low": 782.0,
-      "high52": 1058.6,
-      "low52": 652.1,
-      "delivery": "50.0%",
-      "turnover_cr": 4.12,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "ITI",
       "name": "ITI Ltd.",
       "sector": "infra",
@@ -11412,6 +11394,24 @@
       "low": 239.25,
       "high52": 331.75,
       "low52": 210.76,
+      "delivery": "50.0%",
+      "turnover_cr": 4.12,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "FACT",
+      "name": "Fertilisers and Chemicals Travancore Ltd.",
+      "sector": "infra",
+      "price": 785.45,
+      "change": -2.24,
+      "volume": "52.2K",
+      "vol_raw": 52230,
+      "high": 798.0,
+      "low": 782.0,
+      "high52": 1058.6,
+      "low52": 652.1,
       "delivery": "50.0%",
       "turnover_cr": 4.12,
       "universes": [
