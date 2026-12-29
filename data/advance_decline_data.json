@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T12:06:44.477164+00:00",
+    "generated_at": "2026-12-29T20:15:58.064389+00:00",
     "market_date": "29-Dec-2026",
     "market_date_iso": "2026-12-29",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -23,9 +23,9 @@
     },
     {
       "symbol": "SENSEX",
-      "price": "82,181.98",
-      "change": "-0.41%",
-      "isPositive": false,
+      "price": "82,519.08",
+      "change": "+0.41%",
+      "isPositive": true,
       "isVix": false
     },
     {
@@ -84,15 +84,15 @@
     },
     "fno": {
       "name": "F&O STOCKS",
-      "value": "218 Active",
+      "value": "224 Active",
       "change": "-0.46%",
       "delta": "-115.80",
-      "adv": 77,
-      "dec": 137,
+      "adv": 81,
+      "dec": 139,
       "unch": 4,
-      "total": 218,
-      "adr": 0.56,
-      "totalValueCr": "₹49,328 Cr"
+      "total": 224,
+      "adr": 0.58,
+      "totalValueCr": "₹51,347 Cr"
     },
     "nifty100": {
       "name": "NIFTY100",
@@ -170,15 +170,15 @@
     },
     "fno": {
       "name": "F&O STOCKS",
-      "value": "218 Active",
+      "value": "224 Active",
       "change": "-0.46%",
       "delta": "-115.80",
-      "adv": 77,
-      "dec": 137,
+      "adv": 81,
+      "dec": 139,
       "unch": 4,
-      "total": 218,
-      "adr": 0.56,
-      "totalValueCr": "₹49,328 Cr"
+      "total": 224,
+      "adr": 0.58,
+      "totalValueCr": "₹51,347 Cr"
     },
     "nifty100": {
       "name": "NIFTY100",
@@ -1396,7 +1396,8 @@
           "delivery": "50.0%",
           "turnover_cr": 108.03,
           "universes": [
-            "nifty500"
+            "nifty500",
+            "fno"
           ]
         },
         {
@@ -2082,7 +2083,8 @@
           "delivery": "50.0%",
           "turnover_cr": 83.66,
           "universes": [
-            "nifty500"
+            "nifty500",
+            "fno"
           ]
         },
         {
@@ -2156,8 +2158,7 @@
           "delivery": "50.0%",
           "turnover_cr": 378.07,
           "universes": [
-            "nifty500",
-            "fno"
+            "nifty500"
           ]
         },
         {
@@ -2294,7 +2295,8 @@
       "delivery": "50.0%",
       "turnover_cr": 1361.65,
       "universes": [
-        "nifty500"
+        "nifty500",
+        "fno"
       ]
     },
     {
@@ -2734,7 +2736,8 @@
       "delivery": "50.0%",
       "turnover_cr": 536.23,
       "universes": [
-        "nifty500"
+        "nifty500",
+        "fno"
       ]
     },
     {
@@ -3012,8 +3015,7 @@
       "delivery": "50.0%",
       "turnover_cr": 378.07,
       "universes": [
-        "nifty500",
-        "fno"
+        "nifty500"
       ]
     },
     {
@@ -4129,7 +4131,8 @@
       "delivery": "50.0%",
       "turnover_cr": 202.69,
       "universes": [
-        "nifty500"
+        "nifty500",
+        "fno"
       ]
     },
     {
@@ -5580,7 +5583,8 @@
       "delivery": "50.0%",
       "turnover_cr": 108.03,
       "universes": [
-        "nifty500"
+        "nifty500",
+        "fno"
       ]
     },
     {
@@ -6152,7 +6156,8 @@
       "delivery": "50.0%",
       "turnover_cr": 83.66,
       "universes": [
-        "nifty500"
+        "nifty500",
+        "fno"
       ]
     },
     {
@@ -6506,7 +6511,8 @@
       "delivery": "50.0%",
       "turnover_cr": 74.29,
       "universes": [
-        "nifty500"
+        "nifty500",
+        "fno"
       ]
     },
     {
@@ -8297,7 +8303,8 @@
       "delivery": "50.0%",
       "turnover_cr": 30.29,
       "universes": [
-        "nifty500"
+        "nifty500",
+        "fno"
       ]
     },
     {
