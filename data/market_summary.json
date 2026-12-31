@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T19:34:50.130358+00:00",
+    "generated_at": "2026-12-31T20:02:56.428417+00:00",
     "market_date": "31-Dec-2026",
     "market_date_iso": "2026-12-31",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -9941,24 +9941,6 @@
       ]
     },
     {
-      "symbol": "TEGA",
-      "name": "Tega Industries Ltd.",
-      "sector": "infra",
-      "price": 1400.9,
-      "change": -2.65,
-      "volume": "113.2K",
-      "vol_raw": 113190,
-      "high": 1431.3,
-      "low": 1391.0,
-      "high52": 2198.0,
-      "low52": 1335.0,
-      "delivery": "50.0%",
-      "turnover_cr": 15.89,
-      "universes": [
-        "nifty500"
-      ]
-    },
-    {
       "symbol": "JUBLINGREA",
       "name": "Jubilant Ingrevia Ltd.",
       "sector": "infra",
@@ -9970,6 +9952,24 @@
       "low": 612.25,
       "high52": 795.0,
       "low52": 537.3,
+      "delivery": "50.0%",
+      "turnover_cr": 15.89,
+      "universes": [
+        "nifty500"
+      ]
+    },
+    {
+      "symbol": "TEGA",
+      "name": "Tega Industries Ltd.",
+      "sector": "infra",
+      "price": 1400.9,
+      "change": -2.65,
+      "volume": "113.2K",
+      "vol_raw": 113190,
+      "high": 1431.3,
+      "low": 1391.0,
+      "high52": 2198.0,
+      "low52": 1335.0,
       "delivery": "50.0%",
       "turnover_cr": 15.89,
       "universes": [
