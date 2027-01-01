@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T13:06:08.472543+00:00",
+    "generated_at": "2027-01-01T19:30:39.889727+00:00",
     "market_date": "01-Jan-2027",
     "market_date_iso": "2027-01-01",
     "source": "National Stock Exchange of India (Official EOD Bhavcopy)",
@@ -23,9 +23,9 @@
     },
     {
       "symbol": "SENSEX",
-      "price": "82,228.83",
-      "change": "-0.02%",
-      "isPositive": false,
+      "price": "82,249.19",
+      "change": "+0.86%",
+      "isPositive": true,
       "isVix": false
     },
     {
